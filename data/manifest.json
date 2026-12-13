@@ -1,5 +1,385 @@
 [
   {
+    "dateIso": "2026-12-13",
+    "dateMeta": {
+      "iso": "2026-12-13",
+      "short": "13 Dec 2026",
+      "day": "Sunday",
+      "dayShort": "Sun",
+      "monthDay": "Dec 13"
+    },
+    "title": "Daily Briefing | 13 Dec 2026 | 08:00 UAE",
+    "storyCount": 28,
+    "morningPulse": [
+      {
+        "name": "Silver",
+        "price": "$43.78/oz",
+        "pct": "+1.60%",
+        "url": "https://www.mining.com/web/gold-price-rebounds-as-dollar-treasury-yields-retreat-on-track-for-weekly-loss/",
+        "source": "Mining.com (Fri close)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "26,312.85",
+        "pct": "+1.28%",
+        "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
+        "source": "Google Finance (Fri close)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,725.94/oz",
+        "pct": "+1.15%",
+        "url": "https://mining.com.au/gold-price-rebounds-oil-dollar-slide/",
+        "source": "Trading Economics (Fri close)"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$47,905.88",
+        "pct": "+0.62%",
+        "url": "https://www.google.com/finance/quote/BTC-USD",
+        "source": "Google Finance (Live Sun)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "7,066.17",
+        "pct": "+0.28%",
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "source": "Google Finance (Fri close)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "161.21",
+        "pct": "-0.27%",
+        "url": "https://www.google.com/finance/quote/USD-JPY",
+        "source": "Google Finance (Fri close)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "4.90%",
+        "pct": "-0.29%",
+        "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+        "source": "Trading Economics (-1.4 bps)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$85.50/bbl",
+        "pct": "-5.63%",
+        "url": "https://oilprice.com/futures/murban",
+        "source": "Oilprice Platts M1 (1W)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$84.77/bbl",
+        "pct": "-6.00%",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+        "source": "Trading Economics (Fri close)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "China Summons GM and U.S. Automakers Over Proposed U.S. Ban on Chinese Cars",
+        "url": "https://carnewschina.com/2026/12/12/china-summons-gm-over-proposed-us-ban-on-chinese-cars/",
+        "publisher": "CarNewsChina",
+        "date": "12 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "Trade & Autos",
+        "facts": [
+          "China's Ministry of Commerce (MOFCOM) summoned General Motors and other U.S. automakers after the American Automotive Policy Council (GM, Ford, Stellantis) endorsed a proposed U.S. ban on Chinese vehicles on Dec 8.",
+          "GM sold 358,000+ vehicles in China in Q3 2026 (over 60% NEVs) and signed a 20-year extension of its SAIC-GM joint venture through 2047."
+        ],
+        "whyItMatters": "Escalating U.S.-China auto decoupling pushes Chinese EV makers to double down on Gulf, European, and ASEAN export corridors—accelerating model rollouts and price competition in the UAE.",
+        "perplexitySummary": "China's Ministry of Commerce summoned GM and fellow U.S. automakers to protest their trade group's December 8 endorsement of a proposed U.S. ban on Chinese cars. The diplomatic pushback puts Detroit's China joint ventures—including GM's 358,000-unit Q3 volume and 20-year SAIC extension—directly in the crosshairs of Washington-Beijing trade friction.",
+        "altSources": [
+          {
+            "publisher": "CnEVPost",
+            "title": "China summons GM and other US automakers over harmful remarks",
+            "url": "https://cnevpost.com/"
+          }
+        ]
+      },
+      {
+        "id": "A2",
+        "headline": "Anthropic's Daniela Amodei Took Nvidia's $10B—And Still Fights Jensen Huang Over China Chips",
+        "url": "https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang/",
+        "publisher": "Fortune",
+        "date": "12 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "AI & Geopolitics",
+        "facts": [
+          "Despite accepting $10 billion in Nvidia backing, Anthropic co-founder Daniela Amodei continues opposing CEO Jensen Huang's push to expand AI chip exports to China.",
+          "At a Goldman Sachs financial conference this week, Apollo CEO Marc Rowan warned the AI ecosystem faces concentration risk from one dominant chip and financing supplier."
+        ],
+        "whyItMatters": "Export-control battles over frontier silicon directly shape how sovereign AI hubs like Abu Dhabi balance U.S. hyperscaler partnerships with compliance guardrails.",
+        "perplexitySummary": "Anthropic President Daniela Amodei is maintaining strict opposition to Nvidia's China chip ambitions even after taking $10 billion in Nvidia financing. The rift underscores growing investor concern—voiced this week by Apollo CEO Marc Rowan—over Nvidia's dual dominance as both hardware supplier and ecosystem financier.",
+        "altSources": [
+          {
+            "publisher": "TechCrunch",
+            "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers",
+            "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+          }
+        ]
+      },
+      {
+        "id": "A3",
+        "headline": "Abu Dhabi Steps Up Driverless Car Testing With Over 3 Million Autonomous Kilometers Logged",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/12/abu-dhabi-steps-up-driverless-car-testing-with-more-than-3-million-km-on-the-clock/",
+        "publisher": "The National",
+        "date": "12 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "UAE Mobility",
+        "facts": [
+          "Abu Dhabi has surpassed 3 million autonomous kilometers as the first MENA city operating Level 4 driverless vehicles without on-board safety supervisors.",
+          "Regulators are expanding their AI-powered compliance and oversight platform beyond road robotaxis to autonomous maritime vessels and unmanned aerial vehicles."
+        ],
+        "whyItMatters": "Pairing Level 4 road data with unified air-and-sea regulatory oversight positions Abu Dhabi ahead of global peers as commercial air taxis and robotaxis scale across 2027.",
+        "perplexitySummary": "Abu Dhabi has crossed 3 million kilometers in driverless vehicle testing while operating fully autonomous Level 4 fleets without safety supervisors. Authorities are now extending their AI-driven regulatory monitoring platform to cover autonomous maritime transport and aerial mobility alongside Dubai's Apollo Go, WeRide, and Pony.ai commercial deployments.",
+        "altSources": [
+          {
+            "publisher": "The National",
+            "title": "Abu Dhabi's flying taxi service closer to lift-off as Archer wins approval",
+            "url": "https://www.thenationalnews.com/news/uae/2026/12/11/abu-dhabi-air-taxis-prepare-for-lift-off-as-operator-wins-key-regulatory-approval/"
+          }
+        ]
+      },
+      {
+        "id": "A4",
+        "headline": "Lynk & Co Launches Flagship 900L 7-Seat PHEV SUV in China Starting at $43,200",
+        "url": "https://cnevpost.com/2026/12/12/lynk-co-launches-900l-hybrid-suv/",
+        "publisher": "CnEVPost",
+        "date": "12 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "EVs & PHEVs",
+        "facts": [
+          "The 5,280 mm 7-seat (2+2+3) flagship launches at 289,800 yuan ($43,200 / ~AED 158,600) with trade-in offer, featuring standard 900V PHEV architecture, up to 430 km CLTC EV range, and 1,505 km combined range.",
+          "The launch targets a turnaround after Lynk & Co's 11-month 2026 sales fell 24.21% YoY to 240,048 units."
+        ],
+        "whyItMatters": "A 900V, 430 km-electric 3-row PHEV under AED 160K equivalent raises the benchmark for family hybrid SUVs competing with Denza B8 and Zeekr 9X.",
+        "perplexitySummary": "Geely-backed Lynk & Co officially launched its flagship 900L 7-seat plug-in hybrid SUV in China on December 12 at 289,800 yuan ($43,200) with a trade-in discount. Standard 900V architecture delivers up to 430 km of CLTC battery-only range and 1,505 km combined range as the brand pushes to reverse a 24.21% year-to-date sales decline.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "More Than 40,000 Runners Hit Abu Dhabi Streets for 8th ADNOC Abu Dhabi Marathon",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/12/more-than-40000-runners-hit-the-streets-for-abu-dhabi-marathon/",
+        "publisher": "The National",
+        "date": "12 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "Abu Dhabi",
+        "facts": [
+          "Over 40,000 participants raced across the Corniche and ADNOC HQ South Plaza in Saturday's 8th edition spanning 42.195 km, relay, 10 km, 5 km, and 2.5 km distances.",
+          "Ethiopia's Chala Regasa won the men's elite marathon in 2:06:07 (25 seconds ahead of Kenya's Boaz Kipkemei), while Ethiopia swept the women's podium led by Yeshi Kalayu Chekole."
+        ],
+        "whyItMatters": "Record turnout cements the ADNOC Abu Dhabi Marathon as one of the Gulf's flagship winter mass-participation sporting events alongside major capital infrastructure showcases.",
+        "perplexitySummary": "More than 40,000 runners joined elite athletes along Abu Dhabi's Corniche on Saturday for the eighth edition of the ADNOC Abu Dhabi Marathon. Ethiopia dominated both elite races, with Chala Regasa clocking 2:06:07 to edge Kenya's Boaz Kipkemei by 25 seconds and Yeshi Kalayu Chekole leading an Ethiopian women's podium sweep.",
+        "altSources": [
+          {
+            "publisher": "Arabian Business",
+            "title": "Abu Dhabi road closures for ADNOC Marathon 2026",
+            "url": "https://www.arabianbusiness.com/business/transport/abu-dhabi-road-closures-saturday-december-12"
+          }
+        ]
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "Iraq's PM Al Zaidi Tests Militias With Dec 15 Jurf Al Sakhar Withdrawal Deadline",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/13/iraqs-al-zaidi-tests-militias-resolve-with-deadline-for-jurf-al-sakhar-withdrawal/",
+        "publisher": "The National",
+        "date": "13 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Baghdad ordered Kataib Hezbollah to vacate Jurf Al Sakhar by Dec 15 citing oil-smuggling intelligence.",
+        "takeaway": "Key test of Iraqi state control as reduced Iranian funding hardens militia resistance."
+      },
+      {
+        "id": "B2",
+        "headline": "Archer Aviation Wins UAE GCAA Design Approval Ahead of Schedule for Abu Dhabi Air Taxis",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/11/abu-dhabi-air-taxis-prepare-for-lift-off-as-operator-wins-key-regulatory-approval/",
+        "publisher": "The National",
+        "date": "11 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Archer secured formal GCAA design certification for its electric Midnight eVTOL with Abu Dhabi Aviation.",
+        "takeaway": "Accelerates initial piloted commercial air-taxi flights linking key Abu Dhabi hubs."
+      },
+      {
+        "id": "B3",
+        "headline": "UAE-Oman Hafeet Rail Reaches 60% Completion With 59 of 92 Bridges Finished",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/11/landmark-uae-oman-rail-service-on-track-with-project-60-per-cent-complete/",
+        "publisher": "The National",
+        "date": "11 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "The 238 km Al Wathba–Al Ain–Sohar rail link has its first four trains manufactured.",
+        "takeaway": "Freight starts first before airport-style cross-border passenger service launches around late 2027."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Central Bank Super-Week Ahead: BoE, ECB & BoJ Decisions Plus Tuesday U.S. PPI",
+        "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/",
+        "publisher": "LiteFinance",
+        "date": "12 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Following last week's 25 bps Fed hike to 4.25%, investors brace for U.S. PPI (Tue), BoE and ECB rate calls (Thu), and Bank of Japan policy (Fri)."
+      },
+      {
+        "id": "C2",
+        "headline": "France Moves to Transfer Confiscated Assad-Era Assets Under New Syria Framework",
+        "url": "https://www.thenationalnews.com/news/2026/12/13/assad-legacy-sets-tone-for-future-french-syrian-cooperation/",
+        "publisher": "The National",
+        "date": "13 Dec 2026",
+        "sourceType": "Regional MENA",
+        "summary": "Paris is structuring a legal framework to return confiscated Rifaat Al Assad assets and deepen judicial cooperation with Syria's new government."
+      },
+      {
+        "id": "C3",
+        "headline": "Gold Rebounds Above $3,725/oz as Oil Plunges 6% and U.S. 10Y Yield Hits 2-Week Low",
+        "url": "https://mining.com.au/gold-price-rebounds-oil-dollar-slide/",
+        "publisher": "Mining.com.au",
+        "date": "12 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Brent's sharp 6% drop to $84.77/bbl eased inflation jitters and pulled the 10Y Treasury yield down to 4.90%, sparking dip-buying in gold and silver."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "[AI & Tech]",
+        "headline": "Ex-OpenAI and Anthropic Safety Insiders Turn to Lawmakers to Rein In Former Employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "publisher": "TechCrunch",
+        "date": "12 Dec 2026",
+        "summary": "Two former safety researchers from OpenAI and Anthropic launched legislative advocacy pushing mandatory third-party frontier AI evaluations beyond California."
+      },
+      {
+        "id": "D2",
+        "topic": "[AI & Tech]",
+        "headline": "OpenAI Launches Flagship GPT-6.3 Astra While Pausing 2026 Hardware Reveal",
+        "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+        "publisher": "Fortune",
+        "date": "11 Dec 2026",
+        "summary": "Sam Altman unveiled GPT-6.3 Astra as OpenAI's new frontier flagship while confirming its planned consumer hardware device will slip past 2026."
+      },
+      {
+        "id": "D3",
+        "topic": "[EVs & Mobility]",
+        "headline": "BYD Delivers 150,000th Car in the UK, Adding 50,000 Units in Under Six Months",
+        "url": "https://carnewschina.com/2026/12/12/byd-delivers-its-150000th-car-in-the-uk-adding-50000-in-six-months/",
+        "publisher": "CarNewsChina",
+        "date": "13 Dec 2026",
+        "summary": "BYD registered 6,049 UK cars in November (+30.5% YoY), outselling Tesla (5,188) and cutting its 50k-unit milestone pace from 32 months to under six."
+      },
+      {
+        "id": "D4",
+        "topic": "[EVs & Mobility]",
+        "headline": "Next-Gen BYD Dolphin EV Spotted in China With European Styling & Potential Flash Charging",
+        "url": "https://carnewschina.com/2026/12/12/byds-next-gen-dolphin-ev-spotted-in-china-with-a-european-look-and-potential-flash-charging-video/",
+        "publisher": "CarNewsChina",
+        "date": "12 Dec 2026",
+        "summary": "Expected in Q2 2027 around 100,000 yuan ($15,000), the redesigned hatchback may shift to RWD with liquid-cooled Blade Battery 2.0 and Flash Charging."
+      },
+      {
+        "id": "D5",
+        "topic": "[Investing]",
+        "headline": "Bitcoin Bear-Market Debate: Analysts Weigh $18.9K–$31.5K Downside vs. Dip-Buying",
+        "url": "https://pluang.com/en/news-feed/kisaran-harga-terendah-pasar-bear-bitcoin",
+        "publisher": "Pluang",
+        "date": "13 Dec 2026",
+        "summary": "Down ~61% from its Oct 2025 $126K peak, Bitcoin hovers near $47.9K as analysts compare historical 75%–85% drawdowns against macro headwinds."
+      },
+      {
+        "id": "D6",
+        "topic": "[Investing]",
+        "headline": "Hawkish 2027 Fed Outlook Keeps Crypto Risk Appetite Near Record Lows",
+        "url": "https://www.forex.com/en-uk/news-and-analysis/crypto-outlook-is-the-fed-limiting-the-market-s-recovery/",
+        "publisher": "FOREX.com",
+        "date": "12 Dec 2026",
+        "summary": "Expectations for two more Fed hikes in 2027 continue weighing on liquidity and trading volumes across digital assets."
+      },
+      {
+        "id": "D7",
+        "topic": "[AI Productivity]",
+        "headline": "Microsoft Adjusts Copilot Credit Metering as Enterprise AI Agents Break Seat Pricing",
+        "url": "https://www.cio.com/article/4258893/ai-agents-are-breaking-the-software-pricing-model-microsoft-is-adjusting-its-meter.html",
+        "publisher": "CIO",
+        "date": "10 Dec 2026",
+        "summary": "Enterprise buyers are negotiating usage caps and cleaning messy data estates so autonomous agents stop triggering expensive heavy-tier credit burn."
+      },
+      {
+        "id": "D8",
+        "topic": "[AI Productivity]",
+        "headline": "Large 50,000+ Seat Microsoft Copilot Deployments Surged Eightfold Over Past Year",
+        "url": "https://www.tradingview.com/news/marketbeat:3c9506ac4094b:0-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai/",
+        "publisher": "MarketBeat",
+        "date": "10 Dec 2026",
+        "summary": "Microsoft reports enterprise rollouts have moved from pilots to delegated workflows via Copilot Cowork and continuous autonomous agents."
+      },
+      {
+        "id": "D9",
+        "topic": "[Leadership]",
+        "headline": "2026 Global Leadership Study: Balancing Current Performance With AI Reinvention",
+        "url": "https://www.harvardbusiness.org/insight/2026-global-leadership-study/",
+        "publisher": "Harvard Business Impact",
+        "date": "Dec 2026",
+        "summary": "EMEA senior leaders identify preserving customer trust and developing 'architects of inquiry' as top priorities for scaling AI responsibly."
+      },
+      {
+        "id": "D10",
+        "topic": "[Gaming]",
+        "headline": "BioShock: Memento Mori & Ground-Up BioShock Remake Announced at The Game Awards 2026",
+        "url": "https://www.ign.com/articles/bioshock-memento-mori-announced-in-chilling-trailer-at-the-game-awards",
+        "publisher": "IGN",
+        "date": "11 Dec 2026",
+        "summary": "2K ended a 13-year wait with a frozen-lighthouse teaser for BioShock: Memento Mori alongside a ground-up 2028 remake of the original classic."
+      },
+      {
+        "id": "D11",
+        "topic": "[Gaming]",
+        "headline": "GTA 6 Wins Game of the Year After $4B Day-One Launch; Witcher 4 & KOTOR Remake Debut",
+        "url": "https://www.ign.com/articles/the-game-awards-2026-everything-announced",
+        "publisher": "IGN",
+        "date": "11 Dec 2026",
+        "summary": "The Game Awards 2026 crowned GTA 6 while unveiling trailers for The Witcher 4, Star Wars: KOTOR Remake, Injustice 3, and Ken Levine's Judas (2027)."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Tue 15 Dec · 17:30 UAE",
+        "title": "U.S. Producer Price Index (PPI) & China Monthly Macro Data",
+        "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/",
+        "why": "Key wholesale inflation test after last week's 25 bps Fed hike and 3.7% headline CPI print."
+      },
+      {
+        "id": "E2",
+        "date": "Tue 15 Dec · All Day",
+        "title": "Iraq Jurf Al Sakhar Militia Withdrawal Deadline",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/13/iraqs-al-zaidi-tests-militias-resolve-with-deadline-for-jurf-al-sakhar-withdrawal/",
+        "why": "Flashpoint for Iraq-Iran proxy stability and regional oil-smuggling enforcement."
+      },
+      {
+        "id": "E3",
+        "date": "Thu 17 Dec · 16:00–17:15 UAE",
+        "title": "Bank of England & European Central Bank Rate Decisions",
+        "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/",
+        "why": "Major global policy signals for EUR/GBP, global bond yields, and 2027 rate divergence."
+      },
+      {
+        "id": "E4",
+        "date": "Fri 18 Dec · ~07:00 UAE",
+        "title": "Bank of Japan Interest Rate Decision",
+        "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/",
+        "why": "Directly drives USD/JPY (currently 161.21) and global carry-trade liquidity."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-12",
     "dateMeta": {
       "iso": "2026-12-12",
