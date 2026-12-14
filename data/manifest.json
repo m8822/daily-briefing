@@ -1,5 +1,375 @@
 [
   {
+    "dateIso": "2026-12-14",
+    "dateMeta": {
+      "iso": "2026-12-14",
+      "short": "14 Dec 2026",
+      "day": "Monday",
+      "dayShort": "Mon",
+      "monthDay": "Dec 14"
+    },
+    "title": "Daily Briefing | 14 Dec 2026 | 08:00 UAE",
+    "storyCount": 26,
+    "morningPulse": [
+      {
+        "name": "Nasdaq 100",
+        "price": "26,312.85",
+        "pct": "+1.28%",
+        "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
+        "source": "Google Finance (Fri close)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$85.26/bbl",
+        "pct": "+0.58%",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+        "source": "Trading Economics (Mon Dec 14)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "7,066.17",
+        "pct": "+0.28%",
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "source": "Google Finance (Fri close)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "4.91%",
+        "pct": "+0.01%",
+        "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+        "source": "Trading Economics (+1 bp Mon)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "161.39",
+        "pct": "-0.01%",
+        "url": "https://www.google.com/finance/quote/USD-JPY",
+        "source": "Google Finance (Live Mon)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,713.90/oz",
+        "pct": "-0.32%",
+        "url": "https://tradingeconomics.com/commodity/gold",
+        "source": "Trading Economics (Mon CFD)"
+      },
+      {
+        "name": "Silver",
+        "price": "$43.60/oz",
+        "pct": "-0.42%",
+        "url": "https://tradingeconomics.com/commodity/silver",
+        "source": "Trading Economics (Mon CFD)"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$47,202.09",
+        "pct": "-0.79%",
+        "url": "https://www.google.com/finance/quote/BTC-USD",
+        "source": "Google Finance (Live Mon)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$81.99/bbl",
+        "pct": "-4.28%",
+        "url": "https://oilprice.com/futures/murban",
+        "source": "Oilprice Platts M1 (Dec 11)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "Sheikh Khaled Arrives in Miami to Lead UAE Delegation at 21st G20 Summit",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/14/sheikh-khaled-arrives-in-miami-to-lead-uae-delegation-at-g2o-summit/",
+        "publisher": "The National",
+        "date": "14 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "UAE & G20",
+        "facts": [
+          "Abu Dhabi Crown Prince Sheikh Khaled bin Mohamed arrived in Miami to represent UAE President Sheikh Mohamed at the two-day G20 Leaders' Summit (Dec 14–15), marking the UAE's 7th G20 appearance and 5th consecutive since 2022.",
+          "Hosted by U.S. President Donald Trump alongside Xi Jinping, Emmanuel Macron, and UK PM Andy Burnham, talks prioritize AI governance, global trade, and energy security following Iran war supply-chain disruptions."
+        ],
+        "whyItMatters": "Direct UAE representation at Miami puts Abu Dhabi's sovereign capital, AI infrastructure ambitions, and Gulf energy-security priorities at the center of G20 dealmaking.",
+        "perplexitySummary": "Abu Dhabi Crown Prince Sheikh Khaled bin Mohamed has arrived in Miami to lead the UAE delegation at the 21st G20 Summit hosted by President Trump on December 14–15. With Xi Jinping, Emmanuel Macron, and UK PM Andy Burnham attending, the UAE is pushing trade, investment, AI adoption, and energy security amid ongoing regional supply-chain pressures.",
+        "altSources": [
+          {
+            "publisher": "Chicago Council on Global Affairs",
+            "title": "G20 Leaders Are Headed to Miami: What to Expect at the 2026 Summit",
+            "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+          }
+        ]
+      },
+      {
+        "id": "A2",
+        "headline": "Dubai Approves Record AED 403.5B Three-Year Budget as 2027 Spending Jumps Nearly 20%",
+        "url": "https://enterpriseam.com/uae/2026/12/14/dubai-approves-record-aed-403-5-bn-three-year-budget-as-2027-expenditure-outpaces-revenues/",
+        "publisher": "EnterpriseAM UAE",
+        "date": "14 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "UAE Fiscal",
+        "facts": [
+          "Dubai Ruler Sheikh Mohammed bin Rashid approved a record AED 403.5 bn 2027–2029 budget cycle, lifting 2027 expenditure nearly 20% to AED 119.1 bn (up from AED 99.5 bn in 2026), with over half targeting economy, infrastructure, and transport.",
+          "Projected 2027 revenues rise 6.6% to AED 114.8 bn, creating a planned AED 4.3 bn shortfall that breaks Dubai's four-year budgeted surplus streak (AED 8.2 bn surplus in 2026)."
+        ],
+        "whyItMatters": "Front-loading capital expenditure for D33 infrastructure signals sustained UAE domestic demand, construction momentum, and talent competition across 2027 even as global rates tighten.",
+        "perplexitySummary": "Dubai has approved a record AED 403.5 billion 2027–2029 budget cycle that lifts 2027 spending nearly 20% to AED 119.1 billion to accelerate D33 infrastructure and transport projects. With 2027 revenue projected at AED 114.8 billion, the emirate plans a modest AED 4.3 billion shortfall—its first budgeted deficit in at least four years.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "G7 Central Banks Line Up Synchronised Rate Hikes Across London, Frankfurt, and Tokyo",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/14/g7-central-banks-set-for-synchronised-rate-hikes",
+        "publisher": "The Star / Bloomberg",
+        "date": "14 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "Central Banks",
+        "facts": [
+          "The Bank of England and European Central Bank are both expected to raise interest rates on Thursday (Dec 17), followed by the Bank of Japan on Friday (Dec 18), cementing a synchronized hawkish turn across G7 economies.",
+          "The moves follow last week's unanimous 12–0 Fed quarter-point hike to 4.00%–4.25% and a Bank of Canada hike as energy-driven inflation from the February Middle East war lingers into 2027."
+        ],
+        "whyItMatters": "Because the AED is pegged to the USD and global yields sit near 4.91%, synchronized G7 tightening keeps borrowing costs elevated for UAE mortgages, corporate debt, and equity valuations.",
+        "perplexitySummary": "Major G7 central banks are poised for synchronized rate increases this week, with the BoE and ECB expected to hike Thursday and the BoJ on Friday. Coming right after follow-up hikes from the Federal Reserve and Bank of Canada, the coordinated tightening reflects persistent inflation pressures sparked by elevated 2026 energy prices.",
+        "altSources": [
+          {
+            "publisher": "TCM Wealth Advisors",
+            "title": "From Fed Day to Thursday's Selloff: A 3% Slide for the S&P 500",
+            "url": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-from-fed-day-to-thursdays-selloff-14-december-26"
+          }
+        ]
+      },
+      {
+        "id": "A4",
+        "headline": "Nvidia Scandal Widens as Senate Eyes Rubio & Bessent Testimony Ahead of Lutnick Hearing",
+        "url": "https://english.cw.com.tw/article/article.action?id=5191",
+        "publisher": "CommonWealth / NBC",
+        "date": "14 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Global Wire",
+        "tag": "AI & Chips",
+        "facts": [
+          "Sen. John Kennedy signaled Secretary of State Marco Rubio and Treasury Secretary Scott Bessent may be called to testify after Commerce Secretary Howard Lutnick's Thursday Senate Banking hearing on Megaspeed chip diversion to China.",
+          "Nvidia has shed $2.8 trillion in market capitalization since its October peak—nearly halving in value—turning Thursday's hearing into a critical test for CEO Jensen Huang's tenure."
+        ],
+        "whyItMatters": "Tighter U.S. export-control enforcement on third-country AI data-center resellers directly affects compliance audits and GPU allocation timelines for sovereign AI hubs in the UAE and Asia.",
+        "perplexitySummary": "U.S. Senate scrutiny of the Nvidia-Megaspeed chip-smuggling scandal is expanding ahead of Commerce Secretary Howard Lutnick's Thursday testimony, with Sen. John Kennedy flagging potential hearings for Marco Rubio and Scott Bessent. With Nvidia down $2.8 trillion from its October peak, analysts view Thursday's testimony as pivotal for both export-control enforcement and Jensen Huang's future as CEO.",
+        "altSources": [
+          {
+            "publisher": "DD News / Reuters",
+            "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+            "url": "https://ddnews.gov.in/en/asia-stocks-bounce-eyes-on-central-banks-and-nvidia/"
+          }
+        ]
+      },
+      {
+        "id": "A5",
+        "headline": "Iran Claims Mines Hit Tankers in Strait of Hormuz as Blockade Halts Seaborne Exports [Rumor]",
+        "url": "https://energynewsbeat.co/crude-oil/iran-says-mines-hit-five-tankers-in-hormuz-and-israels-new-prime-minister-faces-his-first-test/",
+        "publisher": "Energy News Beat / CNBC",
+        "date": "14 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Global Wire",
+        "tag": "Energy & Hormuz",
+        "facts": [
+          "Iran's Revolutionary Guards claimed naval mines struck multiple tankers in the Strait of Hormuz on Dec 13 (unverified by Reuters), while U.S. Treasury Secretary Scott Bessent said the blockade has cut Iranian seaborne oil exports from 1.8M bpd to effectively zero.",
+          "Iran warned ships calling at Israeli ports will be barred from transiting Hormuz for 24 months starting January 1, keeping war-risk premiums elevated even as Brent holds near $85.26/bbl."
+        ],
+        "whyItMatters": "Any verified escalation in Hormuz mine activity immediately impacts Gulf tanker insurance, Fujairah bunkering flows, and Murban-Brent spreads.",
+        "perplexitySummary": "Iran's Revolutionary Guards claimed naval mines struck multiple tankers in the Strait of Hormuz on Sunday—reports Reuters could not independently verify—as U.S. officials say the blockade has reduced Iran's seaborne crude exports from 1.8 million bpd to near zero. Tehran also threatened a 24-month Hormuz transit ban starting January 1 on vessels calling at Israeli ports.",
+        "altSources": [
+          {
+            "publisher": "illuminem / CNBC",
+            "title": "Iran claims three oil tankers hit mines and caught fire in Hormuz",
+            "url": "https://illuminem.com/illuminemvoices/summary-iran-claims-three-oil-tankers-hit-mines-and-caught-fire-in-hormuz"
+          }
+        ]
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "UAE Confirms Jan 1, 2027 Paid Public & Private Sector New Year's Holiday",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/",
+        "publisher": "The National",
+        "date": "13 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "The UAE Government declared Friday, January 1, 2027 a paid holiday for both federal public and private sectors.",
+        "takeaway": "Locks in a three-day New Year weekend for UAE workforces and hospitality operators."
+      },
+      {
+        "id": "B2",
+        "headline": "Shell Weighs Majority Stake Sale in Idled Louisiana Convent Refinery",
+        "url": "https://www.oilandgasmiddleeast.com/news/convent-refinery-shell",
+        "publisher": "Oil & Gas Middle East",
+        "date": "14 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Final bids are due this month for Shell's idled Convent plant, with restart costs estimated at $1B–$1.5B (AED 3.67B–5.51B).",
+        "takeaway": "A restart could add 1% to U.S. refining capacity, relevant to global product margins watched by Gulf refiners."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Asia Stocks Bounce After 3.16% Weekly S&P Slide Ahead of Central Bank Week",
+        "url": "https://ddnews.gov.in/en/asia-stocks-bounce-eyes-on-central-banks-and-nvidia/",
+        "publisher": "DD News / Reuters",
+        "date": "14 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Asian equities rallied Monday following Wall Street's Friday chip rebound, though sentiment faces Oracle and Micron earnings plus three expected G7 rate hikes."
+      },
+      {
+        "id": "C2",
+        "headline": "Gold Rebounds Off One-Week Low as Hong Kong Wins LBMA Good Delivery License",
+        "url": "https://www.klsescreener.com/v2/news/view/1842343/Gold_rebounds_from_one_week_low_Fed_rate_outlook_in_spotlight",
+        "publisher": "KLSE Screener / Reuters",
+        "date": "14 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Spot gold ticked up 0.4% early Monday on Indian retail dip-buying while Hong Kong licensed LBMA's Good Delivery List for its new gold clearing system."
+      },
+      {
+        "id": "C3",
+        "headline": "Australian PM Albanese Urges Human Control of AI Amid Wave of Cyberattacks",
+        "url": "https://bworldonline.com/world/2026/12/14/800739/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks/",
+        "publisher": "BusinessWorld / Reuters",
+        "date": "14 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Ahead of G20 Miami AI discussions, Prime Minister Anthony Albanese called for binding human-in-the-loop safeguards as AI-assisted cyberattacks intensify."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "[AI & Tech]",
+        "headline": "Anthropic Surveys 490,074 Claude Users: AI Safety Ranks #1 Request",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "publisher": "TechCrunch",
+        "date": "13 Dec 2026",
+        "summary": "Anthropic's massive survey of Claude and Claude Code users found strong personal utility—contrasting with broader U.S. public skepticism—while placing safety atop user priorities."
+      },
+      {
+        "id": "D2",
+        "topic": "[AI & Tech]",
+        "headline": "OpenAI Reportedly Misses November Revenue Targets, Pins Hopes on 6.3 Astra",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "publisher": "TechCrunch",
+        "date": "12 Dec 2026",
+        "summary": "WSJ reporting indicates OpenAI's growth slowed sharply in November from summer highs, putting pressure on its newly launched 6.3 Astra model to reaccelerate enterprise sales."
+      },
+      {
+        "id": "D3",
+        "topic": "[EVs & Mobility]",
+        "headline": "GWM Hong Kong Shares Surge Over 14% After $622M Overseas Tax Subsidy",
+        "url": "https://cnevpost.com/2026/12/14/gwm-hk-shares-surge-receiving-overseas-tax-subsidy/",
+        "publisher": "CnEVPost",
+        "date": "14 Dec 2026",
+        "summary": "Great Wall Motor stock jumped 14.27% in Monday morning Hong Kong trading after disclosing a $622 million overseas tax subsidy bolstering its export margins."
+      },
+      {
+        "id": "D4",
+        "topic": "[EVs & Mobility]",
+        "headline": "Nio Releases Official Images of All-New Mid-to-Large ET5 Touring Wagon",
+        "url": "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/",
+        "publisher": "CnEVPost",
+        "date": "14 Dec 2026",
+        "summary": "Nio previewed its upsized all-new ET5 Touring electric wagon with new exterior and towing details ahead of its full unveiling this Saturday, Dec 19."
+      },
+      {
+        "id": "D5",
+        "topic": "[Investing]",
+        "headline": "Wall Street Sees S&P 500 Near 8,600 by End of 2027 (+18.5% Implied)",
+        "url": "https://www.fool.com/investing/2026/12/13/wall-street-sees-the-s-and-p-500-near-8600-by-the-end-of-2027-earnings-have-to-do-the-heavy-lifting/",
+        "publisher": "The Motley Fool",
+        "date": "13 Dec 2026",
+        "summary": "Median 2027 strategist targets imply an 18.5% gain driven by projected 16% S&P 500 EPS growth—down from 34% in 2026—putting earnings under the microscope."
+      },
+      {
+        "id": "D6",
+        "topic": "[Investing]",
+        "headline": "Fed's 12–0 Hike Triggers 3.16% Weekly S&P Drop Ahead of Oracle & Micron",
+        "url": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-from-fed-day-to-thursdays-selloff-14-december-26",
+        "publisher": "TCM Wealth Advisors",
+        "date": "14 Dec 2026",
+        "summary": "With the Fed's target range at 4.00%–4.25% and two more 2027 hikes projected, investors look to Tuesday's PPI, Wednesday's retail sales, and Oracle/Micron/Nike earnings."
+      },
+      {
+        "id": "D7",
+        "topic": "[AI Productivity]",
+        "headline": "Microsoft AI Lead Predicts Agents Will Replace React With Solid & Rust in 2027",
+        "url": "https://www.windowslatest.com/2026/12/13/microsoft-ai-product-lead-says-react-is-dead-in-the-ai-era-though-microsofts-teams-app-is-built-on-react/",
+        "publisher": "Windows Latest",
+        "date": "13 Dec 2026",
+        "summary": "A Microsoft Copilot product lead argued autonomous coding agents will erode React's ecosystem moat in 2027 as engineers increasingly supervise agent-written software."
+      },
+      {
+        "id": "D8",
+        "topic": "[AI Productivity]",
+        "headline": "ChatGPT, Claude & Copilot at Work: Updated 2026 Enterprise GDPR & Data Boundary Rules",
+        "url": "https://www.aiware.de/en/blog/chatgpt-dsgvo-unternehmen.html",
+        "publisher": "AIWARE",
+        "date": "13 Dec 2026",
+        "summary": "Side-by-side compliance audit comparing Microsoft Copilot's EU Data Boundary DPA against ChatGPT Business's temporary U.S. abuse-monitoring retention and Claude routing."
+      },
+      {
+        "id": "D9",
+        "topic": "[Leadership]",
+        "headline": "Warren Buffett Made 99.9% of His $157.5B Fortune After Age 50",
+        "url": "https://fortune.com/2026/12/12/warren-buffett-fortune-after-50-compounding/",
+        "publisher": "Fortune",
+        "date": "12 Dec 2026",
+        "summary": "A look at patience, capital allocation, and Berkshire Hathaway's $371.4B-revenue leadership handover to CEO Greg Abel in 2026."
+      },
+      {
+        "id": "D10",
+        "topic": "[Gaming]",
+        "headline": "Xbox Reverses Accidental 2-Day Bans Triggered by GTA 6 Achievement",
+        "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update",
+        "publisher": "Windows Central",
+        "date": "14 Dec 2026",
+        "summary": "Microsoft confirmed early Dec 14 that automated moderation mistakenly suspended Xbox accounts unlocking a profanity-titled GTA 6 achievement and began reversing bans."
+      },
+      {
+        "id": "D11",
+        "topic": "[Gaming]",
+        "headline": "The Witcher 4 Devs Explain Casting Lady Gaga as Governor Aurelia Vanderhoof",
+        "url": "https://ixbt.games/en/news/2026/12/14/the-witcher-4-creators-explain-why-they-cast-lady-gaga-in-one-of-the-key-roles.html",
+        "publisher": "iXBT.games / IGN",
+        "date": "14 Dec 2026",
+        "summary": "Narrative director Philipp Weber said Cintra's calculating governor was written as a central character long before Lady Gaga was brought into the role."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Mon–Tue 14–15 Dec · Evening UAE",
+        "title": "G20 Miami Leaders' Summit & Oracle Earnings",
+        "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit",
+        "why": "Sheikh Khaled represents the UAE on AI and energy security while Oracle kicks off a pivotal enterprise-AI earnings week."
+      },
+      {
+        "id": "E2",
+        "date": "Thu 17 Dec · 16:00–17:15 UAE",
+        "title": "BoE & ECB Rate Decisions + Lutnick Senate Nvidia Testimony",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/14/g7-central-banks-set-for-synchronised-rate-hikes",
+        "why": "Synchronized European hikes test global yields just as Commerce Secretary Lutnick testifies on Nvidia chip controls."
+      },
+      {
+        "id": "E3",
+        "date": "Fri 18 Dec · 01:00–07:00 UAE",
+        "title": "Micron & Nike Earnings + Bank of Japan Rate Decision",
+        "url": "https://tcmwealthadvisors.com/blog/week-in-perspective-or-from-fed-day-to-thursdays-selloff-14-december-26",
+        "why": "Micron tests AI memory demand after U.S. close before the BoJ's expected hike moves USD/JPY (161.39)."
+      },
+      {
+        "id": "E4",
+        "date": "Sat 19 Dec · Afternoon UAE",
+        "title": "Nio All-New ET5 Touring Global Debut",
+        "url": "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/",
+        "why": "Full specs and pricing for Nio's upsized mid-to-large electric wagon with new towing capability."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-13",
     "dateMeta": {
       "iso": "2026-12-13",
