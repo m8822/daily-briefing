@@ -1,5 +1,339 @@
 [
   {
+    "dateIso": "2026-12-15",
+    "dateMeta": {
+      "iso": "2026-12-15",
+      "short": "15 Dec 2026",
+      "day": "Tuesday",
+      "dayShort": "Tue",
+      "monthDay": "Dec 15"
+    },
+    "title": "Daily Briefing | 15 Dec 2026 | 08:00 UAE",
+    "storyCount": 23,
+    "morningPulse": [
+      {
+        "name": "Gold",
+        "price": "$3,695.81/oz",
+        "pct": "+0.87%",
+        "url": "https://tradingeconomics.com/commodity/gold",
+        "source": "Trading Economics (Tue Dec 15)"
+      },
+      {
+        "name": "Silver",
+        "price": "$42.01/oz",
+        "pct": "+0.18%",
+        "url": "https://tradingeconomics.com/commodity/silver",
+        "source": "Trading Economics (Tue Dec 15)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "161.76",
+        "pct": "-0.01%",
+        "url": "https://www.google.com/finance/quote/USD-JPY",
+        "source": "Google Finance (Live Tue)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$84.71/bbl",
+        "pct": "-0.08%",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+        "source": "Trading Economics (Tue Dec 15)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "6,984.58",
+        "pct": "-1.15%",
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "source": "Google Finance (Mon close)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "4.85%",
+        "pct": "-1.22%",
+        "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+        "source": "Trading Economics (-6 bps Tue)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "25,951.63",
+        "pct": "-1.37%",
+        "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
+        "source": "Google Finance (Mon close)"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$44,966.40",
+        "pct": "-1.61%",
+        "url": "https://www.google.com/finance/quote/BTC-USD",
+        "source": "Google Finance (Live Tue)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$81.99/bbl",
+        "pct": "-4.28%",
+        "url": "https://oilprice.com/futures/murban",
+        "source": "Oilprice Platts M1 (Latest)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "Oracle Q2 Revenue Surges 38% to $22.1B on AI Cloud Demand, Lifting Futures After Tech Slide",
+        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/",
+        "publisher": "BNN Bloomberg / Reuters",
+        "date": "15 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "AI & Earnings",
+        "facts": [
+          "Oracle reported fiscal Q2 revenue (ended Nov 30) up 38% YoY to $22.1 billion—beating the $21.32 billion LSEG consensus—and guided Q3 revenue above Wall Street estimates.",
+          "Shares rose roughly 2.6%–4% in extended trading, offering a counterweight to investor doubts over whether unprofitable AI labs like OpenAI can fund long-term cloud commitments."
+        ],
+        "whyItMatters": "Strong hyperscale cloud conversion reassures enterprise AI buyers and sovereign data-center investors across the Gulf after last week's sharp tech selloff.",
+        "perplexitySummary": "Oracle delivered a 38% jump in fiscal Q2 revenue to $22.1 billion and issued above-consensus Q3 guidance on surging AI cloud demand. The beat lifted Oracle shares in after-hours trading and stabilized U.S. equity futures following Monday's tech-led market drop.",
+        "altSources": []
+      },
+      {
+        "id": "A2",
+        "headline": "G20 Miami Opens With U.S.–Vietnam Boeing & Tariff Pact Ahead of Trump–Xi Dinner",
+        "url": "https://apnews.com/live/trump-g20-politics-news-updates-12-14-2026",
+        "publisher": "Associated Press",
+        "date": "15 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "G20 Miami",
+        "facts": [
+          "President Donald Trump and Vietnamese President To Lam signed a bilateral trade pact on G20 Day 1 featuring Boeing aircraft purchases and the removal of nearly all tariffs on U.S. goods.",
+          "Day 2 centers on a planned U.S.–India trade signing, a private dinner between Trump and Chinese President Xi Jinping aimed at extending the bilateral trade truce, and talks with Turkey's Erdogan."
+        ],
+        "whyItMatters": "Bilateral tariff rollbacks and aviation deals at Miami signal Washington's preferred transactional trade template as GCC states negotiate AI and industrial corridors.",
+        "perplexitySummary": "The G20 Leaders' Summit opened in Miami with President Trump announcing a U.S.–Vietnam trade agreement combining Boeing plane orders with broad tariff cuts on American goods. Attention now turns to Day 2's India trade pact signing and a closely watched private dinner between Trump and Xi Jinping.",
+        "altSources": [
+          {
+            "publisher": "Anadolu Agency",
+            "title": "Trump to host Xi for dinner at G20 summit, US hopes to extend trade truce",
+            "url": "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
+          }
+        ]
+      },
+      {
+        "id": "A3",
+        "headline": "UAE's Etisalat (e&) Acquires 25% Stake in Iraq's iQ Group for $85M With Path to 51% Control",
+        "url": "https://www.thenationalnews.com/future/technology/2026/12/14/uaes-etisalat-takes-25-stake-in-iraqi-firm-to-broaden-investment-portfolio/",
+        "publisher": "The National",
+        "date": "14 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "UAE & Telecoms",
+        "facts": [
+          "Abu Dhabi-headquartered Etisalat (e&) acquired a 25% stake in Iraqi telecoms operator iQ Group at a $300 million pre-funding valuation, paying $85 million upfront ($40M primary, $45M secondary equity).",
+          "The agreement includes a structured pathway for e& to lift its shareholding to a 51% majority stake in 2028, targeting enterprise, B2C connectivity, and fintech growth."
+        ],
+        "whyItMatters": "Deploying Abu Dhabi capital into Iraq's fiber and digital backbone extends UAE telecom and fintech influence into one of MENA's largest under-penetrated markets.",
+        "perplexitySummary": "Abu Dhabi's Etisalat has invested $85 million upfront for a 25% stake in Iraqi telecoms firm iQ Group at a $300 million pre-funding valuation, with an option to reach 51% ownership in 2028. The acquisition expands e&'s regional connectivity, enterprise cloud, and fintech footprint.",
+        "altSources": []
+      },
+      {
+        "id": "A4",
+        "headline": "AI-Driven 'NemesIIS' Cyberattacks Hit Government Agencies as G20 Leaders Warn on Automated Hacks",
+        "url": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
+        "publisher": "CNET",
+        "date": "15 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "AI & Security",
+        "facts": [
+          "A wave of attacks targeting government agencies has been linked to a critical flaw dubbed NemesIIS, which allows remote code execution from a single crafted web request.",
+          "Microsoft confirmed attackers are using automated AI tools such as Artex to discover and exploit unpatched servers far faster than human defenders, prompting urgent G20 safety warnings."
+        ],
+        "whyItMatters": "Automated AI exploit chains compress patch windows to hours, raising immediate governance and compliance urgency for enterprise IT and critical energy infrastructure.",
+        "perplexitySummary": "World leaders gathering at the G20 summit issued urgent warnings after AI-driven cyberattacks exploiting a critical flaw called NemesIIS struck government agencies. Microsoft confirmed hackers are deploying automated AI tools like Artex to compromise unpatched servers at unprecedented speed.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "S&P 500 Breaks Below 7,000 (-1.15%) as Nvidia Drops 3.1% and Nscale Pauses Data Center",
+        "url": "https://wealthinsights.metrobank.com.ph/news/us-stocks-wall-street-indexes-fall-1percent-as-ai-concerns-persist",
+        "publisher": "Metrobank / Reuters",
+        "date": "15 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Global Wire",
+        "tag": "Wall Street & AI",
+        "facts": [
+          "The S&P 500 fell 1.15% to 6,984.58 and the Nasdaq Composite slid 1.18% on Monday as chipmakers dropped 3.1%, leaving the S&P 500 up just 2% YTD and banks deeper in a bear market (-2.3%).",
+          "Nvidia slid 3.1% after flagging AI financing risks in a delayed filing and Nvidia-backed Nscale paused a West Virginia data center over a funding crunch, while Anthropic rose 1.3% as Morgan Stanley and Jefferies initiated bullish coverage."
+        ],
+        "whyItMatters": "Cracks in neocloud project financing and bank equities raise the bar for capital discipline ahead of Thursday's Senate Nvidia hearing and global central-bank hikes.",
+        "perplexitySummary": "Wall Street fell more than 1% Monday—pushing the S&P 500 below 7,000—as Nvidia dropped 3.1% amid export-control scrutiny and a funding pause at Nvidia-backed Nscale's West Virginia data center. Bucking the selloff, newly public Anthropic gained 1.3% after bullish Wall Street initiations.",
+        "altSources": []
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "Sheikh Khaled Tells G20 Opening Session Economic Growth Rests on Trust, Openness & AI",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/14/sheikh-khaled-tells-g20-economic-growth-is-founded-on-trust-openness-and-partnership/",
+        "publisher": "The National",
+        "date": "15 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Addressing the G20 opening session in Florida, Abu Dhabi Crown Prince Sheikh Khaled emphasized AI-driven productivity and open international partnerships.",
+        "takeaway": "Positions the UAE as a bridge between Western and Asian capital ahead of the UK's 2027 G20 presidency."
+      },
+      {
+        "id": "B2",
+        "headline": "UAE–Azerbaijan CEPA Bearing Fruit as Baku Praises Abu Dhabi's XRG Investment",
+        "url": "https://www.thenationalnews.com/business/economy/2026/12/14/uae-azerbaijan-cepa-is-bearing-fruit-bakus-economy-minister-says/",
+        "publisher": "The National",
+        "date": "15 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Speaking in Miami Beach, Azerbaijan's Economy Minister Mikayil Jabbarov highlighted rising bilateral trade and ADNOC-backed XRG energy investments.",
+        "takeaway": "Demonstrates accelerating commercial returns from Abu Dhabi's CEPA network and XRG's international energy expansion."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Trump to Host Xi for Private G20 Dinner as Washington Eyes China Trade Truce Extension",
+        "url": "https://www.aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960",
+        "publisher": "Anadolu Agency",
+        "date": "14 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "U.S. officials described the small bilateral dinner as a trade stocktaking reciprocating last month's Shenzhen lunch, while keeping chip export controls off the negotiating table."
+      },
+      {
+        "id": "C2",
+        "headline": "Modi–Trump Bilateral & India Trade Deal Signing Set for G20 Miami Sidelines",
+        "url": "https://www.hindustantimes.com/world-news/moditrump-meeting-us-china-trade-truce-nvidia-row-what-to-watch-at-g20-101797163930644.html",
+        "publisher": "Hindustan Times",
+        "date": "14 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Trump and Indian PM Narendra Modi are scheduled to finalize a bilateral trade pact on the G20 sidelines amid active tariff, AI, and Iran-war diplomacy."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "[AI & Tech]",
+        "headline": "Google Launches 'Gemini Agent' for Continuous Multi-Task Execution & Business Calls",
+        "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+        "publisher": "Engadget",
+        "date": "14 Dec 2026",
+        "summary": "Google rolled out a proactive Gemini Agent operating across a continuous thread—capable of calling businesses by phone to verify stock or book appointments."
+      },
+      {
+        "id": "D2",
+        "topic": "[AI & Tech]",
+        "headline": "Samsung Files 'Galaxy Z Flex' Trademarks Across UK, EU, Australia & South Korea",
+        "url": "https://www.androidauthority.com/samsung-galaxy-z-flex-trademark-3746043/",
+        "publisher": "Android Authority",
+        "date": "14 Dec 2026",
+        "summary": "Coordinated December trademark filings explicitly covering smartphones fuel expectations that Samsung is preparing its first commercial rollable or wide-fold device."
+      },
+      {
+        "id": "D3",
+        "topic": "[EVs & Mobility]",
+        "headline": "Nio Firefly Now Lets Existing Owners Upgrade Standard Batteries to 60-kWh Packs",
+        "url": "https://cnevpost.com/2026/12/15/nio-firefly-allows-upgrade-standard-range-batteries-long-range/",
+        "publisher": "CnEVPost",
+        "date": "15 Dec 2026",
+        "summary": "BaaS renters can upgrade to 60-kWh long-range packs for a 3,000 yuan ($447) fee (monthly rent rises from 399 to 599 yuan), while buyers can permanently upgrade for 17,000 yuan."
+      },
+      {
+        "id": "D4",
+        "topic": "[EVs & Mobility]",
+        "headline": "Buick to Take Electra E7 Global After China Deliveries Surpass 40,000 Units",
+        "url": "https://cnevpost.com/2026/12/14/buick-to-take-electra-e7-global/",
+        "publisher": "CnEVPost",
+        "date": "14 Dec 2026",
+        "summary": "GM's China-developed Electra E7 crossed 40,000 domestic deliveries, prompting Buick to prepare international exports as legacy OEMs leverage China EV platforms."
+      },
+      {
+        "id": "D5",
+        "topic": "[AI Productivity]",
+        "headline": "Microsoft Reactor Showcases 'New Microsoft 365 Copilot' With Cowork & Autopilot Today",
+        "url": "https://developer.microsoft.com/reactor/events/27796?ref=shuzhipunk.com",
+        "publisher": "Microsoft Reactor",
+        "date": "15 Dec 2026",
+        "summary": "Today's 17:30 UAE session demonstrates Copilot Cowork, Code, and Autopilot agents designed to shift enterprises from AI-assisted tasks to automated workflows."
+      },
+      {
+        "id": "D6",
+        "topic": "[AI Productivity]",
+        "headline": "Google Calendar Rolls Out One-Click Temporary Time Zone Switching Globally",
+        "url": "https://www.androidauthority.com/google-calendar-temporary-time-zone-switching-3746329/",
+        "publisher": "Android Authority",
+        "date": "15 Dec 2026",
+        "summary": "Personal and Workspace users can now temporarily preview schedules in another time zone without disrupting primary notification settings."
+      },
+      {
+        "id": "D7",
+        "topic": "[Leadership]",
+        "headline": "Glean Survey of 6,000 Workers: 44% Say AI Is a Fairer Boss Than Overloaded Managers",
+        "url": "https://fortune.com/2026/12/14/managers-ai-bosses-what-to-automate-augment-glean-work-ai/",
+        "publisher": "Fortune",
+        "date": "14 Dec 2026",
+        "summary": "Thinned management layers have left bosses stretched, yet 51% of workers still say AI has automated tasks they would rather keep human."
+      },
+      {
+        "id": "D8",
+        "topic": "[Gaming]",
+        "headline": "Xbox on PC Tests Rust-Rewritten App Delivering Major Performance Gains",
+        "url": "https://www.windowscentral.com/gaming/xbox/xbox-on-pc-now-has-a-rust-version-in-testing-with-huge-performance-gains",
+        "publisher": "Windows Central",
+        "date": "15 Dec 2026",
+        "summary": "Microsoft is testing a native Rust rebuild of its sluggish Windows Xbox app, cutting memory overhead and speeding up library navigation."
+      },
+      {
+        "id": "D9",
+        "topic": "[Gaming]",
+        "headline": "World of Warcraft Scraps Forced 8-Week Patch Deadline to Prioritize Quality",
+        "url": "https://www.windowscentral.com/gaming/blizzard/world-of-warcraft-kills-its-8-week-patch-deadline-promising-quality-over-quantity",
+        "publisher": "Windows Central",
+        "date": "15 Dec 2026",
+        "summary": "Incoming Executive Producer Ion Hazzikostas ended Blizzard's rigid 8-week cadence following player feedback after BlizzCon 2026's World of Warcraft Forever reveal."
+      },
+      {
+        "id": "D10",
+        "topic": "[Gaming]",
+        "headline": "First Trailer for 'The Lord of the Rings: The Hunt for Gollum' Reveals Young Aragorn",
+        "url": "https://me.ign.com/en/untitled-lord-of-the-rings-peter-jackson-project/250575/the-lord-of-the-rings-the-hunt-for-gollum-trailer-reveals-first-look-at-younger-aragorn-gandalf-and",
+        "publisher": "IGN Middle East",
+        "date": "15 Dec 2026",
+        "summary": "The debut teaser showcases Jamie Dornan as a younger Aragorn alongside Ian McKellen's Gandalf, accompanied by Middle East theatrical release details."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Tue 15 Dec · 17:30 UAE",
+        "title": "U.S. November PPI & G20 Miami Day 2 (Trump–Xi Dinner & India Pact)",
+        "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+        "why": "Wholesale inflation data tests the 4.85% 10Y Treasury yield just as Trump and Xi discuss extending the U.S.–China trade truce."
+      },
+      {
+        "id": "E2",
+        "date": "Wed 16 Dec · 17:30 UAE",
+        "title": "U.S. November Retail Sales & Industrial Production",
+        "url": "https://wealthinsights.metrobank.com.ph/news/us-stocks-wall-street-indexes-fall-1percent-as-ai-concerns-persist",
+        "why": "Key consumer-spending check after the Fed's quarter-point hike and S&P 500's break below 7,000."
+      },
+      {
+        "id": "E3",
+        "date": "Thu 17 Dec · 16:00–17:15 UAE",
+        "title": "BoE & ECB Rate Decisions + Lutnick Senate Nvidia Hearing + Micron Earnings",
+        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/14/oracle-forecasts-third-quarter-revenue-above-estimates-on-ai-cloud-demand/",
+        "why": "Triple-catalyst day spanning European rate hikes, Nvidia export-control testimony, and AI memory bellwether Micron after U.S. close."
+      },
+      {
+        "id": "E4",
+        "date": "Fri–Sat 18–19 Dec · Morning / Afternoon UAE",
+        "title": "Bank of Japan Rate Decision (Fri) & Nio Day ET5 Touring Debut (Sat)",
+        "url": "https://cnevpost.com/2026/12/15/nio-firefly-allows-upgrade-standard-range-batteries-long-range/",
+        "why": "Expected BoJ hike drives USD/JPY (161.76) before Nio unveils its upsized ET5 Touring wagon at Nio Day."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-14",
     "dateMeta": {
       "iso": "2026-12-14",
