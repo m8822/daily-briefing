@@ -1,5 +1,303 @@
 [
   {
+    "dateIso": "2026-12-16",
+    "dateMeta": {
+      "iso": "2026-12-16",
+      "short": "16 Dec 2026",
+      "day": "Wednesday",
+      "dayShort": "Wed",
+      "monthDay": "Dec 16"
+    },
+    "title": "Daily Briefing | 16 Dec 2026 | 08:00 UAE",
+    "storyCount": 18,
+    "morningPulse": [
+      {
+        "name": "Bitcoin",
+        "price": "$45,117.88",
+        "pct": "+1.99%",
+        "url": "https://www.google.com/finance/quote/BTC-USD",
+        "source": "Google Finance (Live Wed)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$83.62/bbl",
+        "pct": "+0.54%",
+        "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+        "source": "Trading Economics (Wed Dec 16)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "161.95",
+        "pct": "+0.09%",
+        "url": "https://www.google.com/finance/quote/USD-JPY",
+        "source": "Google Finance (Live Wed)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "4.85%",
+        "pct": "+0.01%",
+        "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+        "source": "Trading Economics (Near 3M low)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,690.85/oz",
+        "pct": "-0.36%",
+        "url": "https://tradingeconomics.com/commodity/gold",
+        "source": "Trading Economics (Wed Dec 16)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "25,728.48",
+        "pct": "-0.86%",
+        "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
+        "source": "Google Finance (Tue close)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "6,893.46",
+        "pct": "-1.30%",
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "source": "Google Finance (Tue close)"
+      },
+      {
+        "name": "Silver",
+        "price": "$42.15/oz",
+        "pct": "-1.46%",
+        "url": "https://tradingeconomics.com/commodity/silver",
+        "source": "Trading Economics (Wed Dec 16)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$81.99/bbl",
+        "pct": "-4.28%",
+        "url": "https://oilprice.com/futures/murban",
+        "source": "Oilprice Platts M1 (Latest)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "G20 Names Saudi Arabia 2030 Host & Presses for Freedom of Navigation in Strait of Hormuz",
+        "url": "https://www.thenationalnews.com/news/us/2026/12/15/saudi-arabia-g20-2030/",
+        "publisher": "The National",
+        "date": "16 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "GCC & G20",
+        "facts": [
+          "Closing the Miami summit, G20 leaders confirmed Saudi Arabia will host the 2030 G20 Leaders' Summit—aligning with the culmination of Vision 2030—following the UK (2027), South Korea (2028), and Mexico (2029).",
+          "The Doral Declaration—endorsed by the 19 G20 members plus the UAE, Qatar, and 16 guest nations—also pressed for freedom of navigation in the Strait of Hormuz and Bab Al Mandeb."
+        ],
+        "whyItMatters": "Placing Gulf maritime security and a 2030 Riyadh presidency inside the final G20 text anchors GCC economic diplomacy at the center of global trade corridors.",
+        "perplexitySummary": "G20 leaders closed the Miami summit by selecting Saudi Arabia to host the 2030 G20 Leaders' Summit and calling for freedom of navigation in the Strait of Hormuz and Bab Al Mandeb. The UAE and Qatar joined 16 guest nations in endorsing the Doral Declaration alongside the UK, South Korea, and Mexico's upcoming presidencies.",
+        "altSources": [
+          {
+            "publisher": "White House",
+            "title": "DORAL DECLARATION (Official Text)",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+          }
+        ]
+      },
+      {
+        "id": "A2",
+        "headline": "OpenAI Proposes Federal AI Regulator With Inspection Powers as Altman & Brockman Pitch Congress",
+        "url": "https://casrai.org/news/openai-proposes-federal-ai-agency-inspection-powers-december-2026",
+        "publisher": "CASRAI / AP",
+        "date": "16 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "AI Regulation",
+        "facts": [
+          "OpenAI CEO Sam Altman and President Greg Brockman pitched both chambers of Congress on Dec 15 to create a federal AI agency empowered to inspect frontier model development and halt unsafe advances.",
+          "The proposal shifts OpenAI from voluntary standards toward mandatory government safety checkpoints just as the G20's Doral Declaration affirmed national—rather than global—AI policymaking."
+        ],
+        "whyItMatters": "A U.S. federal inspection regime for frontier AI would set de facto compliance benchmarks for sovereign cloud deployments and regulated enterprises worldwide.",
+        "perplexitySummary": "OpenAI leaders Sam Altman and Greg Brockman took a proposal to Capitol Hill on December 15 calling for a federal AI regulator with authority to inspect frontier development and enforce safety checkpoints. The pitch arrives as the G20 Doral Declaration leaves AI regulation to national governments.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "S&P 500 Drops 1.30% to 6,893 & Dow Turns Negative YTD Despite Oracle's 9.86% Jump",
+        "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+        "publisher": "Investing.com / Reuters",
+        "date": "16 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "Wall Street & Fed",
+        "facts": [
+          "Even as Oracle surged 9.86% and Anthropic gained 4.88%, the S&P 500 fell 1.30% to 6,893.46, Nvidia slid 3.56%, financials fell for a fifth straight day (-1.6%), and the Dow turned negative for 2026.",
+          "November PPI came in at +5.7% YoY with sticky services inflation, prompting NY Fed President John Williams to signal more 2027 hikes (CME January hike odds jumped to 82.7%) as J.P. Morgan cut its S&P 500 target to 7,700 and Jefferies trimmed to 8,200."
+        ],
+        "whyItMatters": "An 82.7% market-implied probability of a January Fed hike locks in tighter USD/AED liquidity and pressures equity multiples heading into 2027.",
+        "perplexitySummary": "U.S. equities closed sharply lower Tuesday despite a 9.86% post-earnings rally in Oracle, sending the S&P 500 down 1.30% to 6,893.46 and pushing the Dow negative year-to-date. Sticky services PPI inflation (+5.7% YoY) and hawkish remarks from NY Fed President John Williams lifted January Fed rate-hike odds to 82.7%.",
+        "altSources": []
+      },
+      {
+        "id": "A4",
+        "headline": "AD Ports Delists From Abu Dhabi Securities Exchange (ADX) Following L'imad Acquisition",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/16/ad-ports-delists-from-adx-after-limad-acquisition/",
+        "publisher": "The National",
+        "date": "16 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "Abu Dhabi Markets",
+        "facts": [
+          "Abu Dhabi maritime and logistics powerhouse AD Ports Group formally delisted from the Abu Dhabi Securities Exchange (ADX) following its acquisition by L'imad.",
+          "The transition takes one of Abu Dhabi's flagship trade-infrastructure champions private under sovereign-aligned ownership."
+        ],
+        "whyItMatters": "Taking AD Ports private reshapes ADX's industrial weighting while giving Abu Dhabi's logistics arm greater long-horizon flexibility for global port acquisitions.",
+        "perplexitySummary": "AD Ports Group has delisted from the Abu Dhabi Securities Exchange (ADX) following the completion of its acquisition by L'imad. The move transitions Abu Dhabi's flagship ports and logistics operator off the public exchange into private ownership.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "Tesla Wins Preliminary Approval to Deploy Assisted Driving in the EU as Soon as Next Month",
+        "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/",
+        "publisher": "Engadget",
+        "date": "15 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "EVs & Autonomy",
+        "facts": [
+          "Tesla secured preliminary regulatory approval to roll out its advanced assisted-driving software across the European Union.",
+          "Over-the-air deployment to European customer vehicles could begin as early as January 2027, closing a long regulatory gap with U.S. and China FSD rollouts."
+        ],
+        "whyItMatters": "EU approval sets a major regulatory precedent that typically accelerates GCC and UAE homologation timelines for advanced hands-on/hands-off ADAS features.",
+        "perplexitySummary": "Tesla has won preliminary regulatory approval to deploy its assisted-driving software in the European Union, with initial customer rollouts potentially starting next month. The milestone clears a long-standing regulatory hurdle as Tesla expands supervised autonomy outside North America and China.",
+        "altSources": []
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "Iran-Backed Kataib Hezbollah Refuses to Leave Iraq's Jurf Al Sakhar as Ruling Coalition Backs PM",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/15/iraqs-ruling-coalition-backs-al-zaidis-push-to-assert-state-authority/",
+        "publisher": "The National",
+        "date": "16 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Kataib Hezbollah defied Baghdad's Dec 15 withdrawal deadline even after Iraq's ruling Shiite Co-ordination Framework backed PM Ali Al Zaidi.",
+        "takeaway": "Raises near-term standoff risk in Iraq as Baghdad moves to dismantle militia-linked brigades."
+      },
+      {
+        "id": "B2",
+        "headline": "G20 Miami Shows UAE's 'Trust, Openness & Partnership' Model Thrives as Globalism Adapts",
+        "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/16/g20-us-uae-globalisation-world-economy/",
+        "publisher": "The National",
+        "date": "16 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "With the World Bank and IMF uninvited and U.S. VP Vance declaring 'globalism is over,' the UAE pairs Make it in the Emirates with open trade.",
+        "takeaway": "Highlights how Abu Dhabi balances domestic industrial policy with bilateral trade and AI partnerships."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Trump Rejects Broad Global AI Rules as G20 Doral Declaration Backs National Sovereignty",
+        "url": "https://casrai.org/news/trump-g20-global-ai-rules-national-sovereignty-december-2026",
+        "publisher": "CASRAI",
+        "date": "16 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "G20 leaders committed to voluntary best-practice sharing while preserving national AI policies—using the U.S. presidency's preferred term 'Super Intelligence (SI)' throughout the text."
+      },
+      {
+        "id": "C2",
+        "headline": "White House Publishes Full G20 Doral Declaration Endorsed by 35+ Nations Including UAE",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+        "publisher": "White House",
+        "date": "15 Dec 2026",
+        "sourceType": "Official",
+        "summary": "Official summit text locks in UK (2027), South Korea (2028), Mexico (2029), and Saudi Arabia (2030) host years while committing all four to retain Poland as a guest."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "[AI & Tech]",
+        "headline": "A New Kind of Cyberattack Is Targeting AI Coding Agents",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+        "publisher": "TechCrunch",
+        "date": "16 Dec 2026",
+        "summary": "Security researchers warn adversaries are exploiting autonomous coding agents via poisoned instructions and repositories to hijack developer workflows."
+      },
+      {
+        "id": "D2",
+        "topic": "[AI Productivity]",
+        "headline": "Gemini Notebook Prepares 'Immersive Audio Overviews' With Music & Captioned Video Exports",
+        "url": "https://www.androidauthority.com/gemini-notebook-immersive-audio-overviews-background-music-leak-3746702/",
+        "publisher": "Android Authority",
+        "date": "15 Dec 2026",
+        "summary": "Leaks show multi-speaker audio shows with custom music, speed, voice, and host controls plus captioned video downloads—following Gemini 4's 93% hallucination drop."
+      },
+      {
+        "id": "D3",
+        "topic": "[EVs & Mobility]",
+        "headline": "BYD Launches Third-Gen Qin Plus EV in China Starting Below $15,000",
+        "url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev-china/",
+        "publisher": "CnEVPost",
+        "date": "16 Dec 2026",
+        "summary": "BYD refreshed its mass-market Qin Plus EV sedan below $15,000 (~AED 55,000) to defend domestic volume as China's EV price war intensifies into 2027."
+      },
+      {
+        "id": "D4",
+        "topic": "[EVs & Mobility]",
+        "headline": "China EV Battery Installations Hit Record 123.3 GWh in Nov; CATL (42.74%) Widens Lead Over BYD",
+        "url": "https://cnevpost.com/2026/12/15/top-ev-battery-makers-share-china-nov-2026/",
+        "publisher": "CnEVPost",
+        "date": "15 Dec 2026",
+        "summary": "Domestic installations jumped 31.8% YoY (88.2% LFP), with CATL stretching its lead over BYD (18.65%) to 24.09 percentage points after 5 months of narrowing."
+      },
+      {
+        "id": "D5",
+        "topic": "[Leadership]",
+        "headline": "CEOs Are Cutting Jobs to Fund AI—And Have No Idea How to Retrain the Workers They Keep",
+        "url": "https://fortune.com/2026/12/15/ceos-ai-spending-retrain-or-replace-jobs/",
+        "publisher": "Fortune",
+        "date": "15 Dec 2026",
+        "summary": "As AI capex crowds out operating budgets, executives expect near-term headcount reductions while struggling to build scalable reskilling programs for remaining staff."
+      },
+      {
+        "id": "D6",
+        "topic": "[Gaming]",
+        "headline": "Disney Confirms Avengers: Doomsday Post-Credits Scene Limited Only to Infinity Vision Screenings",
+        "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
+        "publisher": "IGN",
+        "date": "16 Dec 2026",
+        "summary": "Disney verified to IGN that the MCU tentpole's post-credits stinger will only play in premium Infinity Vision theaters when it opens Friday, sparking fan backlash."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Wed 16 Dec · 17:30 UAE",
+        "title": "U.S. November Retail Sales & Industrial Production",
+        "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+        "why": "Key consumer resilience test after sticky 5.7% YoY PPI pushed January Fed rate-hike odds to 82.7%."
+      },
+      {
+        "id": "E2",
+        "date": "Thu 17 Dec · 16:00–17:15 UAE",
+        "title": "BoE & ECB Rate Decisions + Lutnick Senate Nvidia Hearing + Micron Earnings",
+        "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+        "why": "Triple-catalyst session spanning expected European rate hikes, Nvidia export-control testimony, and Micron AI memory results."
+      },
+      {
+        "id": "E3",
+        "date": "Fri 18 Dec · ~07:00 UAE",
+        "title": "Bank of Japan Rate Decision & Avengers: Doomsday Global Release",
+        "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
+        "why": "Expected BoJ tightening directly moves USD/JPY (161.95) and global carry-trade liquidity."
+      },
+      {
+        "id": "E4",
+        "date": "Sat 19 Dec · Afternoon UAE",
+        "title": "Nio Day 2026: All-New ET5 Touring Global Debut",
+        "url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev-china/",
+        "why": "Nio unveils full specs and pricing for its upsized electric wagon amid intensifying China EV competition."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-15",
     "dateMeta": {
       "iso": "2026-12-15",
