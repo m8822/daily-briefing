@@ -28,8 +28,8 @@ A structured, zero-dependency static news hub for your Daily Interest Briefings�
    git init -b main
    git add .
    git commit -m "Initial Daily Briefing site (Dec 4–12, 2026)"
-   git remote add origin https://github.com/m8822/daily-briefing.git
+   git remote add origin https://github.com/<your-username>/daily-briefing.git
    git push -u origin main
    ```
 3. In your repo on GitHub, go to **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
-4. Your site will deploy automatically to `https://m8822.github.io/daily-briefing/`.
+4. Your site will deploy automatically to `https://<your-username>.github.io/daily-briefing/`.

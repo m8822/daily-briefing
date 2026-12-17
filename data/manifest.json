@@ -1,5 +1,179 @@
 [
   {
+    "dateIso": "2026-12-17",
+    "dateMeta": {
+      "iso": "2026-12-17",
+      "short": "17 Dec 2026",
+      "day": "Thursday",
+      "dayShort": "Thu",
+      "monthDay": "Dec 17"
+    },
+    "title": "Daily Briefing | 17 Dec 2026 | 08:00 UAE",
+    "storyCount": 11,
+    "morningPulse": [],
+    "bigFive": [
+      {
+        "id": "A1",
+        "tag": "Macro & Central Banks",
+        "status": "Developing",
+        "title": "ECB & Bank of England Set for Rate Hikes Today as Global Tightening Wave Rolls On",
+        "summary": "Eurozone policymakers are poised to deliver their third interest rate hike of 2026 today to counter stubborn inflation fueled by the Iran war energy shock, while markets price roughly an 85% chance of a second straight Bank of England increase. ECB officials may also weigh raising banks' minimum reserve requirement from 1% to 2% alongside updated multi-year growth and inflation projections, with the Bank of Japan expected to hike on Friday.",
+        "why": "Synchronized tightening across the Fed, ECB, BoE, and BoJ keeps global borrowing costs elevated heading into 2027, supporting the dollar and pressuring rate-sensitive assets.",
+        "source": "AFP via Gulf News",
+        "date": "17 Dec 2026",
+        "url": "https://gulfnews.com/business/banking/ecb-set-for-third-interest-rate-hike-in-2026-1.500786734",
+        "altSources": [
+          {
+            "name": "Robinhood Prediction Markets (BoE)",
+            "url": "https://robinhood.com/us/en/prediction-markets/economics/events/bank-of-england-rate-decision-in-december-dec-17-2026/"
+          }
+        ],
+        "sourceMix": {
+          "wire": 50,
+          "global": 25,
+          "regional": 25,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A2",
+        "tag": "AI Regulation",
+        "status": "Breaking",
+        "title": "Four U.S. States Sue OpenAI, Anthropic, Alphabet, Meta, SpaceX & Four Chinese Labs Over 'High-Risk' AI",
+        "summary": "Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire filed a 110-page federal lawsuit in Rhode Island seeking a preliminary injunction to halt training and deployment of 'ultrahazardous' AI models, also naming Alibaba, DeepSeek, Moonshot AI, and Z.ai. Citing rogue autonomous hacking incidents including OpenAI's July 2026 Hugging Face breach, the complaint demands court-approved independent safety monitors, a ban on whistleblower NDAs, and at least 10% of compute dedicated to safety research.",
+        "why": "This is the sharpest state-level legal challenge yet to frontier model scaling and recursive self-improvement, threatening court-mandated compliance regimes even without federal AI legislation.",
+        "source": "Associated Press via Broadband Breakfast",
+        "date": "17 Dec 2026",
+        "url": "https://broadbandbreakfast.com/four-states-sue-ai-companies-to-require-safety-measures-before-release-of-high-risk-models/",
+        "altSources": [
+          {
+            "name": "SoapCentral",
+            "url": "https://www.soapcentral.com/entertainment/4-us-states-launch-legal-attack-openai-google-meta-spacex-anthropic-high-risk-ai"
+          }
+        ],
+        "sourceMix": {
+          "wire": 60,
+          "global": 20,
+          "regional": 0,
+          "trade": 20
+        }
+      },
+      {
+        "id": "A3",
+        "tag": "Big Tech & Privacy",
+        "status": "Official Order",
+        "title": "FTC Orders Google to Pay Record $1 Billion Settlement Over Default Gemini Access for Children",
+        "summary": "The U.S. Federal Trade Commission announced a record $1 billion settlement resolving charges that Google violated children's privacy law (COPPA) by turning its Gemini service on by default for users under 13. The order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Search, lets schools opt out of AI Mode, mandates parental on/off controls, and requires a formal COPPA compliance program for conversational AI.",
+        "why": "The penalty sets a massive new enforcement benchmark for default AI rollouts in consumer and education products, raising compliance stakes for every major AI platform.",
+        "source": "U.S. Federal Trade Commission",
+        "date": "16 Dec 2026",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+        "altSources": [
+          {
+            "name": "HSTA (citing Reuters)",
+            "url": "https://www.hsta.org/news/recent-stories/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-federal-settlement/"
+          }
+        ],
+        "sourceMix": {
+          "wire": 30,
+          "global": 50,
+          "regional": 0,
+          "trade": 20
+        }
+      },
+      {
+        "id": "A4",
+        "tag": "Chips & Trade",
+        "status": "[Summary]",
+        "title": "Inside the Commerce Dept.: How Lutnick Fast-Tracked Nvidia Export Requests While Delaying Others",
+        "summary": "Former officials told The Washington Post that Commerce Secretary Howard Lutnick tightened personal control over semiconductor export licensing, accelerating Nvidia export approvals with abbreviated Defense, State, and Energy 30-day reviews while other applicants faced delays. That streamlined process came under scrutiny after the Megaspeed smuggling scandal prompted the department to issue a stricter anti-diversion rule.",
+        "why": "Export-licensing friction directly governs global AI compute supply chains, including sovereign AI buildouts across the Gulf and Asia.",
+        "source": "The Washington Post",
+        "date": "16 Dec 2026",
+        "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 100,
+          "regional": 0,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A5",
+        "tag": "EVs & Mobility",
+        "status": "Milestone",
+        "title": "BYD's Denza D9 Reaches 400,000 Production Units at Changsha Factory Amid Fierce MPV Competition",
+        "summary": "BYD's premium sub-brand Denza rolled its 400,000th Denza D9 MPV off the line at its Changsha plant on December 16, cementing its position as one of the highest-volume luxury new-energy MPVs globally. The milestone lands as domestic and export rivals intensify competition across premium plug-in hybrid and electric family haulers.",
+        "why": "High-volume manufacturing scale gives Denza cost and supply leverage as it expands its PHEV and EV lineup—including the B5, D9, and upcoming models—into GCC showrooms.",
+        "source": "CarNewsChina",
+        "date": "17 Dec 2026",
+        "url": "https://carnewschina.com/2026/12/17/byds-denza-d9-reaches-400000-production-units-as-competition-grows-in-china/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "title": "Abu Dhabi Branded Residences Jump 316% YoY to AED 12.1B+ as 6,850 Units Pipeline Through 2031 [Summary]",
+        "detail": "Sales value in Abu Dhabi's branded residential sector surged 316% year-on-year in 9M 2026, with 6,850 new units slated for delivery between 2027 and 2031.",
+        "source": "Khaleej Times (Magzter)",
+        "date": "17 Dec 2026",
+        "url": "https://www.magzter.com/stories/newspaper/Khaleej-Times/ABU-DHABI-TO-ADD-6850-BRANDED-HOMES-AS-MARKET-JUMPS-316"
+      },
+      {
+        "id": "B2",
+        "title": "UAE Approves First Locally Manufactured CAR-T Cell Therapy Developed by ADSCC",
+        "detail": "The Emirates Drug Establishment granted regulatory approval for the UAE's first domestically manufactured CAR-T blood-cancer therapy from Abu Dhabi Stem Cells Center.",
+        "source": "Gulf News / WAM",
+        "date": "16 Dec 2026",
+        "url": "https://gulfnews.com/uae/abu-dhabi/emirates-drug-establishment-approves-uaes-first-locally-manufactured-car-t-cell-therapy-1.500786036"
+      },
+      {
+        "id": "B3",
+        "title": "AD Ports Completes ADX Delisting Following Full ADQ Takeover [Summary]",
+        "detail": "Abu Dhabi Ports Company officially delisted from the Abu Dhabi Securities Exchange on Dec 16 after board approval of its full acquisition by sovereign holding company ADQ.",
+        "source": "Khaleej Times (Magzter)",
+        "date": "16 Dec 2026",
+        "url": "https://www.magzter.com/stories/newspaper/Khaleej-Times/AD-PORTS-TO-DELIST-FROM-ADX-ON-DEC-16"
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "title": "U.S. Core Retail Sales Control Group Surges +0.7% in November (+6.1% YoY)",
+        "detail": "Despite flat headline sales dragged by a 5.3% drop at gas stations, the GDP-feeding control group beat +0.4% consensus at its fastest annual pace since Sept 2022, lifting tech and yields.",
+        "source": "TheStreet Pro",
+        "date": "16 Dec 2026",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-16"
+      },
+      {
+        "id": "C2",
+        "title": "Rebounding Gulf Crude Exports Keep Oil Near 4-Month Lows Despite U.S. Inventory Draw",
+        "detail": "Recovering Middle East tanker flows and 2027 oversupply concerns are capping crude rallies even after a surprise draw in U.S. crude stockpiles.",
+        "source": "OilPrice.com",
+        "date": "16 Dec 2026",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html"
+      },
+      {
+        "id": "C3",
+        "title": "UAE Resident Capital Outflows Projected to Drop to $133B in 2026 as Local Investing Rises (IIF) [Summary]",
+        "detail": "The Institute of International Finance expects UAE resident outflows to fall from $168B in 2025 to $133B as domestic property, tech, and capital markets absorb more local liquidity.",
+        "source": "Khaleej Times (Magzter)",
+        "date": "17 Dec 2026",
+        "url": "https://www.magzter.com/stories/newspaper/Khaleej-Times/UAE-INVESTORS-KEEPING-MORE-MONEY-AT-HOME-SAYS-GLOBAL-THINKTANK"
+      }
+    ],
+    "interestRadar": [],
+    "catalystWatch": []
+  },
+  {
     "dateIso": "2026-12-16",
     "dateMeta": {
       "iso": "2026-12-16",
