@@ -1,5 +1,164 @@
 [
   {
+    "dateIso": "2026-12-19",
+    "dateMeta": {
+      "iso": "2026-12-19",
+      "short": "19 Dec 2026",
+      "day": "Saturday",
+      "dayShort": "Sat",
+      "monthDay": "Dec 19"
+    },
+    "title": "Daily Briefing | 19 Dec 2026 | 08:00 UAE",
+    "storyCount": 11,
+    "morningPulse": [],
+    "bigFive": [
+      {
+        "id": "A1",
+        "tag": "Markets & Macro",
+        "status": "Rally",
+        "title": "Wall Street Extends Surge: S&P 500 Hits 7,301.33 (+1.46%) for Best 3-Day Stretch Since April 2025",
+        "summary": "U.S. equities powered higher for a third straight session Friday, with the S&P 500 gaining 104.73 points to 7,301.33 (+3.3% on the week), the Dow jumping 600.84 points to 49,574.63, and the Nasdaq Composite rising 1.9% (+5.5% on the week). Treasury yields held steady near 4.98% even as Brent crude pushed past $90, while stocks across Europe and Asia tracked the U.S. momentum.",
+        "why": "A broad three-day relief rally puts major U.S. benchmarks up 3.1%–8.3% year-to-date heading into the final two holiday-shortened weeks of 2026.",
+        "source": "Associated Press",
+        "date": "19 Dec 2026",
+        "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 100,
+          "global": 0,
+          "regional": 0,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A2",
+        "tag": "Energy & Geopolitics",
+        "status": "Breaking",
+        "title": "Iran Tanker Strikes Hit One-Day High Across Persian Gulf as 8 Vessels Attacked; Brent Tops $90",
+        "summary": "Iran struck at least eight oil tankers across the Middle East within 24 hours—the largest single-day wave of maritime attacks since the conflict began—with Iran's IRGC navy claiming four tankers caught fire in the Strait of Hormuz. Despite Middle East seaborne shipments holding near 23 million barrels per day, the escalation lifted Brent crude to $90.48/bbl (+0.91%) and kept WTI on track for an almost 6% weekly gain.",
+        "why": "Heightened Strait of Hormuz tanker risk directly affects Gulf shipping insurance, Fujairah/Murban export logistics, and global inflation expectations.",
+        "source": "The Defense Post",
+        "date": "18 Dec 2026",
+        "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 30,
+          "global": 40,
+          "regional": 30,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A3",
+        "tag": "UAE Economy",
+        "status": "Forecast",
+        "title": "Emirates NBD Forecasts 9.7% UAE Real GDP Growth in 2027 — Fastest in GCC & Strongest Since 2006",
+        "summary": "Emirates NBD's monthly Global Pulse report projects UAE real GDP to expand 9.7% in 2027, making the Emirates the fastest-growing Gulf economy and far outpacing its 6.2% average annual pace from 2022–2025. The bank cites recovering oil output, robust public infrastructure spending, and accelerating non-oil momentum across financial services, ICT, and healthcare.",
+        "why": "A near-10% growth trajectory underscores strong domestic demand, capital inflows, and talent competition across Abu Dhabi and Dubai heading into 2027.",
+        "source": "AviaMost (citing Emirates NBD)",
+        "date": "18 Dec 2026",
+        "url": "https://aviamost.ae/en/uae-set-to-lead-gulf-economic-growth-in-2027-with-strongest-expansion-in-two-decades/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 100,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A4",
+        "tag": "AI & Tech",
+        "status": "Launch",
+        "title": "Google Launches 'Gemini Helium' to Replace One-Month-Old Hydrogen for Parallel Subagents & Workloads",
+        "summary": "Google unveiled Gemini Helium on Friday as a faster, more efficient replacement for Hydrogen, targeting high-volume knowledge work, parallel subagents, and multi-step enterprise documents while quintupling secure-code performance on TrustyWebBench v1.8 (7.5% vs. 1.5%). Retaining a 1M-token context window at $1.50/$7.50 per million input/output tokens, Helium is now rolling out globally as the default model for the Gemini agent and Google Workspace.",
+        "why": "Rapid month-over-month model cadence signals Google is aggressively optimizing cost-to-intelligence ratios for agentic enterprise workflows.",
+        "source": "9to5Google",
+        "date": "18 Dec 2026",
+        "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      },
+      {
+        "id": "A5",
+        "tag": "AI & Investing",
+        "status": "Analysis",
+        "title": "Wall Street Initiates Anthropic Coverage With Overweight Ratings, Projecting $1T+ Revenue by 2031",
+        "summary": "Two Wall Street analyst reports initiated coverage of Anthropic this week with overweight ratings, modeling that the Claude maker could surpass $1 trillion in annual revenue by 2031 if its release velocity holds. The bullish forecasts highlight a growing tension between investors rewarding rapid frontier model scaling and safety regulators—including four state AGs who sued AI labs this week—pushing for mandatory slowdowns.",
+        "why": "Trillion-dollar revenue projections show public-market analysts are now underwriting frontier AI labs as foundational global infrastructure rather than software startups.",
+        "source": "TechCrunch",
+        "date": "19 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 25,
+          "regional": 0,
+          "trade": 75
+        }
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "title": "UAE Dismantles Transnational Crime Network Making AED 2.5M/Day, Seizing AED 90M in Assets",
+        "detail": "Joint federal and emirate police operations arrested 39 suspects across Dubai, Sharjah, and Ajman, seizing narcotics, luxury vehicles, and real estate worth AED 90 million.",
+        "source": "The National",
+        "date": "18 Dec 2026",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/18/uae-authorities-arrest-39-over-drug-trafficking-plot-with-dh90m-in-assets-seized/"
+      },
+      {
+        "id": "B2",
+        "title": "UAE Amends Federal Labour Relations Law to Penalise Fictitious Establishments",
+        "detail": "A new Federal Decree-Law stiffens penalties on sham firms, expands protections for exploited workers, and grants the UAE Cabinet authority to extend maternity leave beyond 60 days.",
+        "source": "WAM via UECN",
+        "date": "17 Dec 2026",
+        "url": "https://uecn.org/uae-amends-labour-relations-law-to-penalise-fictitious-establishments/"
+      },
+      {
+        "id": "B3",
+        "title": "Abu Dhabi Family Business Council & ADGM Launch Jan 2027 Soft-Landing Program",
+        "detail": "Effective Jan 1, 2027, qualifying international family offices receive 12-month introductory licences, fee waivers, flexible premises rules, and governance advisory inside ADGM.",
+        "source": "WAM via UECN",
+        "date": "17 Dec 2026",
+        "url": "https://uecn.org/abu-dhabi-family-business-council-and-adgm-partner-to-attract-global-wealth/"
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "title": "Bank of Japan Raises Policy Rate to 1.5% in 7–2 Vote (Effective Dec 21) & Signals More Hikes",
+        "detail": "BoJ lifted its overnight call rate by 25 bps and basic loan rate to 1.75%, signaling further tightening as economic activity and inflation hold firm.",
+        "source": "Securities.io",
+        "date": "18 Dec 2026",
+        "url": "https://www.securities.io/bank-of-japan-raises-policy-rate-to-around-1-5-and-signals-more-hikes/"
+      },
+      {
+        "id": "C2",
+        "title": "U.S. Congress Passes Connected Vehicle Security Act Banning Chinese Cars Until at Least 2042",
+        "detail": "Passed 405–7 in the House and unanimously in the Senate, the 15-year ban on Chinese, Russian, Iranian, and North Korean connected vehicles now awaits President Trump's signature.",
+        "source": "The Guardian",
+        "date": "18 Dec 2026",
+        "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act"
+      },
+      {
+        "id": "C3",
+        "title": "Behind Closed Doors, 70% of Top CEOs Fear a 2027 Recession as U.S. CPI Holds at 3.7%",
+        "detail": "A Yale CEO Summit poll shows 74% of executives view the consumer economy as weaker than two years ago amid sticky 3.7% headline CPI and 2.9% core inflation.",
+        "source": "Fortune",
+        "date": "18 Dec 2026",
+        "url": "https://fortune.com/2026/12/18/yale-ceo-summit-poll-recession-fed-rate-hike-bowman/"
+      }
+    ],
+    "interestRadar": [],
+    "catalystWatch": []
+  },
+  {
     "dateIso": "2026-12-17",
     "dateMeta": {
       "iso": "2026-12-17",
