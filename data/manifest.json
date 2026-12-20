@@ -1,5 +1,164 @@
 [
   {
+    "dateIso": "2026-12-20",
+    "dateMeta": {
+      "iso": "2026-12-20",
+      "short": "20 Dec 2026",
+      "day": "Sunday",
+      "dayShort": "Sun",
+      "monthDay": "Dec 20"
+    },
+    "title": "Daily Briefing | 20 Dec 2026 | 08:00 UAE",
+    "storyCount": 11,
+    "morningPulse": [],
+    "bigFive": [
+      {
+        "id": "A1",
+        "tag": "MENA & Maritime",
+        "status": "[UPDATE]",
+        "title": "Hormuz Traffic Down 80% as U.S. Sanctions Iran Oil, Houthis Hit Saudi Power Station & 8 Nations Meet in Berlin",
+        "summary": "Commercial shipping through the Strait of Hormuz remains 80% below pre-war levels after UKMTO logged 12 Gulf maritime incidents, while Saudi Arabia confirmed a Houthi projectile struck an electricity distribution station in Jazan. Washington imposed fresh sanctions on Iran's petroleum and petrochemical trade Friday as foreign ministers from eight nations—including Saudi Arabia, Egypt, France, Britain, and Germany—convened in Berlin to push for safe passage.",
+        "why": "Severe threat ratings across Hormuz and the Gulf of Oman keep maritime insurance costs elevated and sharpen diplomatic urgency ahead of an early-2027 follow-up summit in Egypt.",
+        "source": "Gulf News",
+        "date": "19 Dec 2026",
+        "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 25,
+          "global": 25,
+          "regional": 50,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A2",
+        "tag": "EVs & Mobility",
+        "status": "Launch",
+        "title": "Nio Day 2026: Nio Launches All-New ET5 Touring With First Single-Motor Trim, Cutting Price 6.4% to ~$41,600",
+        "summary": "At Nio Day 2026 in Wuhan on Saturday, Nio unveiled the next-generation ET5 Touring (ET5T), breaking brand tradition with its first single-motor variant and lowering the starting price (with battery) by 6.44% to 278,800 yuan (~$41,600 / ~AED 152,800). With deliveries starting in early April 2027 alongside an upcoming ES6 refresh, CEO William Li is targeting 10,000–15,000 combined monthly sales to reignite volume beyond the third-gen ES8.",
+        "why": "Moving to lower-cost single-motor trims shows even premium Chinese EV makers are sharpening price-to-spec value to defend market share.",
+        "source": "CnEVPost",
+        "date": "19 Dec 2026",
+        "url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      },
+      {
+        "id": "A3",
+        "tag": "AI & Tech",
+        "status": "Developing",
+        "title": "Anthropic Restricts Using Claude for Rival AI Research, Sparking 'Safety vs. Competition' Backlash",
+        "summary": "Anthropic co-founder Sam McCandlish announced new restrictions on how the company's Claude models can be used for external AI research, openly acknowledging the move will be unpopular. Critics in the AI community quickly questioned whether the policy is genuinely about frontier safety or an effort to slow down rival labs building on top of Claude.",
+        "why": "Tighter usage gates from leading labs could reshape benchmarking, distillation, and enterprise model-evaluation workflows across the AI ecosystem.",
+        "source": "TechCrunch",
+        "date": "20 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      },
+      {
+        "id": "A4",
+        "tag": "UAE Competitiveness",
+        "status": "Milestone",
+        "title": "UAE Enters WIPO Global Innovation Index Top 25 for First Time & Ranks 4th in Global Nuclear Security",
+        "summary": "A year-end WAM review highlights the UAE climbing five spots to 25th out of 139 economies in WIPO's Global Innovation Index 2026, cracking the global top 25 for the first time. The Emirates also placed 4th among 48 nations in the 2026 NTI Nuclear Security Index for protecting nuclear facilities against sabotage (scoring 85/100 overall).",
+        "why": "Top-tier global innovation and nuclear-security standings reinforce the UAE's institutional credibility as it attracts sovereign-scale AI, clean-energy, and family-office capital.",
+        "source": "Gulf News / WAM",
+        "date": "19 Dec 2026",
+        "url": "https://gulfnews.com/uae/uae-2026-in-review-global-rankings-underscore-economic-institutional-strength-1.500789446",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 100,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A5",
+        "tag": "Global Macro",
+        "status": "Week Ahead",
+        "title": "Week Ahead: U.S. November PCE Inflation (Wed) & Final Q3 GDP Take Center Stage After Hawkish Rate Week",
+        "summary": "Markets face a crucial holiday-shortened data slate led by Tuesday's December Conference Board consumer confidence survey and Wednesday's November PCE inflation print (the Fed's preferred gauge, which stood at 3.8% in October) alongside final Q3 GDP (expected unchanged at 4.3%). With employers having cut 6,000 jobs in November and wage growth trailing inflation, Thursday's jobless claims will test whether labor softness is spreading.",
+        "why": "Any upside surprise in Wednesday's PCE reading could push U.S. 10-year yields back above 5.00% and test Wall Street's three-day equity rally.",
+        "source": "Associated Press",
+        "date": "19 Dec 2026",
+        "url": "https://apnews.com/article/inflation-consumer-confidence-fed-economy-496590756f9fb0e0e5685204a1f4de36",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 100,
+          "global": 0,
+          "regional": 0,
+          "trade": 0
+        }
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "title": "ADNOC & Comera Expand Long-Term Purchase Order Financing for UAE SME Suppliers",
+        "detail": "Following a successful Nov 2025 pilot, ADNOC and Comera Financial Holding signed a long-term deal to widen working-capital access across ADNOC's local industrial supplier ecosystem.",
+        "source": "The National",
+        "date": "18 Dec 2026",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/18/adnoc-and-comera-expand-financing-programme-to-support-uae-industrial-growth/"
+      },
+      {
+        "id": "B2",
+        "title": "Abu Dhabi Deploys AI Sensor Network to Monitor 7 Construction Safety Risks Starting 2027",
+        "detail": "A Middle East-first smart-sensor and AI system will continuously flag seven occupational health and safety violations—including missing PPE—across Abu Dhabi build sites.",
+        "source": "Gulf News",
+        "date": "19 Dec 2026",
+        "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-deploys-ai-to-detect-7-key-risks-at-construction-sites-1.500789472"
+      },
+      {
+        "id": "B3",
+        "title": "UAE Weather Alert: 40kph Winds & Rough Seas Through Monday; Rain Forecast in Abu Dhabi Wednesday",
+        "detail": "NCM warns of strong gusts and cool winter conditions as Abu Dhabi drops to 23°C today and Jebel Jais hits 9.4°C; RAK Police advise avoiding valleys and beaches.",
+        "source": "The National",
+        "date": "19 Dec 2026",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/19/uae-weather-warning-over-40kph-winds-with-rain-expected-in-abu-dhabi-next-week/"
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "title": "Maritime Experts Debunk Iran's Hormuz Naval Mine Claims, Citing Drone & Missile Strikes",
+        "detail": "Analysts at Orbital Risk Intelligence and Kpler say above-waterline hull damage proves vessels are being struck by drones and missiles rather than underwater mines.",
+        "source": "AFP via Gulf News",
+        "date": "19 Dec 2026",
+        "url": "https://gulfnews.com/world/mena/irans-claims-of-naval-mines-in-hormuz-lack-evidence-1.500789519"
+      },
+      {
+        "id": "C2",
+        "title": "VP JD Vance Faces Rocky Reception at Turning Point USA's AmericaFest After Midterm Defeats",
+        "detail": "Speaking in Phoenix Saturday, Vance pushed back against boos and heckles from young conservatives frustrated by recent Republican midterm losses.",
+        "source": "Associated Press",
+        "date": "19 Dec 2026",
+        "url": "https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a"
+      },
+      {
+        "id": "C3",
+        "title": "U.S. Military Strike on Alleged Drug-Smuggling Vessel in Eastern Pacific Leaves 3 Survivors",
+        "detail": "The strike continues the Trump administration's maritime enforcement campaign against suspected narcotics vessels in Latin American waters.",
+        "source": "Associated Press",
+        "date": "20 Dec 2026",
+        "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351"
+      }
+    ],
+    "interestRadar": [],
+    "catalystWatch": []
+  },
+  {
     "dateIso": "2026-12-19",
     "dateMeta": {
       "iso": "2026-12-19",

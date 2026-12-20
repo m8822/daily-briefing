@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light" data-theme="particle">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Briefing | 20 Dec 2026 | 08:00 UAE</title>
+<style>
+/* ==========================================================================
+   BENCHMARKED 3-THEME TOKEN SYSTEM (Particle · Perplexity · Ground News)
+   Zero external fonts/CDNs · Zero base64 images · Pure system stacks
+   ========================================================================== */
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --up: #15803D;
+  --up-bg: #ECFDF5;
+  --down: #B91C1C;
+  --down-bg: #FEF2F2;
+  --c-wire: #1D4ED8;
+  --c-mena: #047857;
+  --c-tech: #6D28D9;
+  --c-official: #B45309;
+}
+
+/* 1. PARTICLE THEME (particle.news: warm paper, serif display, 16px bento cards, matte charcoal dark) */
+html[data-theme="particle"][data-mode="light"] {
+  --bg: #F9F8F6;
+  --surface: #FFFFFF;
+  --surface-2: #F3F1EC;
+  --ink: #141413;
+  --ink-2: #3D3C38;
+  --mute: #6F6D66;
+  --border: #E8E5DF;
+  --border-strong: #D5D0C6;
+  --accent: #C2410C;
+  --accent-bg: #FFF1EB;
+  --accent-ink: #9A3412;
+  --radius: 16px;
+  --card-shadow: 0 1px 2px rgba(20, 20, 19, 0.04);
+  --head-font: var(--font-serif);
+}
+html[data-theme="particle"][data-mode="dark"] {
+  --bg: #121212;
+  --surface: #1C1C1E;
+  --surface-2: #262629;
+  --ink: #F5F5F3;
+  --ink-2: #CFCFC9;
+  --mute: #94948E;
+  --border: #2C2C2E;
+  --border-strong: #3E3E42;
+  --accent: #FB923C;
+  --accent-bg: rgba(251, 146, 60, 0.14);
+  --accent-ink: #FDBA74;
+  --up: #4ADE80;
+  --up-bg: rgba(74, 222, 128, 0.14);
+  --down: #F87171;
+  --down-bg: rgba(248, 113, 113, 0.14);
+  --radius: 16px;
+  --card-shadow: none;
+  --head-font: var(--font-serif);
+}
+
+/* 2. PERPLEXITY DISCOVER THEME (perplexity.ai: alabaster/obsidian #191A1A, teal #20808D/#2FB8C6, 780px feed) */
+html[data-theme="perplexity"][data-mode="light"] {
+  --bg: #FCFCF9;
+  --surface: #F3F3EE;
+  --surface-2: #E8E8E1;
+  --ink: #13343B;
+  --ink-2: #2E484E;
+  --mute: #647478;
+  --border: #E2E2DA;
+  --border-strong: #C9CCC4;
+  --accent: #20808D;
+  --accent-bg: #E0F2F4;
+  --accent-ink: #145B65;
+  --radius: 10px;
+  --card-shadow: none;
+  --head-font: var(--font-sans);
+}
+html[data-theme="perplexity"][data-mode="dark"] {
+  --bg: #191A1A;
+  --surface: #202222;
+  --surface-2: #2B2D2D;
+  --ink: #E8E8E6;
+  --ink-2: #BFC3C4;
+  --mute: #8D9496;
+  --border: #2F3232;
+  --border-strong: #434747;
+  --accent: #2FB8C6;
+  --accent-bg: rgba(47, 184, 198, 0.14);
+  --accent-ink: #5ED3DF;
+  --up: #34D399;
+  --up-bg: rgba(52, 211, 153, 0.14);
+  --down: #F87171;
+  --down-bg: rgba(248, 113, 113, 0.14);
+  --radius: 10px;
+  --card-shadow: none;
+  --head-font: var(--font-sans);
+}
+
+/* 3. GROUND NEWS THEME (ground.news: blueprint schematic, 4px sharp corners, high-contrast grid, labeled bars) */
+html[data-theme="ground"][data-mode="light"] {
+  --bg: #F5F6F8;
+  --surface: #FFFFFF;
+  --surface-2: #EEF0F4;
+  --ink: #111318;
+  --ink-2: #2D313B;
+  --mute: #5B616E;
+  --border: #D1D5DB;
+  --border-strong: #9CA3AF;
+  --accent: #111318;
+  --accent-bg: #E5E7EB;
+  --accent-ink: #111318;
+  --radius: 4px;
+  --card-shadow: none;
+  --head-font: var(--font-sans);
+}
+html[data-theme="ground"][data-mode="dark"] {
+  --bg: #141517;
+  --surface: #1B1D21;
+  --surface-2: #24272D;
+  --ink: #F3F4F6;
+  --ink-2: #D1D5DB;
+  --mute: #9CA3AF;
+  --border: #2E323A;
+  --border-strong: #4B5563;
+  --accent: #E5E7EB;
+  --accent-bg: #2E323A;
+  --accent-ink: #F9FAFB;
+  --up: #4ADE80;
+  --up-bg: rgba(74, 222, 128, 0.14);
+  --down: #F87171;
+  --down-bg: rgba(248, 113, 113, 0.14);
+  --radius: 4px;
+  --card-shadow: none;
+  --head-font: var(--font-sans);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Sticky Top Header */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+html[data-theme="perplexity"] .topbar-inner { max-width: 820px; }
+
+.brand { display: flex; flex-direction: column; gap: 2px; }
+.brand-title {
+  font-family: var(--head-font);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+.brand-sub {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--mute);
+}
+
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+.segmented {
+  display: inline-flex;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) * 0.65);
+  padding: 3px;
+  gap: 2px;
+}
+
+.seg-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--mute);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: calc(var(--radius) * 0.45);
+  cursor: pointer;
+}
+
+.seg-btn.active {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+}
+
+.icon-btn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: calc(var(--radius) * 0.55);
+  cursor: pointer;
+}
+.icon-btn:hover { background: var(--surface-2); }
+
+/* Main Container */
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
+html[data-theme="perplexity"] .wrap { max-width: 820px; }
+
+/* Section Headers */
+.block { margin-bottom: 34px; }
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.section-title {
+  font-family: var(--head-font);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+html[data-theme="ground"] .section-title {
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  font-family: var(--font-mono);
+}
+.section-meta {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--mute);
+}
+
+/* Morning Pulse */
+.pulse-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 30px;
+  box-shadow: var(--card-shadow);
+}
+html[data-theme="perplexity"] .pulse-section {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  padding: 0 0 22px;
+}
+
+.pulse-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.pulse-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) * 0.65);
+  padding: 9px 11px;
+  display: block;
+}
+html[data-theme="perplexity"] .pulse-card { background: var(--surface); }
+
+.pulse-label { font-size: 11.5px; font-weight: 600; color: var(--mute); margin: 0 0 3px; }
+.pulse-val { font-family: var(--font-mono); font-size: 15px; font-weight: 700; color: var(--ink); margin: 0 0 3px; white-space: nowrap; }
+.pulse-chg { font-family: var(--font-mono); font-size: 11.5px; font-weight: 600; display: inline-block; padding: 1px 6px; border-radius: 99px; }
+.pulse-chg.up { color: var(--up); background: var(--up-bg); }
+.pulse-chg.down { color: var(--down); background: var(--down-bg); }
+
+.svg-wrap { border-top: 1px solid var(--border); padding-top: 14px; }
+.svg-caption { font-size: 12px; color: var(--mute); margin: 6px 0 0; }
+
+/* ===================== THEME 1: PARTICLE BENTO GRID ===================== */
+.pt-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.pt-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.pt-card.hero-span {
+  grid-column: 1 / -1;
+  padding: 24px 26px;
+}
+.pt-h {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  margin: 0 0 10px;
+}
+.pt-card.hero-span .pt-h { font-size: 24px; line-height: 1.22; }
+.pt-facts { margin: 0 0 12px; padding-left: 18px; color: var(--ink-2); font-size: 14px; }
+.pt-facts li { margin-bottom: 5px; }
+.pt-why {
+  background: var(--surface-2);
+  border-radius: 10px;
+  padding: 10px 13px;
+  font-size: 13.5px;
+  color: var(--ink);
+  margin: 4px 0 14px;
+}
+.pt-why strong { color: var(--accent-ink); }
+.pt-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.pt-src {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: var(--surface-2);
+  padding: 4px 10px 4px 5px;
+  border-radius: 99px;
+}
+.pt-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===================== THEME 2: PERPLEXITY DISCOVER ===================== */
+.px-feed { display: flex; flex-direction: column; gap: 0; }
+.px-story {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+.px-story:first-child { padding-top: 6px; }
+.px-h {
+  font-family: var(--font-sans);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  margin: 0 0 14px;
+}
+.px-sec-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mute);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+}
+.px-sources-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.px-src-tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 6px;
+}
+.px-src-tile:hover { border-color: var(--accent); text-decoration: none; }
+.px-src-title { font-size: 12.5px; font-weight: 500; color: var(--ink); line-height: 1.3; margin: 0; }
+.px-src-foot { font-size: 11.5px; color: var(--mute); display: flex; align-items: center; gap: 6px; }
+.px-num-dot {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--accent-bg);
+  color: var(--accent-ink);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.px-answer {
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+.px-cite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  color: var(--accent-ink);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  margin-left: 3px;
+  vertical-align: middle;
+}
+.px-cite:hover { background: var(--accent); color: #FFF; text-decoration: none; }
+.px-followup {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+.px-followup strong { color: var(--accent); }
+
+/* ===================== THEME 3: GROUND NEWS SCHEMATIC ===================== */
+.gn-stack { display: flex; flex-direction: column; gap: 16px; }
+.gn-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.gn-banner {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--mute);
+}
+.gn-body { padding: 16px 18px; }
+.gn-h {
+  font-family: var(--font-sans);
+  font-size: 18.5px;
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  margin: 0 0 10px;
+}
+.gn-summary {
+  font-size: 14px;
+  color: var(--ink-2);
+  margin: 0 0 14px;
+  padding-left: 12px;
+  border-left: 3px solid var(--ink);
+}
+.gn-bar-wrap { margin-bottom: 14px; }
+.gn-bar {
+  display: flex;
+  height: 24px;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+}
+.gn-seg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 0 6px;
+  overflow: hidden;
+}
+.gn-seg-wire { background: var(--c-wire); }
+.gn-seg-mena { background: var(--c-mena); }
+.gn-seg-tech { background: var(--c-tech); }
+.gn-seg-official { background: var(--c-official); }
+.gn-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--mute);
+}
+.gn-dot { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 4px; }
+.gn-compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.gn-outlet {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 10px 12px;
+  background: var(--bg);
+}
+.gn-outlet-meta { font-family: var(--font-mono); font-size: 11px; color: var(--mute); margin: 0 0 4px; }
+.gn-outlet-h { font-size: 13.5px; font-weight: 600; line-height: 1.35; margin: 0; }
+
+/* Shared Pills & Meta */
+.card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-bottom: 8px; }
+.pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+html[data-theme="ground"] .pill { border-radius: 3px; }
+.pill-accent { background: var(--accent-bg); color: var(--accent-ink); }
+.pill-new { background: var(--up-bg); color: var(--up); }
+.pill-upd { background: var(--accent-bg); color: var(--accent-ink); }
+.pill-neutral { background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--border); }
+.story-num { font-family: var(--font-mono); font-size: 12px; color: var(--mute); margin-right: 6px; }
+
+/* Shared Secondary Sections (B–G) */
+.two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+html[data-theme="perplexity"] .two-col { grid-template-columns: 1fr; }
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--card-shadow);
+}
+html[data-theme="perplexity"] .panel {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  padding: 0 0 20px;
+}
+
+.compact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.compact-item { border-top: 1px solid var(--border); padding-top: 12px; }
+.compact-item:first-child { border-top: none; padding-top: 0; }
+.compact-h { font-family: var(--head-font); font-size: 15.5px; font-weight: 700; line-height: 1.32; margin: 0 0 4px; }
+.compact-p { font-size: 13.5px; color: var(--ink-2); margin: 0; }
+.compact-meta { font-family: var(--font-mono); font-size: 11.5px; color: var(--mute); margin-top: 4px; }
+
+.filter-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.filter-pill {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 99px;
+  cursor: pointer;
+}
+html[data-theme="ground"] .filter-pill { border-radius: 4px; }
+.filter-pill.active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+
+.radar-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+html[data-theme="perplexity"] .radar-grid { grid-template-columns: 1fr; }
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  text-align: left;
+  color: var(--mute);
+  background: var(--surface-2);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+td { padding: 11px 14px; border-bottom: 1px solid var(--border); color: var(--ink-2); vertical-align: top; }
+tr:last-child td { border-bottom: none; }
+.mono-nowrap { font-family: var(--font-mono); font-size: 12.5px; white-space: nowrap; color: var(--ink); }
+
+.caught-up {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 38px 0 30px;
+  color: var(--up);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+.caught-up::before, .caught-up::after { content: ""; flex: 1; height: 1px; background: var(--border-strong); }
+
+.fav-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.fav-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 13px 15px; }
+.fav-site { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--accent); margin: 0 0 4px; }
+.fav-h { font-family: var(--head-font); font-size: 15px; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+.fav-hook { font-size: 13px; color: var(--ink-2); margin: 0; }
+
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  z-index: 60;
+}
+.toast.show { opacity: 1; }
+
+@media (max-width: 800px) {
+  .pt-grid, .two-col, .radar-grid, .fav-grid { grid-template-columns: 1fr; }
+  .topbar-inner { padding: 10px 14px; }
+  .wrap { padding: 18px 14px 52px; }
+}
+</style>
+</head>
+<body>
+
+<style>
+  .gh-site-bar {
+    position: sticky; top: 0; z-index: 9999;
+    background: #0f172a; color: #f8fafc;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 13px; line-height: 1.4;
+  }
+  .gh-site-bar-inner {
+    max-width: 1180px; margin: 0 auto; padding: 8px 16px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .gh-nav-left, .gh-nav-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .gh-nav-home {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: #fff; text-decoration: none; font-weight: 700;
+    padding: 4px 10px; border-radius: 6px; background: rgba(59,130,246,0.22);
+    border: 1px solid rgba(96,165,250,0.4);
+  }
+  .gh-nav-home:hover { background: rgba(59,130,246,0.38); }
+  .gh-nav-btn {
+    color: #e2e8f0; text-decoration: none; font-weight: 500;
+    padding: 4px 9px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(255,255,255,0.05);
+  }
+  .gh-nav-btn:hover { background: rgba(255,255,255,0.14); color: #fff; }
+  .gh-nav-btn.disabled { opacity: 0.42; pointer-events: none; }
+  .gh-nav-select {
+    background: #1e293b; color: #f8fafc; border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 6px; padding: 4px 8px; font-size: 12.5px; cursor: pointer;
+  }
+  .gh-nav-edition-tag { color: #94a3b8; font-size: 12px; }
+</style>
+<nav class="gh-site-bar" aria-label="Briefing Archive Navigation">
+  <div class="gh-site-bar-inner">
+    <div class="gh-nav-left">
+      <a class="gh-nav-home" href="../../index.html">← Daily Briefing Home</a>
+      <span class="gh-nav-edition-tag">Edition: Sunday, 20 Dec 2026</span>
+    </div>
+    <div class="gh-nav-right">
+      <a class="gh-nav-btn" href="../2026-12-19/index.html">← Dec 19</a>
+      <select class="gh-nav-select" aria-label="Jump to date" onchange="if(this.value) window.location.href=this.value;">
+        <option value="../2026-12-20/index.html" selected>20 Dec 2026 (Sun)</option><option value="../2026-12-19/index.html">19 Dec 2026 (Sat)</option><option value="../2026-12-17/index.html">17 Dec 2026 (Thu)</option><option value="../2026-12-16/index.html">16 Dec 2026 (Wed)</option><option value="../2026-12-15/index.html">15 Dec 2026 (Tue)</option><option value="../2026-12-14/index.html">14 Dec 2026 (Mon)</option><option value="../2026-12-13/index.html">13 Dec 2026 (Sun)</option><option value="../2026-12-12/index.html">12 Dec 2026 (Sat)</option><option value="../2026-12-11/index.html">11 Dec 2026 (Fri)</option><option value="../2026-12-10/index.html">10 Dec 2026 (Thu)</option><option value="../2026-12-09/index.html">09 Dec 2026 (Wed)</option><option value="../2026-12-08/index.html">08 Dec 2026 (Tue)</option><option value="../2026-12-07/index.html">07 Dec 2026 (Mon)</option><option value="../2026-12-06/index.html">06 Dec 2026 (Sun)</option><option value="../2026-12-05/index.html">05 Dec 2026 (Sat)</option><option value="../2026-12-04/index.html">04 Dec 2026 (Fri)</option>
+      </select>
+      <span class="gh-nav-btn disabled">Latest →</span>
+    </div>
+  </div>
+</nav>
+
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <h1 class="brand-title">Daily Briefing | 12 Dec 2026 | 08:00 UAE</h1>
+      <span class="brand-sub" id="themeSubtitle">Particle View · Warm Editorial Bento</span>
+    </div>
+    <div class="controls">
+      <div class="segmented" role="group" aria-label="Layout theme switcher">
+        <button type="button" class="seg-btn active" data-set-theme="particle">Particle</button>
+        <button type="button" class="seg-btn" data-set-theme="perplexity">Perplexity</button>
+        <button type="button" class="seg-btn" data-set-theme="ground">Ground News</button>
+      </div>
+      <button type="button" class="icon-btn" id="modeToggle" aria-label="Toggle light or dark mode">Dark</button>
+      <button type="button" class="icon-btn" id="downloadBtn">Download .html</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="appRoot"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const BRIEFING_DATA = {
+  "title": "Daily Briefing | 20 Dec 2026 | 08:00 UAE",
+  "dateDisplay": "Sunday, 20 Dec 2026",
+  "timeDisplay": "08:00 UAE (UTC+4)",
+  "readTime": "5 min read",
+  "editionCode": "2026-12-20",
+  "pulse": [
+    {
+      "name": "Nasdaq 100",
+      "price": "27,826.76",
+      "change": "+1.53%",
+      "val": 1.53,
+      "dir": "up",
+      "note": "Fri close; +5.5% weekly Nasdaq Composite rally",
+      "source": "Google Finance",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+    },
+    {
+      "name": "S&P 500",
+      "price": "7,301.33",
+      "change": "+1.46%",
+      "val": 1.46,
+      "dir": "up",
+      "note": "Fri close; best 3-day stretch since April 2025",
+      "source": "Google Finance",
+      "url": "https://www.google.com/finance/quote/.INX:INDEXSP"
+    },
+    {
+      "name": "Brent Oil",
+      "price": "$90.48/bbl",
+      "change": "+0.91%",
+      "val": 0.91,
+      "dir": "up",
+      "note": "Fri close; lifted above $90 on Hormuz shipping risks",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "name": "USD/JPY",
+      "price": "161.69",
+      "change": "+0.12%",
+      "val": 0.12,
+      "dir": "up",
+      "note": "Fri close; BoJ 1.5% policy rate takes effect Mon Dec 21",
+      "source": "Google Finance",
+      "url": "https://www.google.com/finance/quote/USD-JPY"
+    },
+    {
+      "name": "U.S. 10Y Yield",
+      "price": "4.98%",
+      "change": "-0.20%",
+      "val": -0.2,
+      "dir": "down",
+      "note": "Fri close (-1 bp); eyeing Wed U.S. Nov PCE print",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "name": "Murban Crude",
+      "price": "$81.65/bbl",
+      "change": "-0.42%",
+      "val": -0.42,
+      "dir": "down",
+      "note": "Platts M1 physical spot assessment (latest print)",
+      "source": "Oilprice.com",
+      "url": "https://oilprice.com/futures/murban"
+    },
+    {
+      "name": "Gold",
+      "price": "$3,654.53/oz",
+      "change": "-1.06%",
+      "val": -1.06,
+      "dir": "down",
+      "note": "Fri close; pressured by yields holding near 5%",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "name": "Silver",
+      "price": "$42.89/oz",
+      "change": "-1.08%",
+      "val": -1.08,
+      "dir": "down",
+      "note": "Fri close; softer alongside gold on risk-on rotation",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/silver"
+    },
+    {
+      "name": "Bitcoin",
+      "price": "$46,424.74",
+      "change": "-1.32%",
+      "val": -1.32,
+      "dir": "down",
+      "note": "Live Sun 04:10 UTC; cooling after Sat $47K test",
+      "source": "Google Finance",
+      "url": "https://www.google.com/finance/quote/BTC-USD"
+    }
+  ],
+  "bigFive": [
+    {
+      "id": "A1",
+      "tag": "MENA & Maritime",
+      "status": "[UPDATE]",
+      "title": "Hormuz Traffic Down 80% as U.S. Sanctions Iran Oil, Houthis Hit Saudi Power Station & 8 Nations Meet in Berlin",
+      "summary": "Commercial shipping through the Strait of Hormuz remains 80% below pre-war levels after UKMTO logged 12 Gulf maritime incidents, while Saudi Arabia confirmed a Houthi projectile struck an electricity distribution station in Jazan. Washington imposed fresh sanctions on Iran's petroleum and petrochemical trade Friday as foreign ministers from eight nations—including Saudi Arabia, Egypt, France, Britain, and Germany—convened in Berlin to push for safe passage.",
+      "why": "Severe threat ratings across Hormuz and the Gulf of Oman keep maritime insurance costs elevated and sharpen diplomatic urgency ahead of an early-2027 follow-up summit in Egypt.",
+      "source": "Gulf News",
+      "date": "19 Dec 2026",
+      "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
+      "altSources": [],
+      "sourceMix": {
+        "wire": 25,
+        "global": 25,
+        "regional": 50,
+        "trade": 0
+      }
+    },
+    {
+      "id": "A2",
+      "tag": "EVs & Mobility",
+      "status": "Launch",
+      "title": "Nio Day 2026: Nio Launches All-New ET5 Touring With First Single-Motor Trim, Cutting Price 6.4% to ~$41,600",
+      "summary": "At Nio Day 2026 in Wuhan on Saturday, Nio unveiled the next-generation ET5 Touring (ET5T), breaking brand tradition with its first single-motor variant and lowering the starting price (with battery) by 6.44% to 278,800 yuan (~$41,600 / ~AED 152,800). With deliveries starting in early April 2027 alongside an upcoming ES6 refresh, CEO William Li is targeting 10,000–15,000 combined monthly sales to reignite volume beyond the third-gen ES8.",
+      "why": "Moving to lower-cost single-motor trims shows even premium Chinese EV makers are sharpening price-to-spec value to defend market share.",
+      "source": "CnEVPost",
+      "date": "19 Dec 2026",
+      "url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/",
+      "altSources": [],
+      "sourceMix": {
+        "wire": 0,
+        "global": 0,
+        "regional": 0,
+        "trade": 100
+      }
+    },
+    {
+      "id": "A3",
+      "tag": "AI & Tech",
+      "status": "Developing",
+      "title": "Anthropic Restricts Using Claude for Rival AI Research, Sparking 'Safety vs. Competition' Backlash",
+      "summary": "Anthropic co-founder Sam McCandlish announced new restrictions on how the company's Claude models can be used for external AI research, openly acknowledging the move will be unpopular. Critics in the AI community quickly questioned whether the policy is genuinely about frontier safety or an effort to slow down rival labs building on top of Claude.",
+      "why": "Tighter usage gates from leading labs could reshape benchmarking, distillation, and enterprise model-evaluation workflows across the AI ecosystem.",
+      "source": "TechCrunch",
+      "date": "20 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "altSources": [],
+      "sourceMix": {
+        "wire": 0,
+        "global": 0,
+        "regional": 0,
+        "trade": 100
+      }
+    },
+    {
+      "id": "A4",
+      "tag": "UAE Competitiveness",
+      "status": "Milestone",
+      "title": "UAE Enters WIPO Global Innovation Index Top 25 for First Time & Ranks 4th in Global Nuclear Security",
+      "summary": "A year-end WAM review highlights the UAE climbing five spots to 25th out of 139 economies in WIPO's Global Innovation Index 2026, cracking the global top 25 for the first time. The Emirates also placed 4th among 48 nations in the 2026 NTI Nuclear Security Index for protecting nuclear facilities against sabotage (scoring 85/100 overall).",
+      "why": "Top-tier global innovation and nuclear-security standings reinforce the UAE's institutional credibility as it attracts sovereign-scale AI, clean-energy, and family-office capital.",
+      "source": "Gulf News / WAM",
+      "date": "19 Dec 2026",
+      "url": "https://gulfnews.com/uae/uae-2026-in-review-global-rankings-underscore-economic-institutional-strength-1.500789446",
+      "altSources": [],
+      "sourceMix": {
+        "wire": 0,
+        "global": 0,
+        "regional": 100,
+        "trade": 0
+      }
+    },
+    {
+      "id": "A5",
+      "tag": "Global Macro",
+      "status": "Week Ahead",
+      "title": "Week Ahead: U.S. November PCE Inflation (Wed) & Final Q3 GDP Take Center Stage After Hawkish Rate Week",
+      "summary": "Markets face a crucial holiday-shortened data slate led by Tuesday's December Conference Board consumer confidence survey and Wednesday's November PCE inflation print (the Fed's preferred gauge, which stood at 3.8% in October) alongside final Q3 GDP (expected unchanged at 4.3%). With employers having cut 6,000 jobs in November and wage growth trailing inflation, Thursday's jobless claims will test whether labor softness is spreading.",
+      "why": "Any upside surprise in Wednesday's PCE reading could push U.S. 10-year yields back above 5.00% and test Wall Street's three-day equity rally.",
+      "source": "Associated Press",
+      "date": "19 Dec 2026",
+      "url": "https://apnews.com/article/inflation-consumer-confidence-fed-economy-496590756f9fb0e0e5685204a1f4de36",
+      "altSources": [],
+      "sourceMix": {
+        "wire": 100,
+        "global": 0,
+        "regional": 0,
+        "trade": 0
+      }
+    }
+  ],
+  "uaeMena": [
+    {
+      "id": "B1",
+      "title": "ADNOC & Comera Expand Long-Term Purchase Order Financing for UAE SME Suppliers",
+      "detail": "Following a successful Nov 2025 pilot, ADNOC and Comera Financial Holding signed a long-term deal to widen working-capital access across ADNOC's local industrial supplier ecosystem.",
+      "source": "The National",
+      "date": "18 Dec 2026",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/adnoc-and-comera-expand-financing-programme-to-support-uae-industrial-growth/"
+    },
+    {
+      "id": "B2",
+      "title": "Abu Dhabi Deploys AI Sensor Network to Monitor 7 Construction Safety Risks Starting 2027",
+      "detail": "A Middle East-first smart-sensor and AI system will continuously flag seven occupational health and safety violations—including missing PPE—across Abu Dhabi build sites.",
+      "source": "Gulf News",
+      "date": "19 Dec 2026",
+      "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabi-deploys-ai-to-detect-7-key-risks-at-construction-sites-1.500789472"
+    },
+    {
+      "id": "B3",
+      "title": "UAE Weather Alert: 40kph Winds & Rough Seas Through Monday; Rain Forecast in Abu Dhabi Wednesday",
+      "detail": "NCM warns of strong gusts and cool winter conditions as Abu Dhabi drops to 23°C today and Jebel Jais hits 9.4°C; RAK Police advise avoiding valleys and beaches.",
+      "source": "The National",
+      "date": "19 Dec 2026",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/19/uae-weather-warning-over-40kph-winds-with-rain-expected-in-abu-dhabi-next-week/"
+    }
+  ],
+  "globalMacro": [
+    {
+      "id": "C1",
+      "title": "Maritime Experts Debunk Iran's Hormuz Naval Mine Claims, Citing Drone & Missile Strikes",
+      "detail": "Analysts at Orbital Risk Intelligence and Kpler say above-waterline hull damage proves vessels are being struck by drones and missiles rather than underwater mines.",
+      "source": "AFP via Gulf News",
+      "date": "19 Dec 2026",
+      "url": "https://gulfnews.com/world/mena/irans-claims-of-naval-mines-in-hormuz-lack-evidence-1.500789519"
+    },
+    {
+      "id": "C2",
+      "title": "VP JD Vance Faces Rocky Reception at Turning Point USA's AmericaFest After Midterm Defeats",
+      "detail": "Speaking in Phoenix Saturday, Vance pushed back against boos and heckles from young conservatives frustrated by recent Republican midterm losses.",
+      "source": "Associated Press",
+      "date": "19 Dec 2026",
+      "url": "https://apnews.com/article/vance-turning-point-2028-presidential-race-trump-60480ddf32029c1b30ea2bd3c04def4a"
+    },
+    {
+      "id": "C3",
+      "title": "U.S. Military Strike on Alleged Drug-Smuggling Vessel in Eastern Pacific Leaves 3 Survivors",
+      "detail": "The strike continues the Trump administration's maritime enforcement campaign against suspected narcotics vessels in Latin American waters.",
+      "source": "Associated Press",
+      "date": "20 Dec 2026",
+      "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351"
+    }
+  ],
+  "radar": [
+    {
+      "id": "D1",
+      "domain": "AI & Tech",
+      "title": "CEO of $3.6B European AI Data Firm Source Warns 1 in 3 EU Founders Eye Relocation",
+      "detail": "Vytautas Savickas argues Europe's shrinking public web-data access and regulatory friction risk driving AI startups out even with gigafactory subsidies.",
+      "source": "Fortune",
+      "date": "19 Dec 2026",
+      "url": "https://fortune.com/2026/12/19/source-ceo-europe-ai-founders-leaving-investment-regulation/"
+    },
+    {
+      "id": "D2",
+      "domain": "EVs & Mobility",
+      "title": "Next-Gen Nio ET5 Touring Packs 3,050 mm Wheelbase & 900V Architecture",
+      "detail": "Technical specs confirm a longer 3,050 mm wheelbase and 900V high-voltage platform ahead of April 2027 customer handovers.",
+      "source": "CarNewsChina",
+      "date": "18 Dec 2026",
+      "url": "https://carnewschina.com/2026/12/18/nio-reveals-the-next-gen-et5-touring-3050-mm-wheelbase-900v-architecture-deliveries-from-april-2027/"
+    },
+    {
+      "id": "D3",
+      "domain": "Investing",
+      "title": "U.S. Strategic Petroleum Reserve Hits Record Lows as IEA Eyes 2027 Oil Surplus",
+      "detail": "Trading Economics notes Washington's SPR depletion alongside 23M bpd Middle East crude flows is creating a sharp tug-of-war between 2027 surplus models and Gulf risk.",
+      "source": "Trading Economics",
+      "date": "19 Dec 2026",
+      "url": "https://tradingeconomics.com/commodity/crude-oil"
+    },
+    {
+      "id": "D4",
+      "domain": "Gaming",
+      "title": "Xbox & Skydance Confirm Halo Movie and Warcraft TV Series Adaptation Pact",
+      "detail": "Microsoft's Xbox division is partnering with Skydance to bring both flagship franchises to screens; Middle East release dates to follow.",
+      "source": "IGN Middle East",
+      "date": "19 Dec 2026",
+      "url": "https://me.ign.com/en/halo-combat-evolved/250728/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+    },
+    {
+      "id": "D5",
+      "domain": "Gaming",
+      "title": "'Dunesday' Audience Verdict: Dune: Part Three Scores A- CinemaScore vs. B for Avengers: Doomsday",
+      "detail": "Opening-weekend moviegoers gave Denis Villeneuve's Dune 3 the edge over Marvel's Avengers: Doomsday in CinemaScore exit polling.",
+      "source": "IGN",
+      "date": "19 Dec 2026",
+      "url": "https://hu.ign.com/avengers-doomsday/115514/a-nezok-is-iteletet-mondtak-a-dune-3-rol-es-a-doctor-doom-ebredeserol-az-egyik-jobban-tetszik-nekik"
+    }
+  ],
+  "catalysts": [
+    {
+      "time": "Mon, 21 Dec · Effective Date",
+      "title": "Bank of Japan 1.5% Policy Rate Takes Effect",
+      "detail": "BoJ's 25 bps hike (and 1.75% basic loan rate) goes live across Japanese money markets—watch USD/JPY and carry-trade flows."
+    },
+    {
+      "time": "Tue, 22 Dec · 19:00 UAE",
+      "title": "U.S. Conference Board Consumer Confidence (Dec)",
+      "detail": "Final 2026 read on household sentiment as easing fuel costs collide with sticky 3.7% inflation."
+    },
+    {
+      "time": "Wed, 23 Dec · 17:30–19:00 UAE",
+      "title": "U.S. Nov PCE Inflation & Final Q3 GDP",
+      "detail": "Fed's preferred inflation gauge (Oct was 3.8%) plus final Q3 GDP revision (est. 4.3%)—key test for 5% Treasury yields."
+    },
+    {
+      "time": "Thu, 24 Dec · 17:30 UAE & Early Close",
+      "title": "U.S. Jobless Claims & Christmas Eve Early Close",
+      "detail": "Weekly layoff snapshot ahead of shortened U.S. and European sessions thinning year-end liquidity."
+    }
+  ],
+  "guangzhouShow": [],
+  "techSites": [
+    {
+      "site": "ZDNET",
+      "title": "Storm-related power outages could knock out your business phones",
+      "hook": "Highlights VoIP and cloud-PBX failover gaps businesses overlook during winter grid disruptions.",
+      "url": "https://www.zdnet.com/business/when-the-power-goes-out-your-business-phones-go-with-it/",
+      "date": "19 Dec 2026"
+    },
+    {
+      "site": "Windows Central",
+      "title": "Xbox's 'XP' partners with Skydance for Warcraft & Halo adaptations",
+      "hook": "Microsoft outlines its franchise-expansion strategy behind the newly confirmed movie and TV slate.",
+      "url": "https://www.windowscentral.com/gaming/xbox/xboxs-xp-is-partnering-with-skydance-for-warcraft-halo-cinematic-adaptations-our-goal-with-every-adaptation-and-expansion-is-to-help-our-franchises-reach-more-people-create-deeper-connections-with-players",
+      "date": "19 Dec 2026"
+    },
+    {
+      "site": "PCMag",
+      "title": "2026's Tech Disasters: Biggest fails, flops, and rogue-AI moments",
+      "hook": "Recaps the year's biggest Silicon Valley meltdowns, memory-price spikes, and AI safety scandals.",
+      "url": "https://www.pcmag.com/news/2026-tech-disasters-biggest-fails-flops-and-wtf-moments",
+      "date": "19 Dec 2026"
+    }
+  ]
+};
+const THEME_META = {
+  particle: "Particle View · Warm Editorial Bento · Serif Display",
+  perplexity: "Perplexity Discover · Alabaster/Obsidian · Sources-First Research Feed",
+  ground: "Ground News · Blueprint Schematic · Labeled Coverage Mix Bars"
+};
+
+const state = { theme: "particle", mode: "light", topic: "All" };
+
+try {
+  const sm = localStorage.getItem("briefing_mode");
+  const st = localStorage.getItem("briefing_theme");
+  if (sm === "dark" || sm === "light") state.mode = sm;
+  if (st === "particle" || st === "perplexity" || st === "ground") state.theme = st;
+} catch (e) {}
+
+function esc(str) {
+  return String(str).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+function buildPulseSVG(items) {
+  const maxNeg = Math.max(2, ...items.map(i => (i.pct < 0 ? Math.abs(i.pct) : 0)));
+  const maxPos = Math.max(2, ...items.map(i => (i.pct > 0 ? i.pct : 0)));
+  const W = 720, rowH = 25, padT = 8, padB = 22;
+  const H = padT + items.length * rowH + padB;
+  const leftLabel = 108, rightPad = 68;
+  const chartW = W - leftLabel - rightPad;
+  const zeroX = leftLabel + (maxNeg / (maxNeg + maxPos)) * chartW;
+  const scale = chartW / (maxNeg + maxPos);
+
+  const rows = items.map((m, idx) => {
+    const y = padT + idx * rowH;
+    const barW = Math.max(2, Math.abs(m.pct) * scale);
+    const x = m.pct >= 0 ? zeroX : zeroX - barW;
+    const fill = m.pct >= 0 ? "var(--up)" : "var(--down)";
+    const pctStr = (m.pct >= 0 ? "+" : "") + m.pct.toFixed(2) + "%";
+    const textX = m.pct >= 0 ? x + barW + 6 : x - 6;
+    const anchor = m.pct >= 0 ? "start" : "end";
+    return `<g>
+      <text x="${leftLabel - 10}" y="${y + 15}" text-anchor="end" font-size="12" font-weight="600" fill="var(--ink-2)">${esc(m.name)}</text>
+      <rect x="${x.toFixed(1)}" y="${y + 4}" width="${barW.toFixed(1)}" height="14" rx="2" fill="${fill}" opacity="0.88" />
+      <text x="${textX.toFixed(1)}" y="${y + 15}" text-anchor="${anchor}" font-family="var(--font-mono)" font-size="11.5" font-weight="600" fill="${fill}">${pctStr}</text>
+    </g>`;
+  }).join("");
+
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Morning Pulse 24h percentage moves">
+    <line x1="${zeroX.toFixed(1)}" y1="${padT}" x2="${zeroX.toFixed(1)}" y2="${H - padB}" stroke="var(--border-strong)" stroke-width="1.5" />
+    ${rows}
+    <text x="${zeroX.toFixed(1)}" y="${H - 5}" text-anchor="middle" font-family="var(--font-mono)" font-size="11" fill="var(--mute)">0%</text>
+  </svg>`;
+}
+
+function getCoverageMix(story) {
+  const counts = { "Global Wire": 0, "Regional MENA": 0, "Tech & Trade": 0, "Official": 0 };
+  if (counts[story.sourceType] !== undefined) counts[story.sourceType]++;
+  (story.altSources || []).forEach(s => { if (counts[s.sourceType] !== undefined) counts[s.sourceType]++; });
+  const total = Object.values(counts).reduce((a, b) => a + b, 0) || 1;
+  return { counts, total };
+}
+
+function renderBigFive() {
+  if (state.theme === "perplexity") {
+    return `<div class="px-feed">${BRIEFING_DATA.bigFive.map(s => {
+      const all = [{ publisher: s.publisher, sourceType: s.sourceType, headline: s.headline, url: s.url }, ...(s.altSources || [])];
+      const tiles = all.map((src, i) => `
+        <a class="px-src-tile" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">
+          <p class="px-src-title">${esc(src.headline)}</p>
+          <span class="px-src-foot"><span class="px-num-dot">${i + 1}</span>${esc(src.publisher)}</span>
+        </a>`).join("");
+      const cites = all.map((src, i) => `<a class="px-cite" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${i + 1}</a>`).join("");
+      return `<article class="px-story">
+        <div class="card-top">
+          <span class="pill ${s.status === "NEW" ? "pill-new" : "pill-upd"}">${esc(s.status)}</span>
+          <span class="pill pill-accent">${esc(s.tag)}</span>
+          <span class="section-meta">${esc(s.id)} · ${esc(s.date)}</span>
+        </div>
+        <h3 class="px-h"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.headline)}</a></h3>
+        <p class="px-sec-label">Sources (${all.length})</p>
+        <div class="px-sources-row">${tiles}</div>
+        <p class="px-sec-label">Answer</p>
+        <p class="px-answer">${esc(s.perplexitySummary)}${cites}</p>
+        <div class="px-followup"><strong>Why it matters →</strong> ${esc(s.whyItMatters)}</div>
+      </article>`;
+    }).join("")}</div>`;
+  }
+
+  if (state.theme === "ground") {
+    return `<div class="gn-stack">${BRIEFING_DATA.bigFive.map(s => {
+      const all = [{ publisher: s.publisher, sourceType: s.sourceType, headline: s.headline, url: s.url }, ...(s.altSources || [])];
+      const { counts, total } = getCoverageMix(s);
+      const cats = [
+        ["Global Wire", "gn-seg-wire", "var(--c-wire)"],
+        ["Regional MENA", "gn-seg-mena", "var(--c-mena)"],
+        ["Tech & Trade", "gn-seg-tech", "var(--c-tech)"],
+        ["Official", "gn-seg-official", "var(--c-official)"]
+      ];
+      const segs = cats.filter(([k]) => counts[k] > 0).map(([k, cls]) => {
+        const pct = Math.round(counts[k] / total * 100);
+        return `<div class="gn-seg ${cls}" style="width:${pct}%" title="${k}: ${pct}%">${pct >= 28 ? `${k.split(" ")[0]} ${pct}%` : `${pct}%`}</div>`;
+      }).join("");
+      const legend = cats.filter(([k]) => counts[k] > 0).map(([k, , col]) => `<span><i class="gn-dot" style="background:${col}"></i>${k} (${Math.round(counts[k] / total * 100)}%)</span>`).join("");
+      const outlets = all.map(src => `
+        <div class="gn-outlet">
+          <p class="gn-outlet-meta">${esc(src.publisher)} · ${esc(src.sourceType)}</p>
+          <p class="gn-outlet-h"><a href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.headline)}</a></p>
+        </div>`).join("");
+      const badge = counts["Regional MENA"] > 0 || s.tag === "Regional Focus" ? "REGIONAL FOCUS" : `${total} CITED SOURCES`;
+      return `<article class="gn-card">
+        <div class="gn-banner">
+          <span>${esc(s.id)} · ${esc(s.status)} · ${esc(s.date)}</span>
+          <span>${esc(badge)}</span>
+        </div>
+        <div class="gn-body">
+          <h3 class="gn-h"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.headline)}</a></h3>
+          <p class="gn-summary"><strong>Ground Summary:</strong> ${esc(s.whyItMatters)}</p>
+          <div class="gn-bar-wrap">
+            <div class="gn-bar">${segs}</div>
+            <div class="gn-legend">${legend}</div>
+          </div>
+          <div class="gn-compare">${outlets}</div>
+        </div>
+      </article>`;
+    }).join("")}</div>`;
+  }
+
+  // Default: Particle Bento Grid (Hero #1 + 2x2 Grid for #2-#5)
+  return `<div class="pt-grid">${BRIEFING_DATA.bigFive.map((s, idx) => {
+    const all = [{ publisher: s.publisher, url: s.url }, ...(s.altSources || [])];
+    const facts = s.facts.map(f => `<li>${esc(f)}</li>`).join("");
+    const chips = all.map(src => `<a class="pt-src" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer"><span class="pt-avatar">${esc(src.publisher.charAt(0).toUpperCase())}</span>${esc(src.publisher)}</a>`).join("");
+    return `<article class="pt-card ${idx === 0 ? "hero-span" : ""}">
+      <div>
+        <div class="card-top">
+          <span class="pill pill-accent">${esc(s.tag)}</span>
+          <span class="pill ${s.status === "NEW" ? "pill-new" : "pill-upd"}">${esc(s.status)}</span>
+          <span class="section-meta">${esc(s.id)} · ${esc(s.date)}</span>
+        </div>
+        <h3 class="pt-h"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.headline)}</a></h3>
+        <ul class="pt-facts">${facts}</ul>
+        <div class="pt-why"><strong>Why it matters:</strong> ${esc(s.whyItMatters)}</div>
+      </div>
+      <div class="pt-footer">${chips}</div>
+    </article>`;
+  }).join("")}</div>`;
+}
+
+function render() {
+  document.documentElement.setAttribute("data-theme", state.theme);
+  document.documentElement.setAttribute("data-mode", state.mode);
+  document.getElementById("modeToggle").textContent = state.mode === "dark" ? "Light" : "Dark";
+  document.getElementById("themeSubtitle").textContent = THEME_META[state.theme];
+  document.querySelectorAll("[data-set-theme]").forEach(btn => {
+    btn.classList.toggle("active", btn.getAttribute("data-set-theme") === state.theme);
+  });
+
+  const topics = ["All", "AI & Tech", "EVs & Mobility", "Investing", "AI Productivity", "Leadership", "Gaming"];
+  const filteredRadar = state.topic === "All"
+    ? BRIEFING_DATA.interestRadar
+    : BRIEFING_DATA.interestRadar.filter(i => i.topic === state.topic);
+
+  const pulseCards = BRIEFING_DATA.morningPulse.map(m => {
+    const cls = m.pct >= 0 ? "up" : "down";
+    const pctStr = (m.pct >= 0 ? "+" : "") + m.pct.toFixed(2) + "%";
+    return `<a class="pulse-card" href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">
+      <p class="pulse-label">${esc(m.name)}</p>
+      <p class="pulse-val">${esc(m.price)}</p>
+      <span class="pulse-chg ${cls}">${pctStr}</span>
+    </a>`;
+  }).join("");
+
+  const uaeHtml = BRIEFING_DATA.uaeMena.map(u => `
+    <li class="compact-item">
+      <p class="compact-h"><span class="story-num">${esc(u.id)}</span><a href="${esc(u.url)}" target="_blank" rel="noopener noreferrer">${esc(u.headline)}</a></p>
+      <p class="compact-p">${esc(u.fact)} <strong>Takeaway:</strong> ${esc(u.takeaway)}</p>
+      <p class="compact-meta">${esc(u.publisher)} · ${esc(u.date)} · ${esc(u.sourceType)}</p>
+    </li>`).join("");
+
+  const macroHtml = BRIEFING_DATA.globalMacro.map(g => `
+    <li class="compact-item">
+      <p class="compact-h"><span class="story-num">${esc(g.id)}</span><a href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(g.headline)}</a></p>
+      <p class="compact-p">${esc(g.summary)}</p>
+      <p class="compact-meta">${esc(g.publisher)} · ${esc(g.date)} · ${esc(g.sourceType)}</p>
+    </li>`).join("");
+
+  const filterHtml = topics.map(t => {
+    const cnt = t === "All" ? BRIEFING_DATA.interestRadar.length : BRIEFING_DATA.interestRadar.filter(i => i.topic === t).length;
+    return `<button type="button" class="filter-pill ${state.topic === t ? "active" : ""}" data-topic="${esc(t)}">${esc(t)} (${cnt})</button>`;
+  }).join("");
+
+  const radarHtml = filteredRadar.map(r => `
+    <article class="panel" style="padding:14px 16px;">
+      <div class="card-top">
+        <span class="pill pill-neutral">${esc(r.topic)}</span>
+        <span class="section-meta">${esc(r.publisher)} · ${esc(r.date)}</span>
+      </div>
+      <p class="compact-h"><span class="story-num">${esc(r.id)}</span><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.headline)}</a></p>
+      <p class="compact-p">${esc(r.summary)}</p>
+    </article>`).join("");
+
+  const catalystRows = BRIEFING_DATA.catalystWatch.map(c => `
+    <tr>
+      <td class="mono-nowrap">${esc(c.date)}</td>
+      <td><strong><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.title)}</a></strong></td>
+      <td>${esc(c.why)}</td>
+    </tr>`).join("");
+
+  const gzRows = (BRIEFING_DATA.guangzhouShow.length ? BRIEFING_DATA.guangzhouShow.map(g => `
+    <tr>
+      <td><strong><a href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(g.model)}</a></strong><div class="compact-meta">${esc(g.publisher)}</div></td>
+      <td>${esc(g.specs)}</td>
+      <td class="mono-nowrap">${esc(g.price)}</td>
+      <td>${esc(g.exportStatus)}</td>
+    </tr>`).join("") : `<div class="card" style="padding:16px 20px;color:var(--text-muted);font-size:0.92rem;"><strong>Quiet 24h</strong> — Guangzhou Auto Show 2026 concluded Sunday (Nov 27–Dec 6) with no genuinely new Dec 7–8 post-show model reveals or spec drops from tracked EV brands.</div>`);
+
+  const favHtml = BRIEFING_DATA.favoriteSites.map(f => `
+    <article class="fav-card">
+      <p class="fav-site">${esc(f.id)} · ${esc(f.site)} · ${esc(f.date)}</p>
+      <p class="fav-h"><a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.headline)}</a></p>
+      <p class="fav-hook">${esc(f.hook)}</p>
+    </article>`).join("");
+
+  document.getElementById("appRoot").innerHTML = `
+    <section class="pulse-section" aria-label="Morning Pulse">
+      <div class="section-head">
+        <h2 class="section-title">Morning Pulse</h2>
+        <span class="section-meta">9 Live Markers · Dec 3 Intraday / Late Close</span>
+      </div>
+      <div class="pulse-grid">${pulseCards}</div>
+      <div class="svg-wrap">
+        ${buildPulseSVG(BRIEFING_DATA.morningPulse)}
+        <p class="svg-caption">24h % move across commodities, equities, yields, FX, and crypto. Bitcoin plunged -12.78% on AI cryptography panic while silver (+4.26%) and Murban (+4.03%) led gains.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <h2 class="section-title">A. The Big Five</h2>
+        <span class="section-meta">5 Lead Stories · 24h Verified</span>
+      </div>
+      ${renderBigFive()}
+    </section>
+
+    <section class="block two-col">
+      <div class="panel">
+        <div class="section-head">
+          <h2 class="section-title">B. UAE &amp; MENA Focus</h2>
+          <span class="section-meta">3 items</span>
+        </div>
+        <ul class="compact-list">${uaeHtml}</ul>
+      </div>
+      <div class="panel">
+        <div class="section-head">
+          <h2 class="section-title">C. Global Macro &amp; Geopolitics</h2>
+          <span class="section-meta">3 items</span>
+        </div>
+        <ul class="compact-list">${macroHtml}</ul>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <h2 class="section-title">D. Interest Radar</h2>
+        <span class="section-meta">Showing ${filteredRadar.length} of ${BRIEFING_DATA.interestRadar.length} items</span>
+      </div>
+      <div class="filter-bar">${filterHtml}</div>
+      <div class="radar-grid">${radarHtml}</div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <h2 class="section-title">E. Catalyst Watch (Next 7 Days)</h2>
+        <span class="section-meta">All times UAE (UTC+4)</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>When (UAE)</th><th>Catalyst</th><th>Why Watch</th></tr></thead>
+          <tbody>${catalystRows}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="section-head">
+        <h2 class="section-title">F. Event Watch — Guangzhou Auto Show 2026</h2>
+        <span class="section-meta">Active through 13 Dec 2026 · 1 CNY = 0.5511 AED</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Model &amp; Source</th><th>Key Specs</th><th>China Price (~AED)</th><th>UAE / Export</th></tr></thead>
+          <tbody>${gzRows}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="caught-up" role="separator">✓ End of 5-Minute Brief — You're caught up</div>
+
+    <section class="block">
+      <div class="section-head">
+        <h2 class="section-title">G. Favorite Tech Sites — 1 Standout Pick per Site</h2>
+        <span class="section-meta">8 active sites (Tom's Guide &amp; Lifehacker quiet in 1-query sweep)</span>
+      </div>
+      <div class="fav-grid">${favHtml}</div>
+    </section>
+  `;
+
+  document.querySelectorAll("[data-topic]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.topic = btn.getAttribute("data-topic");
+      render();
+    });
+  });
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  setTimeout(() => el.classList.remove("show"), 2200);
+}
+
+document.querySelectorAll("[data-set-theme]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    state.theme = btn.getAttribute("data-set-theme");
+    try { localStorage.setItem("briefing_theme", state.theme); } catch (e) {}
+    render();
+  });
+});
+
+document.getElementById("modeToggle").addEventListener("click", () => {
+  state.mode = state.mode === "dark" ? "light" : "dark";
+  try { localStorage.setItem("briefing_mode", state.mode); } catch (e) {}
+  render();
+});
+
+document.getElementById("downloadBtn").addEventListener("click", () => {
+  const docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+  const blob = new Blob([docHtml], { type: "text/html;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "daily-briefing-2026-12-12-0800.html";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 150);
+  showToast("Downloaded daily-briefing-2026-12-12-0800.html");
+});
+
+render();
+</script>
+</body>
+</html>
