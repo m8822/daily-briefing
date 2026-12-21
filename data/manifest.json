@@ -1,5 +1,179 @@
 [
   {
+    "dateIso": "2026-12-21",
+    "dateMeta": {
+      "iso": "2026-12-21",
+      "short": "21 Dec 2026",
+      "day": "Monday",
+      "dayShort": "Mon",
+      "monthDay": "Dec 21"
+    },
+    "title": "Daily Briefing | 21 Dec 2026 | 08:00 UAE",
+    "storyCount": 11,
+    "morningPulse": [],
+    "bigFive": [
+      {
+        "id": "A1",
+        "tag": "MENA & Maritime",
+        "status": "[UPDATE]",
+        "title": "Projectile Strikes Bulk Carrier in Strait of Hormuz as Houthis Hit Jazan Pier & Brent Tops $90.60",
+        "summary": "UKMTO Advisory 256-26 confirmed an unidentified projectile struck a bulk carrier's starboard quarter in the Strait of Hormuz at 01:45 GST Monday, sparking an onboard fire, while Yemen's Houthis struck a pier at Saudi Arabia's Red Sea port of Jazan. Brent crude climbed roughly 0.6–0.7% above $90.60/bbl in early Asian trading, extending last week's 6.2% advance.",
+        "why": "Fresh attacks in Hormuz and Jazan—alongside CENTCOM's ongoing Iran naval blockade—keep Gulf maritime insurance and energy-corridor security at high alert heading into year-end.",
+        "source": "Gulf News",
+        "date": "21 Dec 2026",
+        "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+        "altSources": [
+          {
+            "name": "The Nation Thailand",
+            "url": "https://www.nationthailand.com/news/world/40074861"
+          }
+        ],
+        "sourceMix": {
+          "wire": 0,
+          "global": 50,
+          "regional": 50,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A2",
+        "tag": "AI & Geopolitics",
+        "status": "NEW",
+        "title": "U.S. Senate Unanimously Passes AI Chip Export-Control & Location-Tracking Bill Amid Nvidia Scrutiny",
+        "summary": "Following tense hearings with Commerce Secretary Howard Lutnick, the U.S. Senate unanimously approved bipartisan export-control legislation—including Sen. Andy Kim's MATCH Act—and sent it to the House. The package expands congressional oversight over AI chip licenses, mandates location-verification tech on exported semiconductors to block third-country smuggling, and curbs allied servicing of DUV lithography gear.",
+        "why": "Mandatory chip location tracking and stricter third-country transit rules directly affect sovereign AI data-center procurement and compliance frameworks across the UAE and GCC.",
+        "source": "The Guardian / Reuters",
+        "date": "21 Dec 2026",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+        "altSources": [
+          {
+            "name": "Chosun Ilbo",
+            "url": "https://www.chosun.com/english/world-en/2026/12/21/MGIRLHDJORCAZH4WQPEUFF3F5E/"
+          }
+        ],
+        "sourceMix": {
+          "wire": 50,
+          "global": 50,
+          "regional": 0,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A3",
+        "tag": "AI & Cybersecurity",
+        "status": "NEW",
+        "title": "Microsoft CEO Satya Nadella Urges Frontier AI Labs to Prioritize Cyber Defense & Curb Security Pricing",
+        "summary": "In a Sunday essay published a week after cyberattacks exploited a disclosed Microsoft vulnerability across U.S. government agencies, Nadella warned AI models are finding software holes faster than companies can patch them. He called on frontier labs to grant defenders early access to top models and stop making protection pricier with every release.",
+        "why": "Nadella's pointed public challenge to frontier labs—including Microsoft's own partners—signals rising enterprise urgency over AI-accelerated exploits and escalating security-tier costs.",
+        "source": "AP via KSAT",
+        "date": "21 Dec 2026",
+        "url": "https://www.ksat.com/business/2026/12/21/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+        "altSources": [
+          {
+            "name": "Windows Latest",
+            "url": "https://www.windowslatest.com/2026/12/21/are-we-breaking-more-things-than-were-building-satya-nadella-urges-ai-labs-to-focus-on-defense-not-finding-exploits/"
+          }
+        ],
+        "sourceMix": {
+          "wire": 50,
+          "global": 0,
+          "regional": 0,
+          "trade": 50
+        }
+      },
+      {
+        "id": "A4",
+        "tag": "EVs & UAE Launch",
+        "status": "NEW",
+        "title": "First Chery-JLR Freelander 8 PHEV SUVs Depart China for January 2027 UAE Launch via Al Tayer & Premier Motors",
+        "summary": "The first left-hand-drive export shipment of revived Freelander 8 SUVs departed Guangzhou Xinsha Port on December 20 ahead of a January 2027 UAE launch through Al Tayer Motors and Premier Motors. Built specifically for the Gulf, the 5,118 mm SUV packs a 617 hp / 662 Nm 2.0T PHEV powertrain, 34.12 kWh LFP battery (110 km EV / 886 km combined range), dual-chamber air suspension, 900 mm wading depth, and dedicated Sand Mode.",
+        "why": "Positioned around ~AED 300,000 on early listings against the AED 369,900 Zeekr 9X, the Freelander 8 brings a heavyweight Gulf-tuned PHEV rival into Abu Dhabi's luxury hybrid SUV arena.",
+        "source": "CarNewsChina",
+        "date": "21 Dec 2026",
+        "url": "https://carnewschina.com/2026/12/21/first-freelander-8-suvs-leave-china-for-uae-middle-east-launch/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      },
+      {
+        "id": "A5",
+        "tag": "UAE Economy",
+        "status": "NEW",
+        "title": "Abu Dhabi Grand Prix Surpasses $2.7B in Cumulative Spending as F1 Extends Hosting Deal to 2040",
+        "summary": "Event organiser Ethara reported the 18th Abu Dhabi Grand Prix drew record crowds, pushing estimated cumulative spending past $2.7 billion (roughly AED 1.2B/year) alongside a Formula 1 hosting extension through 2040. Beginning in 2027, the season finale becomes the Formula 1 L'IMAD Abu Dhabi Grand Prix and adds its first-ever F1 Sprint race.",
+        "why": "Securing F1's championship finale for another 14 years anchors Abu Dhabi's winter tourism economy and Yas Island hospitality yields well into the next decade.",
+        "source": "Arabian Business",
+        "date": "20 Dec 2026",
+        "url": "https://www.arabianbusiness.com/abnews/abu-dhabi-grand-prix-generates-more-than-2-7bn-in-spending-as-f1-deal-extended-to-2040",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 100,
+          "trade": 0
+        }
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "title": "Abu Dhabi Branded Residence Sales Surge 316% as Dubai Market Slows",
+        "detail": "CBRE tracks 6,850 branded units scheduled across Abu Dhabi in 2027–2031, concentrated on Al Reem (36%), Al Maryah (22%), and Saadiyat Island (13%).",
+        "source": "Arabian Business",
+        "date": "20 Dec 2026",
+        "url": "https://www.arabianbusiness.com/real-estate/uae-property-abu-dhabi-branded-residence-sales-surge-316-as-dubai-market-slows"
+      },
+      {
+        "id": "B2",
+        "title": "UAE 2026 Review Spotlights 100,000 Arab Women in AI Initiative",
+        "detail": "The UAE AI Office, UNDP, and Women in AI are scaling a three-year programme to train 100,000 women across 20 Arab nations alongside GWU leadership tracks.",
+        "source": "Emirates 24|7",
+        "date": "20 Dec 2026",
+        "url": "https://www.emirates247.com/uae/uae-2026-in-review-emirati-women-break-new-ground-in-business-leadership-and-technology/9009"
+      },
+      {
+        "id": "B3",
+        "title": "UAE Drivers Urged to Prepare for Stricter 2027 Road Rules Amid Rainy Week",
+        "detail": "The National highlights upcoming 2027 traffic safety shifts as NCM forecasts 40 kph winds, rough Gulf seas, and coastal light rain through Dec 24.",
+        "source": "The National",
+        "date": "21 Dec 2026",
+        "url": "https://www.thenationalnews.com/opinion/editorial/2026/12/21/uae-traffic-safety-accidents-dubai-abu-dhabi/"
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "title": "CENTCOM Confirms 174 Commercial Vessels Diverted Under Iran Naval Blockade",
+        "detail": "U.S. forces also disabled seven blockade-violating vessels and cleared 122 humanitarian transits across the Arabian Sea as of Dec 20.",
+        "source": "Iran International",
+        "date": "21 Dec 2026",
+        "url": "https://www.iranintl.com/en/202612209554"
+      },
+      {
+        "id": "C2",
+        "title": "Asian Equities Open Higher as BoJ's 1.5% Policy Rate Takes Effect",
+        "detail": "Japan's Nikkei 225 climbed 1.45% and South Korea's Kospi gained 1% Monday morning while U.S. stock futures traded flat entering Christmas week.",
+        "source": "Livemint",
+        "date": "21 Dec 2026",
+        "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-21-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797813901060.html"
+      },
+      {
+        "id": "C3",
+        "title": "JPMorgan Flags Resilient Middle East Crude Flows Despite Hostilities",
+        "detail": "Even as Brent rebounded above $90 Monday, JPMorgan noted earlier 4-month lows ($82.61) reflected steady oil flows and lingering 2027 oversupply fears.",
+        "source": "BusinessWorld",
+        "date": "20 Dec 2026",
+        "url": "https://bworldonline.com/banking-finance/2026/12/20/802288/peso-may-be-range-bound-before-christmas-break/"
+      }
+    ],
+    "interestRadar": [],
+    "catalystWatch": []
+  },
+  {
     "dateIso": "2026-12-20",
     "dateMeta": {
       "iso": "2026-12-20",
