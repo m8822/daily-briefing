@@ -1,5 +1,169 @@
 [
   {
+    "dateIso": "2026-12-22",
+    "dateMeta": {
+      "iso": "2026-12-22",
+      "short": "22 Dec 2026",
+      "day": "Tuesday",
+      "dayShort": "Tue",
+      "monthDay": "Dec 22"
+    },
+    "title": "Daily Briefing | 22 Dec 2026 | 08:00 UAE",
+    "storyCount": 11,
+    "morningPulse": [],
+    "bigFive": [
+      {
+        "id": "A1",
+        "tag": "AI & Geopolitics",
+        "status": "[UPDATE]",
+        "title": "U.S. House Unanimously Passes Sweeping AI Chip Export-Control Overhaul, Sending Bill to Trump",
+        "summary": "Following Sunday's unanimous Senate vote, the U.S. House unanimously passed the microchip export-control package Monday, sending it to President Trump amid fallout from the Nvidia smuggling probe. The EU pushed back against extraterritorial impacts on member states—even as the European Commission separately moved to review Nvidia's Hugging Face acquisition.",
+        "why": "Final congressional approval moves mandatory chip location-tracking and tighter third-country compliance one signature away from law, directly affecting GCC sovereign AI buildouts.",
+        "source": "Courthouse News",
+        "date": "22 Dec 2026",
+        "url": "https://www.courthousenews.com/articles/house-unanimously-passes-microchip-export-overhaul-amid-nvidia-scandal",
+        "altSources": [
+          {
+            "name": "CommonWealth Magazine",
+            "url": "https://english.cw.com.tw/article/article.action?id=5214"
+          }
+        ],
+        "sourceMix": {
+          "wire": 0,
+          "global": 100,
+          "regional": 0,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A2",
+        "tag": "Global Markets",
+        "status": "NEW",
+        "title": "S&P 500 Extends Winning Streak to Four Straight Gains as U.S. 10-Year Yield Reclaims 5.02%",
+        "summary": "Wall Street opened the holiday-shortened week higher Monday, lifting the S&P 500 0.66% to 7,349.16—its longest winning streak since early October—while the Dow climbed 0.5% to 49,799.83 and Nasdaq 100 added 0.26% to 27,897.92. Equity gains came even as the U.S. 10-year Treasury yield crossed back above 5.02%, with markets pricing 83% odds of a January Fed rate hike.",
+        "why": "Equities are shrugging off 5% bond yields in thin pre-Christmas volume, raising the stakes for Wednesday's November PCE inflation print.",
+        "source": "Eurasia Business News",
+        "date": "22 Dec 2026",
+        "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 100,
+          "regional": 0,
+          "trade": 0
+        }
+      },
+      {
+        "id": "A3",
+        "tag": "AI & Safety",
+        "status": "NEW",
+        "title": "Google DeepMind Interpretability Lead Neel Nanda Resigns Over Frontier AI Pacing Concerns",
+        "summary": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team studying why AI models behave as they do, resigned over concerns that 'AI is going too fast.' Calling for governments to pace frontier labs, Nanda warned, 'We might hit AGI next year, so this could be our last chance for serious regulation.'",
+        "why": "High-profile safety departures at top labs amplify regulatory pressure just as enterprise teams accelerate autonomous agent deployments.",
+        "source": "TechCrunch",
+        "date": "21 Dec 2026",
+        "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      },
+      {
+        "id": "A4",
+        "tag": "EVs & Mobility",
+        "status": "NEW",
+        "title": "BYD's Denza Z Sets Dec 29 China Launch After Taking Nürburgring Production EV Record",
+        "summary": "BYD's premium Denza marque will officially launch the electric Denza Z sports coupe in China on December 29 after claiming the Nürburgring Nordschleife production EV record. It becomes the second BYD-group model to hold the crown following the limited-run Yangwang U9 Xtreme (6:59.157) and ahead of Xiaomi's SU7 Ultra (7:04.957).",
+        "why": "Denza's flagship halo performance strengthens the brand's global luxury positioning alongside its expanding UAE SUV lineup.",
+        "source": "CarNewsChina",
+        "date": "22 Dec 2026",
+        "url": "https://carnewschina.com/2026/12/22/byds-denza-z-to-launch-in-china-on-december-29-after-taking-nurburgring-production-ev-record/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      },
+      {
+        "id": "A5",
+        "tag": "Cybersecurity",
+        "status": "NEW",
+        "title": "Apple Ships Urgent iOS 27.3.1, iPadOS 27.3.1 & macOS Patches for Actively Exploited Security Flaw",
+        "summary": "Apple released emergency updates across iPhone 11 and later, iPad, macOS, watchOS, tvOS, and visionOS to patch a vulnerability that 'may have been exploited' in the wild. Security teams are urging immediate installation across personal and corporate Apple fleets ahead of holiday travel.",
+        "why": "Zero-day mobile exploits remain a primary vector for executive and enterprise credential compromise—prompt device patching is essential.",
+        "source": "Engadget",
+        "date": "22 Dec 2026",
+        "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+        "altSources": [],
+        "sourceMix": {
+          "wire": 0,
+          "global": 0,
+          "regional": 0,
+          "trade": 100
+        }
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "title": "UAE Airports Near-Normal Despite Hormuz Strikes & Selective Carrier Suspensions",
+        "detail": "Gulf News reports Sunday's two Gulf vessel strikes caused no casualties; UAE airports run near-normal while Singapore Airlines and Cathay Pacific extended select route suspensions.",
+        "source": "Gulf News",
+        "date": "21 Dec 2026",
+        "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-21-2026-1.500791051"
+      },
+      {
+        "id": "B2",
+        "title": "IMO Confirms 173 Gulf Maritime Incidents as U.S.-Facilitated Hormuz Transits Hit 33/Day",
+        "detail": "UANI logs 173 IMO-verified incidents (27 seafarer deaths) across the Gulf and 4,577 U.S.-facilitated dark-AIS Hormuz transits over 180 monitored days.",
+        "source": "UANI",
+        "date": "22 Dec 2026",
+        "url": "https://www.unitedagainstnucleariran.com/analysis/iran-shipping-update-december-21-2026"
+      },
+      {
+        "id": "B3",
+        "title": "Abu Dhabi Police Warn Liwa International Festival Visitors of Online Booking Scams",
+        "detail": "Authorities urged visitors attending the 23-day desert festival to verify official providers and avoid clicking suspicious ads or sharing personal data.",
+        "source": "The National",
+        "date": "21 Dec 2026",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/21/abu-dhabi-police-warn-liwa-international-festival-visitors-of-online-scams/"
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "title": "DOJ Charges Chinese Tech Executive Linked to Megaspeed Over Nvidia Chip Diversion",
+        "detail": "Alongside Congress's chip-tracking bill, DOJ brought smuggling charges tied to diverted Nvidia accelerators as Commerce Secretary Lutnick signaled more indictments.",
+        "source": "Engadget",
+        "date": "21 Dec 2026",
+        "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+      },
+      {
+        "id": "C2",
+        "title": "Brent Crude Holds Near $90.70/bbl, Roughly $30 Higher Year-on-Year",
+        "detail": "Fortune's Dec 21 tracker highlights Brent's ~$30/bbl annual climb even as traders weigh Gulf tanker risk against 2027 global oversupply forecasts.",
+        "source": "Fortune",
+        "date": "22 Dec 2026",
+        "url": "https://fortune.com/article/price-of-oil-12-21-2026/"
+      },
+      {
+        "id": "C3",
+        "title": "Nike Drops to 13-Year Low as Greater China Sales Fall 32% While Semis Surge",
+        "detail": "Nike slid to $31.75 after its earnings miss and Wall Street downgrades, contrasting sharply with the Philadelphia Semiconductor Index's 11.2% weekly rally.",
+        "source": "Moomoo",
+        "date": "21 Dec 2026",
+        "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-monday-december-21-2026-117823895437317"
+      }
+    ],
+    "interestRadar": [],
+    "catalystWatch": []
+  },
+  {
     "dateIso": "2026-12-21",
     "dateMeta": {
       "iso": "2026-12-21",
