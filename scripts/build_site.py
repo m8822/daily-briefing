@@ -857,8 +857,27 @@ A structured, zero-dependency static news hub for your Daily Interest Briefingsâ
 """
 
 
+
+def validate_briefing_data(date_iso, data):
+    """Fail fast if an edition uses a mismatched schema that would render blank."""
+    required_lists = ["morningPulse", "bigFive", "uaeMena", "globalMacro", "interestRadar", "catalystWatch", "favoriteSites"]
+    for key in required_lists:
+        if key not in data or not isinstance(data[key], list):
+            raise ValueError(f"[{date_iso}] Schema QA FAILED: missing or non-list key '{key}'")
+    if len(data["morningPulse"]) < 5:
+        raise ValueError(f"[{date_iso}] Schema QA FAILED: morningPulse has only {len(data['morningPulse'])} items")
+    for m in data["morningPulse"]:
+        if not isinstance(m.get("pct"), (int, float)):
+            raise ValueError(f"[{date_iso}] Schema QA FAILED: morningPulse '{m.get('name')}' pct must be a number, got {type(m.get('pct')).__name__}")
+    if len(data["bigFive"]) < 5:
+        raise ValueError(f"[{date_iso}] Schema QA FAILED: bigFive has only {len(data['bigFive'])} items")
+    for s in data["bigFive"]:
+        if not s.get("headline") or not s.get("whyItMatters"):
+            raise ValueError(f"[{date_iso}] Schema QA FAILED: bigFive item '{s.get('id')}' missing headline/whyItMatters")
+
+
 def main():
-    files = sorted(glob.glob(str(SRC_DIR / "daily-briefing-2026-12-*-0800.html")))
+    files = sorted(glob.glob(str(SRC_DIR / "daily-briefing-*-*-*-0800.html")))
     if not files:
         raise RuntimeError("No daily briefing HTML files found")
 
@@ -871,14 +890,23 @@ def main():
         date_iso = m.group(1)
         raw_html = Path(fpath).read_text(encoding="utf-8")
         data = extract_briefing_data(raw_html)
+        validate_briefing_data(date_iso, data)
         editions_raw.append((date_iso, raw_html, data))
 
     editions_raw.sort(key=lambda x: x[0], reverse=True)
     all_dates = [x[0] for x in editions_raw]
 
+    git_backup = None
     if SITE_DIR.exists():
+        if (SITE_DIR / ".git").exists():
+            git_backup = SITE_DIR.parent / ".daily-briefing-site-git-backup"
+            if git_backup.exists():
+                shutil.rmtree(git_backup)
+            shutil.move(str(SITE_DIR / ".git"), str(git_backup))
         shutil.rmtree(SITE_DIR)
     (SITE_DIR / "editions").mkdir(parents=True)
+    if git_backup and git_backup.exists():
+        shutil.move(str(git_backup), str(SITE_DIR / ".git"))
     (SITE_DIR / "data").mkdir(parents=True)
     (SITE_DIR / ".github/workflows").mkdir(parents=True)
     (SITE_DIR / "scripts").mkdir(parents=True)
@@ -928,12 +956,22 @@ def main():
         ZIP_OUT.unlink()
     with zipfile.ZipFile(ZIP_OUT, "w", zipfile.ZIP_DEFLATED) as zf:
         for p in sorted(SITE_DIR.rglob("*")):
-            if p.is_file():
+            if p.is_file() and ".git" not in p.relative_to(SITE_DIR).parts:
                 zf.write(p, p.relative_to(SITE_DIR))
 
     print(f"Built site with {len(manifest)} editions: {all_dates[-1]} -> {all_dates[0]}")
     print(f"Home preview: {HOME_PREVIEW_OUT} ({HOME_PREVIEW_OUT.stat().st_size} bytes)")
     print(f"GitHub Pages ZIP: {ZIP_OUT} ({ZIP_OUT.stat().st_size} bytes)")
+
+    qa_script = Path(__file__).parent / "qa_verify_runtime.mjs"
+    if qa_script.exists():
+        import subprocess
+        qa_targets = [str(SITE_DIR / "index.html"), str(SITE_DIR / "editions" / all_dates[0] / "index.html")]
+        res = subprocess.run(["node", str(qa_script), *qa_targets], capture_output=True, text=True)
+        print(res.stdout.strip())
+        if res.returncode != 0:
+            raise RuntimeError(f"Runtime DOM QA FAILED:\n{res.stderr}\n{res.stdout}")
+
 
 
 if __name__ == "__main__":
