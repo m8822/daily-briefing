@@ -1,5 +1,332 @@
 [
   {
+    "dateIso": "2026-12-26",
+    "dateMeta": {
+      "iso": "2026-12-26",
+      "short": "26 Dec 2026",
+      "day": "Saturday",
+      "dayShort": "Sat",
+      "monthDay": "Dec 26"
+    },
+    "title": "Daily Briefing | 26 Dec 2026 | 08:00 UAE",
+    "storyCount": 25,
+    "morningPulse": [
+      {
+        "name": "Murban Crude",
+        "price": "$88.63/bbl",
+        "pct": 1.93,
+        "url": "https://www.markets.com/ae/news/oil-price-today-in-uae-24-december-2026",
+        "source": "Markets.com (AED 325.49 · Thu Close)"
+      },
+      {
+        "name": "Silver",
+        "price": "$42.50/oz",
+        "pct": 1.28,
+        "url": "https://goldprice.org/gold-price-today",
+        "source": "GoldPrice.org (Thu Close)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "7,430.93",
+        "pct": 0.71,
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "source": "Google Finance (Thu Early Close)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "28,003.51",
+        "pct": 0.5,
+        "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
+        "source": "Google Finance (Thu Early Close)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,638.64/oz",
+        "pct": 0.39,
+        "url": "https://tradingeconomics.com/commodity/gold",
+        "source": "Trading Economics (Thu Close)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "5.03%",
+        "pct": 0.2,
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+        "source": "Kitco PM Report (+1 bp Thu)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$90.80/bbl",
+        "pct": 0.17,
+        "url": "https://tradingeconomics.com/commodity/gold",
+        "source": "Trading Economics (Thu Close)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "161.86",
+        "pct": 0.02,
+        "url": "https://www.google.com/finance/quote/USD-JPY",
+        "source": "Google Finance (Thu Close)"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$48,923.28",
+        "pct": -1.9,
+        "url": "https://www.google.com/finance/quote/BTC-USD",
+        "source": "Google Finance (Live Sat 04:47 UTC)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "Etihad Extends Riyadh & Dammam Cancellations to Jan 20 as Hormuz Tanker Attack Marks Day 300 of War",
+        "url": "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829",
+        "publisher": "Gulf News",
+        "date": "25 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Regional MENA",
+        "tag": "Gulf Security & Aviation",
+        "facts": [
+          "Etihad Airways extended cancellations of all passenger and cargo flights between Abu Dhabi and Riyadh/Dammam until at least January 20, 2027, with no restart date confirmed.",
+          "UKMTO classified a Thursday evening incident 19 nautical miles northeast of Khasab, Oman as an attack (crew safe, no environmental damage), while weekly Strait of Hormuz transits dropped 41.4% to 126 vessels."
+        ],
+        "whyItMatters": "Sustained maritime disruption near Fujairah, Khor Fakkan, and Oman keeps Gulf insurance premiums elevated and directly disrupts Abu Dhabi–Saudi business travel into late January.",
+        "perplexitySummary": "As the U.S./Israel–Iran war passes Day 300, Etihad Airways has extended its suspension of Abu Dhabi–Riyadh and Abu Dhabi–Dammam flights until at least January 20, 2027. Separately, UKMTO classified a tanker incident northeast of Khasab, Oman as an attack, contributing to a 41.4% weekly drop in Strait of Hormuz vessel crossings.",
+        "altSources": []
+      },
+      {
+        "id": "A2",
+        "headline": "Jensen Huang Says Nvidia Will Become a Frontier AI Model Company Across Five Open Product Lines",
+        "url": "https://www.tradingview.com/news/binance_news:f1b129ede094b:0-nvidia-to-become-a-frontier-ai-model-company-jensen-huang-says/",
+        "publisher": "TradingView / PANews",
+        "date": "25 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "Frontier AI",
+        "facts": [
+          "Speaking on the No Priors podcast, CEO Jensen Huang said Nvidia is expanding into a frontier AI model builder spanning five open-model lines: Nemotron (language), Cosmos (physical AI), Groot (humanoid robotics), Alpamayo (autonomous driving), and BioNeMo (biology).",
+          "Nvidia plans to co-develop base foundation models with partners including Mistral, Perplexity, and Cognition, which will fine-tune and apply reinforcement learning for specialized verticals."
+        ],
+        "whyItMatters": "Vertical integration from silicon into frontier open weights deepens CUDA lock-in and puts Nvidia in direct co-opetition with its own largest closed-model cloud customers.",
+        "perplexitySummary": "Nvidia CEO Jensen Huang stated on the No Priors podcast that Nvidia will operate as a frontier AI model company across five open product lines: Nemotron, Cosmos, Groot, Alpamayo, and BioNeMo. Nvidia will partner with Mistral, Perplexity, and Cognition to fine-tune those foundation models for specialized tasks.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "BYD Opens 3,000th Highway Flash-Charging Station Today, Highlighting Extreme-Cold Blade Battery Speeds",
+        "url": "https://cnevpost.com/2026/12/25/byd-to-open-3000th-highway-flash-charging-station-china/",
+        "publisher": "CnEVPost",
+        "date": "25 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "EV Infrastructure",
+        "facts": [
+          "BYD inaugurates its 3,000th highway flash-charging station in northeast China today (Dec 26), exceeding its full-year target of 2,000 stations by 50% with 31,014 flash-charging connectors deployed as of November 20.",
+          "In extreme-cold validation tests in Mohe, Heilongjiang, vehicles running BYD's second-generation Blade Battery charged from 20% to 97% in roughly 12 minutes—only three minutes slower than normal temperatures."
+        ],
+        "whyItMatters": "Megawatt-class highway charging that holds up in sub-zero winters removes one of the last structural friction points for mass-market BEVs and sets a high infrastructure bar for global rivals.",
+        "perplexitySummary": "BYD is opening its 3,000th highway flash-charging station in northeast China on December 26, beating its original 2,000-station 2026 target with more than 31,000 connectors deployed. The rollout spotlights second-generation Blade Battery extreme-cold tests that delivered a 20%–97% charge in about 12 minutes.",
+        "altSources": []
+      },
+      {
+        "id": "A4",
+        "headline": "Bitcoin Slides Back Below $49,000 After Briefly Topping $50,300 Through $9.6B Christmas Options Expiry",
+        "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+        "publisher": "CryptoTicker",
+        "date": "25 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Tech & Trade",
+        "tag": "Crypto & Derivatives",
+        "facts": [
+          "Following Friday's 08:00 UTC settlement of roughly $9.6B in crypto options (representing ~41% of Deribit BTC open interest), Bitcoin briefly popped above $50,300 before retreating 1.9% to ~$48,923 Saturday morning.",
+          "With U.S. spot Bitcoin ETFs closed until Monday's open, thin holiday liquidity has amplified intraday swings as traders wait for institutional flows to return."
+        ],
+        "whyItMatters": "Clearing the year's largest options expiry removes mechanical dealer-hedging pins, leaving Monday's U.S. ETF reopen as the real test of whether $50K flips to support or resistance.",
+        "perplexitySummary": "Bitcoin briefly crossed $50,300 after Friday's $9.6B options expiry cleared roughly 41% of Deribit open interest, before pulling back to ~$48,923 in thin Saturday trading. Institutional spot ETF flows remain paused until U.S. markets reopen on Monday, December 28.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "OpenAI Rolls Out Stereo Sound, Effects, and Instrumental Music Generation to Paid ChatGPT and Codex",
+        "url": "https://www.notebookcheck.net/ChatGPT-now-makes-sound-effects-and-music-What-paid-plans-get.1488341.0.html",
+        "publisher": "Notebookcheck",
+        "date": "25 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "AI Products",
+        "facts": [
+          "OpenAI is rolling out text-to-audio generation globally on web and desktop for ChatGPT Go and higher paid tiers (no free tier or API yet), producing stereo effects, ambience, instrumental music, and synthetic speech.",
+          "Every clip embeds an imperceptible Google DeepMind SynthID watermark, blocks real voice cloning and vocal songs, and uses dual abuse filters that caught 98.7% of policy-violating test prompts."
+        ],
+        "whyItMatters": "Bundling native stereo audio directly into ChatGPT and Codex squeezes standalone AI audio startups while tightening shared usage quotas for Plus subscribers.",
+        "perplexitySummary": "OpenAI has begun rolling out stereo sound, effects, instrumental music, and synthetic speech generation to paid ChatGPT and Codex users on web and desktop, without API access. Clips carry SynthID watermarks, prohibit voice cloning or lyrics, and count against shared paid-plan usage allowances.",
+        "altSources": [
+          {
+            "publisher": "Observatorio Blockchain",
+            "sourceType": "Tech & Trade",
+            "headline": "OpenAI adds stereo sound to paid ChatGPT and Codex",
+            "url": "https://observatorioblockchain.com/en/ai/openai-sonido-estereo-chatgpt-codex-pago/"
+          }
+        ]
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "UAE Finance Ministry Launches 'Punch-In' Linking Federal Buyers to 120,000-Item Catalogue",
+        "url": "https://gulfnews.com/business/banking/uae-introduces-punch-in-to-simplify-government-procurement-1.500796301",
+        "publisher": "Gulf News / WAM",
+        "date": "25 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Rolled out with the General Civil Aviation Authority (GCAA), Punch-In plugs federal entities' internal procurement systems directly into a unified catalogue of 120,000 products and services.",
+        "takeaway": "Cuts manual buying steps and tightens audit trails across UAE federal spending."
+      },
+      {
+        "id": "B2",
+        "headline": "Abu Dhabi Police Warn Motorists on Dual Highway Danger of Tailgating and Fast-Lane Hogging",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/25/act-responsibly-abu-dhabi-police-warn-of-double-danger-of-tailgating-and-failing-to-give-way/",
+        "publisher": "The National",
+        "date": "25 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "New awareness campaign highlights four-black-point penalties for tailgating while stressing that slower vehicles in the overtaking lane must give way to prevent dangerous undertaking.",
+        "takeaway": "Enforcement push arrives days before Dec 29 highway speed-limit adjustments."
+      },
+      {
+        "id": "B3",
+        "headline": "Peace in the Middle East Anchors Christmas Prayers Across UAE Churches",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/25/peace-in-middle-east-is-focus-of-uaes-christmas-prayer/",
+        "publisher": "The National",
+        "date": "25 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Thousands gathered across UAE parishes on Christmas Day as Bishop Paolo Martinelli urged prayers for regional peace and stability amid ongoing Gulf tensions.",
+        "takeaway": "Reflects the UAE's interfaith civic posture during a high-tension regional holiday."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Iran War Oil Surge Prompts Chinese Exporters to Raise Prices for U.S. Customers",
+        "url": "https://link.cnbc.com/public/45016721",
+        "publisher": "CNBC",
+        "date": "25 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Chinese suppliers told CNBC higher energy costs tied to the Iran conflict are forcing export price hikes into the U.S., adding fresh goods-inflation pressure as central bank advisor Huang Yiping stresses high-tech growth."
+      },
+      {
+        "id": "C2",
+        "headline": "Saudi Air Defences Intercept Houthi Drone Toward Riyadh; Kuwait Counters Christmas Drones",
+        "url": "https://gulfnews.com/uae/middle-east-war-11-things-uae-residents-need-to-know-today-dec-25-2026-1.500796227",
+        "publisher": "Gulf News",
+        "date": "25 Dec 2026",
+        "sourceType": "Regional MENA",
+        "summary": "Coalition forces downed a Houthi drone aimed at Riyadh on Friday after intercepting a ballistic missile Thursday, while Kuwait's air defences engaged hostile drones on Christmas Day; IRGC claims of 12–14 mined vessels remain unverified."
+      },
+      {
+        "id": "C3",
+        "headline": "Abu Dhabi-Backed Energy Project Advances in Argentina, Deepening UAE–LatAm Footprint",
+        "url": "https://www.thenationalnews.com/business/economy/2026/12/26/how-an-abu-dhabi-backed-energy-project-is-set-to-transform-life-in-a-corner-of-argentina/",
+        "publisher": "The National",
+        "date": "26 Dec 2026",
+        "sourceType": "Regional MENA",
+        "summary": "Abu Dhabi's energy investments in Argentina are accelerating local infrastructure development, reinforcing the emirate's push to diversify long-term energy and resource partnerships outside the Gulf."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "EVs & Mobility",
+        "headline": "BYD Fang Cheng Bao Surpasses 700,000 Cumulative Sales as 2026 Volume Doubles (+106.6% YoY)",
+        "url": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/",
+        "publisher": "CnEVPost",
+        "date": "25 Dec 2026",
+        "summary": "BYD's off-road/rugged sub-brand delivered 379,566 units in Jan–Nov 2026 (up 106.55% YoY), led by the Tai 7 SUV, while expanding overseas and into sedans and pickups."
+      },
+      {
+        "id": "D2",
+        "topic": "EVs & Mobility",
+        "headline": "BYD Schedules Dec 27 Vehicle Intelligence Event, Teasing City-Driving Upgrade for God's Eye C",
+        "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/",
+        "publisher": "CnEVPost",
+        "date": "25 Dec 2026",
+        "summary": "Official teaser suggests BYD's entry-level God's Eye C driver-assistance stack could gain urban navigation as cumulative ADAS-equipped sales top 4.41 million vehicles."
+      },
+      {
+        "id": "D3",
+        "topic": "EVs & Mobility",
+        "headline": "VinFast Pushes 'New Premium' EV Ownership Strategy From Dubai Regional Base",
+        "url": "https://asianews.network/vinfast-and-the-new-premium-in-ev-ownership/",
+        "publisher": "Asia News Network",
+        "date": "25 Dec 2026",
+        "summary": "Vietnamese EV maker is leaning on warranty-backed ownership perks and Gulf showroom expansion out of Dubai to carve space against entrenched Chinese and legacy rivals."
+      },
+      {
+        "id": "D4",
+        "topic": "AI & Tech",
+        "headline": "Qualcomm Adreno 2026.12.1 Driver Fixes Snapdragon X2 Local AI Slowdown (4.5× Speedup)",
+        "url": "https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too",
+        "publisher": "Windows Central",
+        "date": "24 Dec 2026",
+        "summary": "Driver 32.0.187.1 lifted a large local coding LLM from 5.9 to 26.6 tokens/sec on Snapdragon X2 PCs and added stability fixes for Flight Simulator 2024 and Star Wars Outlaws."
+      },
+      {
+        "id": "D5",
+        "topic": "AI & Tech",
+        "headline": "OpenAI Restores MIDI Composition in ChatGPT After Sound Plugin Rollout Blocked Symbolic Music",
+        "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+        "publisher": "OpenAI Community",
+        "date": "25 Dec 2026",
+        "summary": "Following developer backlash that the new Sound plugin broke text-to-MIDI workflows in ChatGPT and Codex, community confirmations show MIDI generation is working again."
+      },
+      {
+        "id": "D6",
+        "topic": "Social & Media",
+        "headline": "X Opens 25,000-Character Long-Form Articles and Redesigned Reader to All Free Users",
+        "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+        "publisher": "Engadget",
+        "date": "25 Dec 2026",
+        "summary": "Previously locked behind Premium, X's long-form publishing tool and updated native article viewer are now live for free accounts on iOS, with Android rolling out shortly."
+      },
+      {
+        "id": "D7",
+        "topic": "Gaming & Hardware",
+        "headline": "GameNative Prerelease Adds Anti-Cheat Support and FSR/XeSS Upscaling for Windows Games on Android",
+        "url": "https://www.windowscentral.com/hardware/handheld-gaming-pc/windows-games-on-android-just-got-anti-cheat-support",
+        "publisher": "Windows Central",
+        "date": "25 Dec 2026",
+        "summary": "Experimental EasyAntiCheat and BattlEye support unlocks Steam Deck-compatible multiplayer titles on Android handhelds alongside AMD FSR and Intel XeSS upscaling."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Sun 27 Dec · China",
+        "title": "BYD Vehicle Intelligence Event (God's Eye C Urban ADAS Reveal)",
+        "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/",
+        "why": "Tests how aggressively BYD is pushing city-driving autonomy down into mass-market price tiers."
+      },
+      {
+        "id": "E2",
+        "date": "Mon 28 Dec · U.S. Open",
+        "title": "Post-Christmas U.S. Market & Spot Crypto ETF Reopen + Delayed Fed H.4.1",
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "why": "First institutional session to digest the $9.6B BTC options expiry, Hormuz tanker risk, and Tokyo CPI."
+      },
+      {
+        "id": "E3",
+        "date": "Tue 29 Dec · 15:30 UAE",
+        "title": "BYD Denza Z Official China Launch & UAE E64/E84 100 kph Limit Start",
+        "url": "https://carnewschina.com/2026/12/22/byds-denza-z-to-launch-in-china-on-december-29-after-taking-nurburgring-production-ev-record/",
+        "why": "Official pricing/specs for Denza's Nürburgring-record EV flagship; UAE highway speed cuts begin 00:00."
+      },
+      {
+        "id": "E4",
+        "date": "Fri 01 Jan 2027 · 00:00 UAE",
+        "title": "UAE New Year's Day Holiday & Mandatory E-Invoicing Go-Live (AED 50M+)",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/",
+        "why": "Public/private holiday coincides with mandatory federal e-invoicing compliance for large UAE enterprises."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-25",
     "dateMeta": {
       "iso": "2026-12-25",
