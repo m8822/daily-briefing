@@ -681,6 +681,118 @@ tr:last-child td { border-bottom: none; }
   .topbar-inner { padding: 10px 14px; }
   .wrap { padding: 18px 14px 52px; }
 }
+
+/* ===================== SECTION F: ENTERTAINMENT & GAMING RADAR ===================== */
+.ent-group { margin-bottom: 18px; }
+.ent-group:last-child { margin-bottom: 0; }
+.ent-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 2px 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.ent-group-title {
+  font-family: var(--head-font);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+html[data-theme="ground"] .ent-group-title {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  font-size: 12.5px;
+  letter-spacing: 0.05em;
+}
+.ent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 12px;
+}
+.ent-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.ent-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+.ent-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.ent-badge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 99px;
+}
+.ent-badge-new { background: rgba(16, 185, 129, 0.14); color: #047857; }
+.ent-badge-week { background: rgba(14, 165, 233, 0.14); color: #0369a1; }
+.ent-badge-trending { background: rgba(245, 158, 11, 0.16); color: #b45309; }
+.ent-badge-lookout { background: rgba(139, 92, 246, 0.14); color: #6d28d9; }
+html[data-mode="dark"] .ent-badge-new { background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }
+html[data-mode="dark"] .ent-badge-week { background: rgba(56, 189, 248, 0.22); color: #7dd3fc; }
+html[data-mode="dark"] .ent-badge-trending { background: rgba(251, 191, 36, 0.22); color: #fcd34d; }
+html[data-mode="dark"] .ent-badge-lookout { background: rgba(167, 139, 250, 0.22); color: #c4b5fd; }
+.ent-when {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--mute);
+  white-space: nowrap;
+}
+.ent-title {
+  font-family: var(--head-font);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+  color: var(--ink);
+}
+.ent-hook {
+  font-size: 13px;
+  line-height: 1.48;
+  color: var(--ink-2);
+  margin: 0;
+}
+.ent-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--mute);
+}
+.ent-plat {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: var(--surface-2);
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
 </style>
 </head>
 <body>
@@ -1049,18 +1161,177 @@ const BRIEFING_DATA = {
       "why": "Public/private holiday marks mandatory federal e-invoicing compliance for large UAE enterprises."
     }
   ],
+  "entertainmentRadar": [
+    {
+      "id": "F1",
+      "category": "Movies (Cinemas)",
+      "status": "NEW",
+      "releaseWindow": "24 Dec · UAE",
+      "title": "Jumanji: Open World, The Angry Birds Movie 3 & King (Hindi)",
+      "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
+      "platform": "VOX Cinemas UAE",
+      "publisher": "Tbreak",
+      "hook": "Three major holiday releases opened across UAE screens on Dec 24 with English, Arabic, and Hindi formats."
+    },
+    {
+      "id": "F2",
+      "category": "Movies (Cinemas)",
+      "status": "TRENDING",
+      "releaseWindow": "Now Showing · IMAX",
+      "title": "Avengers: Doomsday & Dune: Part Three ('Dunesday')",
+      "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
+      "platform": "UAE IMAX / VOX",
+      "publisher": "Tbreak",
+      "hook": "Holiday tentpoles dominating UAE IMAX and Infinity Vision screens across Yas Mall and Mall of the Emirates."
+    },
+    {
+      "id": "F3",
+      "category": "Movies (Cinemas)",
+      "status": "THIS WEEK",
+      "releaseWindow": "Tue 29 Dec",
+      "title": "BTS World Tour 'Arirang' in Jakarta (Live Cinema Viewing)",
+      "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
+      "platform": "VOX Cinemas UAE",
+      "publisher": "Tbreak",
+      "hook": "One-night global live concert broadcast screening across participating UAE VOX Cinemas."
+    },
+    {
+      "id": "F4",
+      "category": "Movies (Cinemas)",
+      "status": "LOOKOUT",
+      "releaseWindow": "7–15 Jan 2027",
+      "title": "Mamsous (Arabic), The Beekeeper 2 & Children of Blood and Bone (IMAX)",
+      "url": "https://uae.voxcinemas.com/movies/comingsoon",
+      "platform": "UAE Cinemas / IMAX",
+      "publisher": "VOX Cinemas UAE",
+      "hook": "Arabic horror Mamsous opens Jan 7 in UAE, followed Jan 15 by The Beekeeper 2 and Paramount's Children of Blood and Bone."
+    },
+    {
+      "id": "F5",
+      "category": "Streaming",
+      "status": "TRENDING",
+      "releaseWindow": "Streaming Now",
+      "title": "The Super Mario Galaxy Movie",
+      "url": "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+      "platform": "Netflix",
+      "publisher": "Tom's Guide",
+      "hook": "Animated sequel surged into Netflix's Top 10 movie chart for the Dec 26–27 weekend starring Chris Pratt, Jack Black, and Brie Larson."
+    },
+    {
+      "id": "F6",
+      "category": "Streaming",
+      "status": "THIS WEEK",
+      "releaseWindow": "Mon 28 Dec",
+      "title": "Dolphins: My Close Encounters",
+      "url": "https://www.pcmag.com/news/whats-new-to-watch-on-netflix-streaming-this-week-dec-25-2026",
+      "platform": "Netflix",
+      "publisher": "PCMag",
+      "hook": "Marine biologist Angela Ziltener's Red Sea documentary tracking Indo-Pacific bottlenose dolphins drops Monday."
+    },
+    {
+      "id": "F7",
+      "category": "Streaming",
+      "status": "LOOKOUT",
+      "releaseWindow": "15 Jan 2027",
+      "title": "The Take (Denzel Washington & Robert Pattinson)",
+      "url": "https://editorial.rottentomatoes.com/article/the-most-anticipated-movies-of-2027/",
+      "platform": "Netflix",
+      "publisher": "Rotten Tomatoes",
+      "hook": "Fernando Meirelles' Manhattan bank-heist thriller pairing Denzel Washington, Robert Pattinson, and Daisy Edgar-Jones."
+    },
+    {
+      "id": "F8",
+      "category": "TV Shows",
+      "status": "NEW",
+      "releaseWindow": "25 Dec",
+      "title": "Harry Potter (Series Debut)",
+      "url": "https://mashable.com/entertainment/new-to-streaming-dec-25",
+      "platform": "HBO Max",
+      "publisher": "Mashable",
+      "hook": "HBO's flagship live-action Harry Potter television adaptation officially premiered on Christmas Day."
+    },
+    {
+      "id": "F9",
+      "category": "TV Shows",
+      "status": "TRENDING",
+      "releaseWindow": "24 Dec",
+      "title": "Emily in Paris — Season 6 (Final Season)",
+      "url": "https://mashable.com/entertainment/new-to-streaming-dec-25",
+      "platform": "Netflix",
+      "publisher": "Mashable",
+      "hook": "Darren Star's hit dramedy wraps up its run with a farewell season set in Greece."
+    },
+    {
+      "id": "F10",
+      "category": "TV Shows",
+      "status": "THIS WEEK",
+      "releaseWindow": "27–30 Dec",
+      "title": "Six Kings Slam: Season 2 & The Later Daters: Season 2",
+      "url": "https://www.pcmag.com/news/whats-new-to-watch-on-netflix-streaming-this-week-dec-25-2026",
+      "platform": "Netflix",
+      "publisher": "PCMag",
+      "hook": "Tennis showcase featuring Djokovic, Alcaraz, and Musetti starts Dec 27; celebrity dating Season 2 follows Dec 30."
+    },
+    {
+      "id": "F11",
+      "category": "PC Games",
+      "status": "TRENDING",
+      "releaseWindow": "Out Now · Dec 2026",
+      "title": "Path of Exile 2 (1.0) & Warhammer 40K: Dawn of War 4",
+      "url": "https://www.pcgamer.com/games/new-pc-games-2026/",
+      "platform": "Steam / PC",
+      "publisher": "PC Gamer",
+      "hook": "PoE 2's full 1.0 launch added two new Acts and endgame bosses, while Dawn of War 4 drew praise as the best RTS since StarCraft 2."
+    },
+    {
+      "id": "F12",
+      "category": "PC Games",
+      "status": "LOOKOUT",
+      "releaseWindow": "6–22 Jan 2027",
+      "title": "Vindictus: Defying Fate, Titan Quest II & Arknights: Endfield",
+      "url": "https://www.ign.com/articles/video-game-release-dates-ps4-ps5-xbox-one-series-x-nintendo-switch",
+      "platform": "Steam / Epic",
+      "publisher": "IGN",
+      "hook": "January PC slate opens with Vindictus (Jan 6), Titan Quest II (Jan 19), Arknights: Endfield (Jan 22), and Code Vein 2 (Jan 30)."
+    },
+    {
+      "id": "F13",
+      "category": "Console & Digital",
+      "status": "NEW",
+      "releaseWindow": "Live Now · Dec Catalog",
+      "title": "PS Plus Catalog: Astro Bot, Death Stranding 2 & Pirate Yakuza",
+      "url": "https://www.playstation.com/en-ae/ps-plus/whats-new/",
+      "platform": "PS5 / PS Plus UAE",
+      "publisher": "PlayStation UAE",
+      "hook": "PS Plus Extra & Premium added GOTY winner Astro Bot, Death Stranding 2: On the Beach, Pirate Yakuza in Hawaii, and Dynasty Warriors: Origins."
+    },
+    {
+      "id": "F14",
+      "category": "Console & Digital",
+      "status": "THIS WEEK",
+      "releaseWindow": "Wed 30 Dec / Ends 4 Jan",
+      "title": "PS Plus Jan 2027 Reveal & Final Week for Dec Monthly Games",
+      "url": "https://gamizm.com/en/ps-plus-january-2027-free-games-our-wishlist",
+      "platform": "PS5 / PS4",
+      "publisher": "Gamizm",
+      "hook": "Sony's Jan 2027 PS Plus Monthly lineup is expected around Dec 30; claim Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, and Amnesia: The Bunker before Jan 4."
+    },
+    {
+      "id": "F15",
+      "category": "Console & Digital",
+      "status": "LOOKOUT",
+      "releaseWindow": "14–15 Jan 2027",
+      "title": "Danganronpa 2x2, Ananta & Stranger Than Heaven",
+      "url": "https://www.ign.com/articles/video-game-release-dates-ps4-ps5-xbox-one-series-x-nintendo-switch",
+      "platform": "PS5 / Xbox / Switch 2",
+      "publisher": "IGN",
+      "hook": "Early-2027 console digital drops led by Danganronpa 2x2 (PS5/Switch 2, Jan 14), plus Ananta and Stranger Than Heaven (Jan 15)."
+    }
+  ],
   "guangzhouShow": [],
   "favoriteSites": [
     {
       "id": "G1",
-      "site": "Tom's Guide",
-      "date": "26 Dec",
-      "headline": "Netflix top 10 movies: 3 fantastic options worth watching this weekend (Dec. 26–27)",
-      "url": "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
-      "hook": "Weekend streaming picks led by The Super Mario Galaxy Movie's Netflix arrival."
-    },
-    {
-      "id": "G2",
       "site": "PCMag",
       "date": "25 Dec",
       "headline": "What's New to Watch on Disney+ and Hulu the Week of Dec. 25, 2026",
@@ -1068,12 +1339,12 @@ const BRIEFING_DATA = {
       "hook": "Holiday lineup covering live NBA animation, new horror, and year-in-review specials."
     },
     {
-      "id": "G3",
-      "site": "PCMag AU",
-      "date": "25 Dec",
-      "headline": "What's New to Watch on Netflix the Week of Dec. 25, 2026",
-      "url": "https://au.pcmag.com/video-streaming-services/121490/whats-new-to-watch-on-netflix-the-week-of-dec-25-2026",
-      "hook": "Highlights Six Kings Slam Season 2 premiering Dec 27 with Djokovic and Alcaraz."
+      "id": "G2",
+      "site": "GameSpot",
+      "date": "Dec 2026",
+      "headline": "PlayStation Plus Game Catalog Games For December 2026 Breakdown",
+      "url": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/",
+      "hook": "Full tier-by-tier guide to December's PS Plus Extra and Premium additions."
     }
   ]
 };
@@ -1084,7 +1355,7 @@ const THEME_META = {
   ground: "Ground News · Blueprint Schematic · Labeled Coverage Mix Bars"
 };
 
-const state = { theme: "particle", mode: "light", topic: "All" };
+const state = { theme: "particle", mode: "light", topic: "All", entCat: "All" };
 
 try {
   const sm = localStorage.getItem("briefing_mode");
@@ -1308,6 +1579,70 @@ function render() {
       <td>${esc(c.why)}</td>
     </tr>`).join("");
 
+  const ent = BRIEFING_DATA.entertainmentRadar || [];
+  const entCats = ["All", "Movies (Cinemas)", "Streaming", "TV Shows", "PC Games", "Console & Digital"];
+  const entIcons = {
+    "Movies (Cinemas)": "🎬",
+    "Streaming": "📡",
+    "TV Shows": "📺",
+    "PC Games": "🖥️",
+    "Console & Digital": "🎮"
+  };
+  const badgeClass = s => {
+    const u = String(s || "").toUpperCase();
+    if (u === "NEW") return "ent-badge-new";
+    if (u === "THIS WEEK") return "ent-badge-week";
+    if (u === "TRENDING") return "ent-badge-trending";
+    return "ent-badge-lookout";
+  };
+  const renderEntCard = item => `
+    <article class="ent-card">
+      <div>
+        <div class="ent-top">
+          <span class="ent-badge ${badgeClass(item.status)}">${esc(item.status)}</span>
+          <span class="ent-when">${esc(item.releaseWindow || "")}</span>
+        </div>
+        <h3 class="ent-title" style="margin-top:8px;"><a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
+        <p class="ent-hook" style="margin-top:5px;">${esc(item.hook)}</p>
+      </div>
+      <div class="ent-foot">
+        <span class="ent-plat">${esc(item.platform || item.category)}</span>
+        <span>${esc(item.id)} · ${esc(item.publisher)}</span>
+      </div>
+    </article>`;
+
+  const entSection = ent.length ? (() => {
+    const entFilterHtml = entCats.map(c => {
+      const cnt = c === "All" ? ent.length : ent.filter(i => i.category === c).length;
+      return `<button type="button" class="filter-pill ${state.entCat === c ? "active" : ""}" data-ent-cat="${esc(c)}">${c === "All" ? "All" : (entIcons[c] + " " + c)} (${cnt})</button>`;
+    }).join("");
+    let bodyHtml = "";
+    if (state.entCat === "All") {
+      bodyHtml = entCats.slice(1).map(cat => {
+        const items = ent.filter(i => i.category === cat);
+        if (!items.length) return "";
+        return `<div class="ent-group">
+          <div class="ent-group-head">
+            <h3 class="ent-group-title"><span>${entIcons[cat]}</span>${esc(cat)}</h3>
+            <span class="section-meta">${items.length} ${items.length === 1 ? "pick" : "picks"}</span>
+          </div>
+          <div class="ent-grid">${items.map(renderEntCard).join("")}</div>
+        </div>`;
+      }).join("");
+    } else {
+      const items = ent.filter(i => i.category === state.entCat);
+      bodyHtml = `<div class="ent-grid">${items.map(renderEntCard).join("")}</div>`;
+    }
+    return `<section class="block">
+      <div class="section-head">
+        <h2 class="section-title">F. Entertainment &amp; Gaming Radar</h2>
+        <span class="section-meta">New · This Week · Trending · Lookout</span>
+      </div>
+      <div class="filter-bar">${entFilterHtml}</div>
+      ${bodyHtml}
+    </section>`;
+  })() : "";
+
   const gzSection = gz.length ? `
     <section class="block">
       <div class="section-head">
@@ -1397,6 +1732,7 @@ function render() {
       </div>
     </section>
 
+    ${entSection}
     ${gzSection}
 
     <div class="caught-up" role="separator">✓ End of 5-Minute Brief — You're caught up</div>
@@ -1413,6 +1749,12 @@ function render() {
   document.querySelectorAll("[data-topic]").forEach(btn => {
     btn.addEventListener("click", () => {
       state.topic = btn.getAttribute("data-topic");
+      render();
+    });
+  });
+  document.querySelectorAll("[data-ent-cat]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      state.entCat = btn.getAttribute("data-ent-cat");
       render();
     });
   });
