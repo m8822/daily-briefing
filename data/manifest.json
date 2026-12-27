@@ -1,5 +1,307 @@
 [
   {
+    "dateIso": "2026-12-27",
+    "dateMeta": {
+      "iso": "2026-12-27",
+      "short": "27 Dec 2026",
+      "day": "Sunday",
+      "dayShort": "Sun",
+      "monthDay": "Dec 27"
+    },
+    "title": "Daily Briefing | 27 Dec 2026 | 08:00 UAE",
+    "storyCount": 19,
+    "morningPulse": [
+      {
+        "name": "Murban Crude",
+        "price": "$88.63/bbl",
+        "pct": 1.93,
+        "url": "https://www.markets.com/ae/news/oil-price-today-in-uae-24-december-2026",
+        "source": "Markets.com (AED 325.49 · Thu Close)"
+      },
+      {
+        "name": "Silver",
+        "price": "$42.50/oz",
+        "pct": 1.28,
+        "url": "https://goldprice.org/gold-price-today",
+        "source": "GoldPrice.org (Thu Close)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "7,430.93",
+        "pct": 0.71,
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "source": "Google Finance (Thu Early Close)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "28,003.51",
+        "pct": 0.5,
+        "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
+        "source": "Google Finance (Thu Early Close)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,638.64/oz",
+        "pct": 0.39,
+        "url": "https://tradingeconomics.com/commodity/gold",
+        "source": "Trading Economics (Thu Close)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "5.03%",
+        "pct": 0.2,
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+        "source": "Kitco PM Report (+1 bp Thu)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$90.80/bbl",
+        "pct": 0.17,
+        "url": "https://tradingeconomics.com/commodity/gold",
+        "source": "Trading Economics (Thu Close)"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$49,322.18",
+        "pct": 0.02,
+        "url": "https://www.google.com/finance/quote/BTC-USD",
+        "source": "Google Finance (Live Sun 04:11 UTC)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "161.86",
+        "pct": 0.02,
+        "url": "https://www.google.com/finance/quote/USD-JPY",
+        "source": "Google Finance (Thu Close)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "UAE Cyber Security Council Urges Immediate Attack Reporting and Heightened Alert Across Vital Sectors",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/26/uae-calls-on-government-and-private-sectors-to-immediately-report-cyber-attacks/",
+        "publisher": "The National",
+        "date": "26 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "UAE Cybersecurity",
+        "facts": [
+          "The UAE Cyber Security Council directed government entities and private-sector firms across critical industries to raise cyber alert levels, activate incident-response plans, and intensify network monitoring.",
+          "Calling cybersecurity a 'shared responsibility,' authorities stressed immediate reporting of suspicious activity or breaches to protect national infrastructure amid heightened regional conflict."
+        ],
+        "whyItMatters": "Raises immediate compliance and SOC-readiness expectations for UAE energy, finance, and public-sector enterprises heading into the New Year holiday.",
+        "perplexitySummary": "The UAE Cyber Security Council has urged government and private-sector organizations across vital industries to heighten cyber alert levels, activate incident-response plans, and immediately report suspicious activity. Officials framed prompt disclosure as essential to safeguarding the country's broader digital infrastructure.",
+        "altSources": []
+      },
+      {
+        "id": "A2",
+        "headline": "Iran-Backed Militia Claims Kuwait Attack as Yemen Port Hit and Saudi Defences Down Riyadh-Bound Drone",
+        "url": "https://gulfnews.com/world/mena/middle-east-war-iran-backed-militia-claims-kuwait-attack-as-yemen-port-hit-1.500796422",
+        "publisher": "Gulf News",
+        "date": "26 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Regional MENA",
+        "tag": "Regional Security",
+        "facts": [
+          "An Iran-backed militia claimed responsibility for drone strikes launched from Iraq targeting Kuwait—drawing formal UAE condemnation—while a Yemen port was struck and Saudi air defences intercepted another Houthi drone aimed at Riyadh.",
+          "On the diplomatic track, Washington and Israel announced plans to establish a joint strategic forum to align on ongoing war objectives."
+        ],
+        "whyItMatters": "Widening proxy strikes across Kuwait, Saudi Arabia, and Yemen signal persistent multi-front risk for Gulf airspace and energy infrastructure as the conflict nears Month 11.",
+        "perplexitySummary": "An Iran-backed militia claimed drone strikes launched from Iraq toward Kuwait, prompting condemnation from the UAE, while a Yemen port was hit and Saudi air defences intercepted another Houthi drone heading for Riyadh. Separately, the U.S. and Israel said they will form a strategic forum on war objectives.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "BYD Opens 3,000th Highway Flash-Charging Station in Jilin and Commits to 3,000 More in 2027",
+        "url": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/",
+        "publisher": "CnEVPost",
+        "date": "26 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Tech & Trade",
+        "tag": "EV Infrastructure",
+        "facts": [
+          "BYD inaugurated its 3,000th highway flash-charging station in Songyuan, Jilin province on Saturday with a five-vehicle ice-coated extreme-cold test, beating its 2026 highway target by 50% in nine months.",
+          "As of December 25, BYD operated 31,894 flash-charging connectors across 356 Chinese cities and confirmed plans to add another 3,000 highway stations in 2027."
+        ],
+        "whyItMatters": "Doubling down to 6,000 highway flash-charging sites in 2027 cements BYD's charging-network moat and pressures rival automakers across China and export markets.",
+        "perplexitySummary": "BYD officially opened its 3,000th highway flash-charging station in Songyuan, Jilin with an extreme-cold charging demonstration, surpassing its 2026 target by 50%. With 31,894 connectors active across 356 cities as of December 25, BYD plans to deploy another 3,000 highway stations in 2027.",
+        "altSources": []
+      },
+      {
+        "id": "A4",
+        "headline": "Nikkei 225 Drops for 4th Straight Session to 60,245 as Japan's Record ¥150T+ FY2027 Budget Spooks Markets",
+        "url": "https://tradingeconomics.com/japan/stock-market/news/612581",
+        "publisher": "Trading Economics",
+        "date": "25 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "Asia Markets",
+        "facts": [
+          "The Nikkei 225 fell 0.6% (370 points) to 60,245 in its fourth consecutive down session after Japan approved a third straight record budget topping ¥150 trillion, raising debt-servicing and tax-revenue concerns.",
+          "Tech and chip-equipment shares led declines—SoftBank Group (-2.4%), Advantest (-1.7%), and Tokyo Electron (-1.6%)—as Tokyo's 3.1% core inflation reinforced expectations for more BoJ hikes."
+        ],
+        "whyItMatters": "Japan's clash between ¥150T+ fiscal expansion and a hawkish Bank of Japan is a key risk trigger for global bond yields and yen carry trades entering 2027.",
+        "perplexitySummary": "Japan's Nikkei 225 declined 0.6% to 60,245 for its fourth straight daily loss after Tokyo approved a record FY2027 budget exceeding ¥150 trillion. Tech leaders including SoftBank, Advantest, and Tokyo Electron dragged the index lower amid hotter Tokyo inflation and U.S. chip-export concerns.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "AI 'Pace-Quitting' Wave Hits Frontier Labs in 2026 as Top Safety Leaders Depart to Slow Deployment",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "publisher": "TechCrunch",
+        "date": "26 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "AI Governance",
+        "facts": [
+          "A growing wave of senior AI safety researchers resigned from frontier labs in 2026—including Anthropic safeguards lead Mrinank Sharma, nine-year OpenAI veteran Joshua Achiam, and researcher Neel Nanda (joining independent evaluator METR).",
+          "Departing insiders warned that commercial deployment timelines are outrunning verification tools, shifting their efforts toward external evaluation and legislative guardrails."
+        ],
+        "whyItMatters": "Talent flight from internal safety teams into independent auditors and policy bodies increases the odds of binding frontier-AI oversight rules in 2027.",
+        "perplexitySummary": "2026 saw a surge in 'AI pace-quitting,' with senior safety researchers leaving Anthropic, OpenAI, and rival labs to push for slower frontier development. Prominent departures include Mrinank Sharma, Joshua Achiam, and Neel Nanda, who is joining independent evaluator METR.",
+        "altSources": []
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "UAE Advances 2026 Strategic Infrastructure Rollout, Transitioning Dubai to Commercial Autonomous Taxis",
+        "url": "https://gulfnews.com/uae/dubai/uae-advances-national-development-through-strategic-infrastructure-projects-in-2026-1.500796607",
+        "publisher": "Gulf News / WAM",
+        "date": "26 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "WAM highlighted 2026 milestones across UAE aviation, rail, desalination, and smart mobility, including Dubai's shift to commercial autonomous taxis toward its 25%-by-2030 target.",
+        "takeaway": "Confirms sustained federal and emirate capex despite regional security headwinds."
+      },
+      {
+        "id": "B2",
+        "headline": "UAE Approves Pancreatic Cancer Drug Daraxonrasib at Burjeel as 2027 Healthcare Pivots to AI & Prevention",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/27/health-care-how-innovation-can-improve-patient-experience-in-2027/",
+        "publisher": "The National",
+        "date": "27 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "UAE regulators approved pancreatic cancer drug daraxonrasib (Rasonque) at Burjeel Cancer Institute alongside expanding AI drug discovery and domestic pharma production.",
+        "takeaway": "Positions Abu Dhabi as a regional clinical hub for next-generation oncology care."
+      },
+      {
+        "id": "B3",
+        "headline": "Dubai Sets 19-Location New Year Celebrations for 80,000 Workers With AED 540,000 in Prizes",
+        "url": "https://gulfnews.com/uae/dubai/dubai-new-year-celebrations-80000-workers-set-for-two-day-event-1.500796398",
+        "publisher": "Gulf News",
+        "date": "26 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Backed by 27 public and private entities including GDRFA Dubai, two-day festivities across 19 venues will distribute cars, gold, tickets, and cash via live draws.",
+        "takeaway": "Flagship workforce-inclusion initiative anchoring Dubai's 2027 New Year rollout."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Week Ahead (Dec 28): Fed Minutes Wednesday After Rate Hike, China NBS PMIs & Spain Inflation",
+        "url": "https://tradingeconomics.com/articles/12242026175241.htm",
+        "publisher": "Trading Economics",
+        "date": "25 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Wednesday's Fed minutes will show policymakers' appetite for further 2027 tightening, while thin year-end liquidity leaves equities (S&P 500 +8% YTD) sensitive to AI headlines and China PMIs."
+      },
+      {
+        "id": "C2",
+        "headline": "China 30-Year Bond Yield Holds 1.97% as Beijing Vows 'More Proactive' 2027 Fiscal Spending",
+        "url": "https://tradingeconomics.com/china/30-year-bond-yield",
+        "publisher": "Trading Economics",
+        "date": "25 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Beijing pledged higher 2027 fiscal outlays targeting household consumption, childcare subsidies, pensions, and local-government support as long-dated Chinese yields hover near 1.97%."
+      },
+      {
+        "id": "C3",
+        "headline": "Tehran Claims Three U.S. Drones Downed in Gulf (Unverified) as Trump Asserts Hormuz Control",
+        "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+        "publisher": "Gulf News",
+        "date": "25 Dec 2026",
+        "sourceType": "Regional MENA",
+        "summary": "Iran claimed its air-defence and electronic-warfare units downed or disabled three U.S. MQ-9/MQM-170 drones near Jask and Qeshm Island; the U.S. military has not confirmed the claims."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "EVs & Mobility",
+        "headline": "Nio's Firefly Reaches 110,000th Delivery—Just 29 Days After Passing 100,000",
+        "url": "https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/",
+        "publisher": "CnEVPost",
+        "date": "26 Dec 2026",
+        "summary": "Nio's compact EV brand hit 110,000 cumulative deliveries in Shanghai (~20 months post-launch) on the heels of a record 10,430 monthly units in November."
+      },
+      {
+        "id": "D2",
+        "topic": "AI & Tech",
+        "headline": "Humanoids Summit Highlights Haptic Teleoperation & the Race for Physical AI Training Data",
+        "url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
+        "publisher": "CNET",
+        "date": "26 Dec 2026",
+        "summary": "Nearly 100 exhibitors showcased force-feedback gloves, Honda's four-digit robotic hand, and magnetic motion capture aimed at closing robotics' physical-contact data gap."
+      },
+      {
+        "id": "D3",
+        "topic": "AI & Tech",
+        "headline": "Galaxy S27 Ultra Leak Points to iPhone 18 Pro-Style Colors Ahead of February 2027 Launch",
+        "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+        "publisher": "9to5Google",
+        "date": "27 Dec 2026",
+        "summary": "Fresh pre-launch leaks outline Samsung's color palette and industrial design tweaks for the Galaxy S27 Ultra ahead of its expected February Unpacked debut."
+      },
+      {
+        "id": "D4",
+        "topic": "AI Productivity",
+        "headline": "Windows 11 December Patch (KB5135566) Rebuilds Taskbar Search in WinUI 3 With Inline Actions",
+        "url": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+        "publisher": "Engadget",
+        "date": "26 Dec 2026",
+        "summary": "KB5135566 overhauls Taskbar Search with inline quick actions, refines Copilot key behavior, and lets Windows Hello brighten screens for low-light face unlock."
+      },
+      {
+        "id": "D5",
+        "topic": "AI & Tech",
+        "headline": "Amazon's New Full-Android Alexa Tablet Opens Native Google Play Store Access",
+        "url": "https://www.zdnet.com/tech/amazon-alexa-tablet-tips-tricks/",
+        "publisher": "ZDNET",
+        "date": "26 Dec 2026",
+        "summary": "ZDNET's setup guide highlights how Amazon's shift to full Android with native Play Store support turns the new Alexa Tablet into a far more capable everyday slate."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Mon 28 Dec · U.S. Open",
+        "title": "Post-Holiday U.S. Equities & Spot Crypto ETF Reopen + Delayed Fed H.4.1",
+        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
+        "why": "First full institutional session to price post-expiry Bitcoin (~$49.3k), Hormuz risk, and Japan's record budget."
+      },
+      {
+        "id": "E2",
+        "date": "Tue 29 Dec · 15:30 UAE",
+        "title": "BYD Denza Z China Launch & UAE E64/E84 100 kph Speed Limit Go-Live",
+        "url": "https://carnewschina.com/2026/12/22/byds-denza-z-to-launch-in-china-on-december-29-after-taking-nurburgring-production-ev-record/",
+        "why": "Official pricing and specs for Denza's Nürburgring-record EV flagship; UAE highway speed cuts start 00:00."
+      },
+      {
+        "id": "E3",
+        "date": "Wed 30 Dec · 23:00 UAE",
+        "title": "Federal Reserve Policy Minutes Release (Post-Rate Hike Guidance)",
+        "url": "https://tradingeconomics.com/articles/12242026175241.htm",
+        "why": "Key year-end rate signal revealing how hawkish FOMC members are on additional 2027 hikes."
+      },
+      {
+        "id": "E4",
+        "date": "Fri 01 Jan 2027 · 00:00 UAE",
+        "title": "UAE New Year's Day Holiday & Mandatory E-Invoicing Go-Live (AED 50M+)",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/",
+        "why": "Public/private holiday marks mandatory federal e-invoicing compliance for large UAE enterprises."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-26",
     "dateMeta": {
       "iso": "2026-12-26",
