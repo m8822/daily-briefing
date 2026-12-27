@@ -9,7 +9,7 @@
       "monthDay": "Dec 27"
     },
     "title": "Daily Briefing | 27 Dec 2026 | 08:00 UAE",
-    "storyCount": 18,
+    "storyCount": 33,
     "morningPulse": [
       {
         "name": "Murban Crude",
@@ -298,6 +298,173 @@
         "title": "UAE New Year's Day Holiday & Mandatory E-Invoicing Go-Live (AED 50M+)",
         "url": "https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/",
         "why": "Public/private holiday marks mandatory federal e-invoicing compliance for large UAE enterprises."
+      }
+    ],
+    "entertainmentRadar": [
+      {
+        "id": "F1",
+        "category": "Movies (Cinemas)",
+        "status": "NEW",
+        "releaseWindow": "24 Dec · UAE",
+        "title": "Jumanji: Open World, The Angry Birds Movie 3 & King (Hindi)",
+        "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "Tbreak",
+        "hook": "Three major holiday releases opened across UAE screens on Dec 24 with English, Arabic, and Hindi formats."
+      },
+      {
+        "id": "F2",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "releaseWindow": "Now Showing · IMAX",
+        "title": "Avengers: Doomsday & Dune: Part Three ('Dunesday')",
+        "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
+        "platform": "UAE IMAX / VOX",
+        "publisher": "Tbreak",
+        "hook": "Holiday tentpoles dominating UAE IMAX and Infinity Vision screens across Yas Mall and Mall of the Emirates."
+      },
+      {
+        "id": "F3",
+        "category": "Movies (Cinemas)",
+        "status": "THIS WEEK",
+        "releaseWindow": "Tue 29 Dec",
+        "title": "BTS World Tour 'Arirang' in Jakarta (Live Cinema Viewing)",
+        "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "Tbreak",
+        "hook": "One-night global live concert broadcast screening across participating UAE VOX Cinemas."
+      },
+      {
+        "id": "F4",
+        "category": "Movies (Cinemas)",
+        "status": "LOOKOUT",
+        "releaseWindow": "7–15 Jan 2027",
+        "title": "Mamsous (Arabic), The Beekeeper 2 & Children of Blood and Bone (IMAX)",
+        "url": "https://uae.voxcinemas.com/movies/comingsoon",
+        "platform": "UAE Cinemas / IMAX",
+        "publisher": "VOX Cinemas UAE",
+        "hook": "Arabic horror Mamsous opens Jan 7 in UAE, followed Jan 15 by The Beekeeper 2 and Paramount's Children of Blood and Bone."
+      },
+      {
+        "id": "F5",
+        "category": "Streaming",
+        "status": "TRENDING",
+        "releaseWindow": "Streaming Now",
+        "title": "The Super Mario Galaxy Movie",
+        "url": "https://www.tomsguide.com/entertainment/netflix/netflix-top-10-movies-3-fantastic-options-worth-watching-this-weekend-dec-26-27",
+        "platform": "Netflix",
+        "publisher": "Tom's Guide",
+        "hook": "Animated sequel surged into Netflix's Top 10 movie chart for the Dec 26–27 weekend starring Chris Pratt, Jack Black, and Brie Larson."
+      },
+      {
+        "id": "F6",
+        "category": "Streaming",
+        "status": "THIS WEEK",
+        "releaseWindow": "Mon 28 Dec",
+        "title": "Dolphins: My Close Encounters",
+        "url": "https://www.pcmag.com/news/whats-new-to-watch-on-netflix-streaming-this-week-dec-25-2026",
+        "platform": "Netflix",
+        "publisher": "PCMag",
+        "hook": "Marine biologist Angela Ziltener's Red Sea documentary tracking Indo-Pacific bottlenose dolphins drops Monday."
+      },
+      {
+        "id": "F7",
+        "category": "Streaming",
+        "status": "LOOKOUT",
+        "releaseWindow": "15 Jan 2027",
+        "title": "The Take (Denzel Washington & Robert Pattinson)",
+        "url": "https://editorial.rottentomatoes.com/article/the-most-anticipated-movies-of-2027/",
+        "platform": "Netflix",
+        "publisher": "Rotten Tomatoes",
+        "hook": "Fernando Meirelles' Manhattan bank-heist thriller pairing Denzel Washington, Robert Pattinson, and Daisy Edgar-Jones."
+      },
+      {
+        "id": "F8",
+        "category": "TV Shows",
+        "status": "NEW",
+        "releaseWindow": "25 Dec",
+        "title": "Harry Potter (Series Debut)",
+        "url": "https://mashable.com/entertainment/new-to-streaming-dec-25",
+        "platform": "HBO Max",
+        "publisher": "Mashable",
+        "hook": "HBO's flagship live-action Harry Potter television adaptation officially premiered on Christmas Day."
+      },
+      {
+        "id": "F9",
+        "category": "TV Shows",
+        "status": "TRENDING",
+        "releaseWindow": "24 Dec",
+        "title": "Emily in Paris — Season 6 (Final Season)",
+        "url": "https://mashable.com/entertainment/new-to-streaming-dec-25",
+        "platform": "Netflix",
+        "publisher": "Mashable",
+        "hook": "Darren Star's hit dramedy wraps up its run with a farewell season set in Greece."
+      },
+      {
+        "id": "F10",
+        "category": "TV Shows",
+        "status": "THIS WEEK",
+        "releaseWindow": "27–30 Dec",
+        "title": "Six Kings Slam: Season 2 & The Later Daters: Season 2",
+        "url": "https://www.pcmag.com/news/whats-new-to-watch-on-netflix-streaming-this-week-dec-25-2026",
+        "platform": "Netflix",
+        "publisher": "PCMag",
+        "hook": "Tennis showcase featuring Djokovic, Alcaraz, and Musetti starts Dec 27; celebrity dating Season 2 follows Dec 30."
+      },
+      {
+        "id": "F11",
+        "category": "PC Games",
+        "status": "TRENDING",
+        "releaseWindow": "Out Now · Dec 2026",
+        "title": "Path of Exile 2 (1.0) & Warhammer 40K: Dawn of War 4",
+        "url": "https://www.pcgamer.com/games/new-pc-games-2026/",
+        "platform": "Steam / PC",
+        "publisher": "PC Gamer",
+        "hook": "PoE 2's full 1.0 launch added two new Acts and endgame bosses, while Dawn of War 4 drew praise as the best RTS since StarCraft 2."
+      },
+      {
+        "id": "F12",
+        "category": "PC Games",
+        "status": "LOOKOUT",
+        "releaseWindow": "6–22 Jan 2027",
+        "title": "Vindictus: Defying Fate, Titan Quest II & Arknights: Endfield",
+        "url": "https://www.ign.com/articles/video-game-release-dates-ps4-ps5-xbox-one-series-x-nintendo-switch",
+        "platform": "Steam / Epic",
+        "publisher": "IGN",
+        "hook": "January PC slate opens with Vindictus (Jan 6), Titan Quest II (Jan 19), Arknights: Endfield (Jan 22), and Code Vein 2 (Jan 30)."
+      },
+      {
+        "id": "F13",
+        "category": "Console & Digital",
+        "status": "NEW",
+        "releaseWindow": "Live Now · Dec Catalog",
+        "title": "PS Plus Catalog: Astro Bot, Death Stranding 2 & Pirate Yakuza",
+        "url": "https://www.playstation.com/en-ae/ps-plus/whats-new/",
+        "platform": "PS5 / PS Plus UAE",
+        "publisher": "PlayStation UAE",
+        "hook": "PS Plus Extra & Premium added GOTY winner Astro Bot, Death Stranding 2: On the Beach, Pirate Yakuza in Hawaii, and Dynasty Warriors: Origins."
+      },
+      {
+        "id": "F14",
+        "category": "Console & Digital",
+        "status": "THIS WEEK",
+        "releaseWindow": "Wed 30 Dec / Ends 4 Jan",
+        "title": "PS Plus Jan 2027 Reveal & Final Week for Dec Monthly Games",
+        "url": "https://gamizm.com/en/ps-plus-january-2027-free-games-our-wishlist",
+        "platform": "PS5 / PS4",
+        "publisher": "Gamizm",
+        "hook": "Sony's Jan 2027 PS Plus Monthly lineup is expected around Dec 30; claim Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, and Amnesia: The Bunker before Jan 4."
+      },
+      {
+        "id": "F15",
+        "category": "Console & Digital",
+        "status": "LOOKOUT",
+        "releaseWindow": "14–15 Jan 2027",
+        "title": "Danganronpa 2x2, Ananta & Stranger Than Heaven",
+        "url": "https://www.ign.com/articles/video-game-release-dates-ps4-ps5-xbox-one-series-x-nintendo-switch",
+        "platform": "PS5 / Xbox / Switch 2",
+        "publisher": "IGN",
+        "hook": "Early-2027 console digital drops led by Danganronpa 2x2 (PS5/Switch 2, Jan 14), plus Ananta and Stranger Than Heaven (Jan 15)."
       }
     ]
   },
@@ -626,7 +793,8 @@
         "url": "https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/",
         "why": "Public/private holiday coincides with mandatory federal e-invoicing compliance for large UAE enterprises."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-25",
@@ -983,7 +1151,8 @@
         "url": "https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/",
         "why": "Public/private holiday marks the start of mandatory e-invoicing for large UAE enterprises."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-24",
@@ -1323,7 +1492,8 @@
         "url": "https://carnewschina.com/2026/12/22/byds-denza-z-to-launch-in-china-on-december-29-after-taking-nurburgring-production-ev-record/",
         "why": "Final trim specs, pricing, and international rollout signals for Denza's Nürburgring-record supercar."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-23",
@@ -1663,7 +1833,8 @@
         "url": "https://carnewschina.com/2026/12/22/byds-denza-z-to-launch-in-china-on-december-29-after-taking-nurburgring-production-ev-record/",
         "why": "Final trim specs, delivery timeline, and export signals for BYD's Nürburgring-record electric supercar."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-22",
@@ -1971,7 +2142,8 @@
         "url": "",
         "why": "Full pricing and production specs for Denza's Nürburgring record-holding electric sports coupe."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-21",
@@ -2294,7 +2466,8 @@
         "url": "",
         "why": "Weekly labor-market pulse ahead of shortened U.S. and European trading sessions thinning year-end liquidity."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-20",
@@ -2596,7 +2769,8 @@
         "url": "",
         "why": "Weekly layoff snapshot ahead of shortened U.S. and European sessions thinning year-end liquidity."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-19",
@@ -2943,7 +3117,8 @@
         "url": "",
         "why": "12-month introductory licences, fee waivers, and flexible premises rules launch for qualifying global family offices in Abu Dhabi."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-17",
@@ -3311,7 +3486,8 @@
         "url": "",
         "why": "Shortened equity, Treasury, and crude trading sessions ahead of Christmas Day closures typically thin liquidity and amplify headline swings."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-16",
@@ -3610,7 +3786,8 @@
         "url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev-china/",
         "why": "Nio unveils full specs and pricing for its upsized electric wagon amid intensifying China EV competition."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-15",
@@ -3945,7 +4122,8 @@
         "url": "https://cnevpost.com/2026/12/15/nio-firefly-allows-upgrade-standard-range-batteries-long-range/",
         "why": "Expected BoJ hike drives USD/JPY (161.76) before Nio unveils its upsized ET5 Touring wagon at Nio Day."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-14",
@@ -4319,7 +4497,8 @@
         "url": "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/",
         "why": "Full specs and pricing for Nio's upsized mid-to-large electric wagon with new towing capability."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-13",
@@ -4703,7 +4882,8 @@
         "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/",
         "why": "Directly drives USD/JPY (currently 161.21) and global carry-trade liquidity."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-12",
@@ -5133,7 +5313,8 @@
         "url": "https://cnevpost.com/2026/11/24/nio-day-2026-dec-19-unveil-new-et5-touring/",
         "why": "BoJ is expected to hike 25 bps to 1.5% amid yen-intervention risk near 161, while Nio unveils the all-new ET5 Touring on Saturday."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-11",
@@ -5563,7 +5744,8 @@
         "url": "https://www.xe.com/blog/currency-news/the-xe-global-currency-outlook-december-2026/",
         "why": "With USD/JPY near 161.67, markets see high odds of a 25 bps BoJ hike capping December's synchronized global tightening cluster."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-10",
@@ -5978,7 +6160,8 @@
         "url": "https://live.euronext.com/en/financial-news/ecb-hike-rates-december-17-and-again-next-quarter-economists-say",
         "why": "All 73 Reuters-polled economists expect an ECB 25 bps hike to 2.75% amid 3.7% war-driven inflation, alongside the BoE's decision on its 4.00% Bank Rate."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-09",
@@ -6408,7 +6591,8 @@
         "url": "https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year",
         "why": "Congress faces a Friday midnight ET shutdown deadline before the March 19 stopgap, followed by the U.S.-hosted G20 Leaders' Summit in Miami."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-08",
@@ -6838,7 +7022,8 @@
         "url": "https://nlihc.org/resource/lawmakers-continue-negotiations-december-11-funding-deadline-approaches-take-action",
         "why": "Lame-duck Congress must pass a continuing resolution before midnight ET Friday to avert a federal shutdown."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-07",
@@ -7262,7 +7447,8 @@
         "url": "https://www.nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch",
         "why": "Live from LA with Grand Theft Auto VI leading with 8 nominations alongside major 2027 publisher reveals."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-06",
@@ -7692,7 +7878,8 @@
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "why": "Final 2026 Fed decision (25 bps hike priced) followed 18 hours later by November CPI inflation."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-05",
@@ -8122,7 +8309,8 @@
         "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
         "why": "Year-end's biggest 24-hour macro cluster testing 25 bps Fed hike pricing and enterprise AI-infrastructure demand."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   },
   {
     "dateIso": "2026-12-04",
@@ -8546,6 +8734,7 @@
         "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
         "why": "Key inflation gauge arriving hours after the Fed decision and alongside Broadcom/Adobe Q4 earnings."
       }
-    ]
+    ],
+    "entertainmentRadar": []
   }
 ]
