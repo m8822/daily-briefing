@@ -51,7 +51,7 @@ jobs:
 
       - name: Generate today's Daily Briefing & run runtime DOM QA
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_API }}
           FORCE_DATE: ${{ github.event.inputs.force_date || '' }}
           GEMINI_MODEL: ${{ github.event.inputs.model || '' }}
         run: python3 scripts/generate_daily_briefing.py
