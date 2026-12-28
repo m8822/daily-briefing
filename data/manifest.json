@@ -8,317 +8,297 @@
       "dayShort": "Mon",
       "monthDay": "Dec 28"
     },
-    "title": "Daily Briefing | 28 Dec 2026 | 08:00 UAE",
-    "storyCount": 31,
+    "title": "Daily Briefing | 28 Dec 2026 | 06:00 UAE",
+    "storyCount": 37,
     "morningPulse": [
       {
         "name": "S&P 500",
         "price": "7,430.93",
         "pct": 0.71,
-        "url": "https://www.google.com/finance/quote/.INX:INDEXSP",
-        "source": "Google Finance (Thu Close · Reopens Today)"
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHga-EEDOvddz0olOhNXCG5F8U-cCwNy42u8JQ9mxDWZPMzdURHkziKT8pJyLn8UwVWFooAVeKkDHV-foyigrpzT6br4lwWFjWHsfDBtD96CQB_PNBdC4CSWcrWfC8YPEq4UQ4Z6xcocnH8ssoWeL9SawRaXFezuDQ=",
+        "source": "Associated Press / US Market Week Ahead (24 Dec early close)"
       },
       {
         "name": "Nasdaq 100",
         "price": "28,003.51",
         "pct": 0.5,
-        "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
-        "source": "Google Finance (Thu Close · Reopens Today)"
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr_t6JeGHwlqV16rANi4aZeblmJBzXYKwYF3g0GofoEDXGT1v1SGykuGIrGR9U0qwLc-Ejkd0CgnWzFOjXEA8mwXZq7L0MXKBrOpSIBh4dzVzBZ-SSF2pgmXV3WQqcCZ6onvZJIlJIYdixZ6Q8cQ==",
+        "source": "Investing.com (24 Dec early close)"
       },
       {
         "name": "USD/JPY",
-        "price": "162.23",
+        "price": "162.24",
         "pct": 0.19,
-        "url": "https://www.google.com/finance/quote/USD-JPY",
-        "source": "Google Finance (Live Mon 04:20 UTC)"
-      },
-      {
-        "name": "Murban Crude",
-        "price": "$88.78/bbl",
-        "pct": 0.17,
-        "url": "https://www.barchart.com/futures/quotes/DBZ26",
-        "source": "ICE/AD DBG27 Futures (Mon)"
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEi5eexMDZhkGWcofaKKPvm-3awgE_LFZkIBAguGaA3gmHslP5zmyC6NOPZIq-jwVSkhptgw09tX5gv_nLLK2S6laScW6TNMfgWXTM0ipk-msa3XQhcrGuvIrrdXhyoO8uF",
+        "source": "Trading Economics (28 Dec early Asia)"
       },
       {
         "name": "U.S. 10Y Yield",
         "price": "5.01%",
-        "pct": -0.4,
-        "url": "https://tradingeconomics.com/united-states/government-bond-yield",
-        "source": "Trading Economics (-2 bps Mon)"
-      },
-      {
-        "name": "Brent Oil",
-        "price": "$90.37/bbl",
-        "pct": -0.48,
-        "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-        "source": "Trading Economics (Mon Asia · Low $89.67)"
-      },
-      {
-        "name": "Gold",
-        "price": "$3,593.50/oz",
-        "pct": -1.24,
-        "url": "https://tradingeconomics.com/commodity/gold",
-        "source": "Trading Economics (Mon Dec 28)"
+        "pct": -0.02,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm-ShO-I3WsuHIN8742pfWQDdZ2-abaHWaWfQ1fEcZzPdfs1JV7OszKohoHgokJTApb8xx47ddKaqZJQtkRMuekf6CV1XBKyM9sfUVk72GkGga1hVEhaX5Nh5O7nkUdgbnvU6eLMdGxY3BRibbp6KuvjwLi9Df",
+        "source": "Trading Economics (28 Dec; -0.02 pp move)"
       },
       {
         "name": "Silver",
-        "price": "$41.76/oz",
-        "pct": -1.63,
-        "url": "https://tradingeconomics.com/commodity/silver",
-        "source": "Trading Economics (Near 15-Mo Low)"
+        "price": "$42.66/oz",
+        "pct": -0.23,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkvWTOqnUb0bk_RhH5PuTXd7h8vBA5wZ3w6hoflUJLkbaEwDfJnJduXbKouDeGmtVRC43jbE5LXnSQwshYiJBlRZHnqnM1hP2SGikSssKgFOawqgtKw1Rx3ralmj-EFqDrYNQj6ZW0zE6Mv0x9gA==",
+        "source": "CNBC TV18 / TradingView (Comex early 28 Dec)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,635.70/oz",
+        "pct": -0.3,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkvWTOqnUb0bk_RhH5PuTXd7h8vBA5wZ3w6hoflUJLkbaEwDfJnJduXbKouDeGmtVRC43jbE5LXnSQwshYiJBlRZHnqnM1hP2SGikSssKgFOawqgtKw1Rx3ralmj-EFqDrYNQj6ZW0zE6Mv0x9gA==",
+        "source": "CNBC TV18 / TradingView (Comex early 28 Dec)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$90.25/bbl",
+        "pct": -0.61,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxUUWBIHzIt-BFgXeB2XmYvNc4hCqZ6dPQ_9BsMT045dUoyaYmwIgz6_3wW8NgvkLzMiY0UR4tOwr5H2xamovLycExkp3H-6_hTU45oBBrs7tgpM3Um3ICMyfzNKVLvJbESytVtpqUctkz76R5gkvTGmwXFkV8l1OjaW9NfkZu_m5refrapjA0B1w0gfESr91Xiaaj1Dg1ZhbKbMVGyZCG0LElvb9ErVYK0E41ZWfPylQSB0agCvKq1fDRHp6AqeCZ",
+        "source": "Reuters / The Hindu (01:39 GMT, 28 Dec)"
       },
       {
         "name": "Bitcoin",
-        "price": "$48,280.84",
-        "pct": -1.97,
-        "url": "https://www.google.com/finance/quote/BTC-USD",
-        "source": "Google Finance (Live Mon 04:20 UTC)"
+        "price": "$48,637.60",
+        "pct": -1.06,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVsNKu9hPzOueGww310bIsbsLDKlo_axOkJ7-YbVZ-uAIMvODUrArkh4UcpsETgrp_5TbqGC3_Ieh6TXoIqw8_P50JB00tG1aw0E-I_o0UrJXd2_GcppDy0_6vncEx0M9LxFr2X1uPjCZhrn7Tl1-_9mk=",
+        "source": "CoinGlass / Markets.com (02:21 UTC, 28 Dec)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$84.62/bbl",
+        "pct": -3.81,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXmE9KGM8dWHElVFrtZFeI581GalvMfpUP9ji2I0UWwNdyJosVXu-571AqnyA7l6eATTbU2Zm3XYJffPlKtzUkcAIX6BhUQfQDnoU4GDxXe_gEtxShdyuulEozUHfMappVwS-5Jo-H6-I18FqTnDhqWgPWh9rpTUeFAaGoh912D_bW01ymUs7astmMDQsnoZNkNhg=",
+        "source": "Gulf News (Platts physical, 28 Dec early Asia)"
       }
     ],
     "bigFive": [
       {
         "id": "A1",
-        "headline": "ADNOC L&S Acquires Four Gas Carriers for $525M as Masdar Opens Azerbaijan's Largest Solar Plant",
-        "url": "https://enterpriseam.com/uae/2026/12/28/adnoc-ls-buys-four-secondhand-gas-carriers-for-usd-525-mn-masdar-inaugurates-azerbaijans-largest-solar-plant/",
-        "publisher": "EnterpriseAM UAE",
+        "headline": "Oil retreats as U.S. pushes direct Iran talks despite fresh Gulf shipping risks",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxUUWBIHzIt-BFgXeB2XmYvNc4hCqZ6dPQ_9BsMT045dUoyaYmwIgz6_3wW8NgvkLzMiY0UR4tOwr5H2xamovLycExkp3H-6_hTU45oBBrs7tgpM3Um3ICMyfzNKVLvJbESytVtpqUctkz76R5gkvTGmwXFkV8l1OjaW9NfkZu_m5refrapjA0B1w0gfESr91Xiaaj1Dg1ZhbKbMVGyZCG0LElvb9ErVYK0E41ZWfPylQSB0agCvKq1fDRHp6AqeCZ",
+        "publisher": "The Hindu / Reuters",
         "date": "28 Dec 2026",
         "status": "NEW",
-        "sourceType": "Regional MENA",
-        "tag": "ADNOC & Energy",
+        "sourceType": "Global Wire",
+        "tag": "Energy & Geopolitics",
         "facts": [
-          "ADNOC Logistics & Services agreed to buy four secondhand very large gas carriers (VLGCs) for $525 million (AED 1.9 billion), expanding its VLGC fleet from 15 to 19 vessels for immediate deployment.",
-          "Separately, Abu Dhabi's Masdar and SOCAR Green inaugurated the 445 MW Bilasuvar solar photovoltaic plant in Azerbaijan—the country's largest—powering over 320,000 homes."
+          "Brent crude futures slipped 0.61% to $90.25/bbl and WTI fell 0.62% to $80.43/bbl in early Monday trading after President Trump called new immediate strikes on Iran unlikely.",
+          "U.S. Vice President J.D. Vance and Treasury Secretary Scott Bessent sent a message proposing direct talks without intermediaries, though Tehran has not responded and demands seven conditions including lifting the naval blockade."
         ],
-        "whyItMatters": "Buying ready-to-sail VLGCs lets ADNOC L&S capture elevated Gulf freight rates immediately amid the Hormuz tanker squeeze rather than waiting years for newbuilds.",
-        "perplexitySummary": "ADNOC Logistics & Services is buying four secondhand very large gas carriers for $525 million (AED 1.9 billion) to lift its VLGC fleet to 19 vessels immediately. In parallel, Masdar and SOCAR Green inaugurated Azerbaijan's largest solar facility, the 445 MW Bilasuvar PV plant.",
+        "whyItMatters": "Lower immediate escalation odds ease Murban and Gulf freight risk premiums, yet weekend tanker attacks near Oman keep Abu Dhabi energy security squarely on alert.",
+        "perplexitySummary": "Crude benchmarks softened in thin Asian holiday trade as Washington signaled willingness to open direct diplomatic talks with Tehran to avoid renewed fighting. However, persistent Strait of Hormuz restrictions and Saudi-Houthi tensions continue to cap downside price pressure.",
         "altSources": []
       },
       {
         "id": "A2",
-        "headline": "BYD Rolls Out Tesla FSD-Style City Navigation to 3 Million Cars in China — Free for Life, No LiDAR",
-        "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/",
-        "publisher": "CarNewsChina",
+        "headline": "Trump will let China AI chip export bill become law without signing it",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Zio5kMPeyYcoQXpjIdZ4EnQuFw7g3_fTP8-bVtUpIzwfLTbm330XWQ8wwNWg8VSSvabv5s8pi12Q41dfeuo0lzA5_A8xvrKekRhQ-qQnqHWb5v8vYwn03XG4mJ-MAk5uXX3QR1h5ApzcESZ2be6fh9lV2utSMJoZQlGxCLFycXxg7L4mnqLyhCZZZawLKh9bIMaq89nYCgXdlZnMaA==",
+        "publisher": "Reuters / KFGO",
+        "date": "28 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Global Wire",
+        "tag": "AI Chip Controls",
+        "facts": [
+          "President Trump reversed his stance from three days prior, saying he will neither sign nor veto the unanimously passed Export Controls Modernization Act of 2026.",
+          "The legislation mandates tracking capabilities for advanced AI semiconductors and pressures partner countries to align with U.S. export rules on Nvidia-class chips."
+        ],
+        "whyItMatters": "Stricter semiconductor tracking and extraterritorial enforcement carry direct compliance implications for global hyperscalers and Gulf AI data center partnerships.",
+        "perplexitySummary": "Despite criticizing the measure as harmful to bilateral ties shortly after extending a six-month U.S.-China trade truce, Trump opted to let Congress's chip-curb package become law automatically. The move leaves global chipmakers and Beijing bracing for fresh technological retaliation in early 2027.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "BYD brings FSD-like city navigation to entry-level EVs across 3 million drivers",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5-ayYTPOh9QDe0AMA6uWJIDZSX8annrdI_7abljWswER615p46cEXZU20u1O5Ho6VmxPiZI6MCRMS7F7deaovFpmKy6hTJwGkGjugK2MDMVEMjmCfu1KD1lvLfU7wpHXURi69eyTtDCp0vZeOOrvlLBg6PFgmaFYsXI9uqxxoYs0lyO0mc2rkNF3xpZ6nwgNU",
+        "publisher": "CnEVPost",
         "date": "27 Dec 2026",
         "status": "NEW",
         "sourceType": "Tech & Trade",
         "tag": "EVs & Autonomy",
         "facts": [
-          "BYD announced the industry's largest driver-assistance OTA on Sunday evening, bringing urban navigation to ~3 million vehicles running its entry-level camera-and-radar God's Eye C (DiPilot 100) system.",
-          "The upgrade requires no LiDAR and carries zero subscription fee for life, while BYD is already conducting 120 km/h Level 3 public-road tests with Denza N9 SUVs."
+          "BYD launched a phased OTA upgrade for its vision-only God's Eye C system covering 3 million vehicles in China, free for life with no subscription fees.",
+          "The rollout starts immediately with Fang Cheng Bao Tai 7, Han, Song Pro, Dolphin, and Sealion 06, expanding in late January to the budget Seagull starting at 65,900 yuan ($9,835)."
         ],
-        "whyItMatters": "Making city NOA free across 3 million mass-market cars blows up the paid ADAS subscription model and raises the software bar ahead of tomorrow's Denza Z launch.",
-        "perplexitySummary": "BYD has begun pushing an over-the-air city navigation upgrade to roughly 3 million China-market vehicles equipped with its camera-and-radar God's Eye C system, permanently free with no subscription. BYD also confirmed ongoing 120 km/h L3 public-road testing using Denza N9 SUVs.",
-        "altSources": [
-          {
-            "publisher": "CnEVPost",
-            "sourceType": "Tech & Trade",
-            "headline": "BYD vehicle intelligence event teases God's Eye C city-driving upgrade across 4.41M ADAS fleet",
-            "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/"
-          }
-        ]
-      },
-      {
-        "id": "A3",
-        "headline": "Oil Slips Toward $90 Brent & Silver Tests 15-Month Low as Hormuz Tanker War Enters Month 11",
-        "url": "https://m.economictimes.com/markets/commodities/news/oil-price-today-december-28-brent-below-90-as-trump-focuses-on-economic-pressure-on-iran-what-are-experts-saying/articleshow/137095113.cms",
-        "publisher": "Economic Times",
-        "date": "28 Dec 2026",
-        "status": "UPDATE",
-        "sourceType": "Global Wire",
-        "tag": "Energy & Metals",
-        "facts": [
-          "Brent briefly dipped to $89.67/bbl on Monday before stabilizing near $90.37 (-0.48%) as President Trump emphasized economic pressure on Tehran alongside the U.S. blockade of Iranian ports.",
-          "At the same time, silver slid 1.63% below $42/oz (down ~40% in 2026, worst year since 1981) as 3.4% U.S. core PCE pushed odds of a January 25 bps Fed hike to 85%."
-        ],
-        "whyItMatters": "Energy-driven inflation risk is keeping the Fed hawkish and hammering non-yielding metals just as U.S. equities reopen from Christmas.",
-        "perplexitySummary": "Brent crude briefly broke below $90 on Monday after Trump highlighted economic pressure on Iran even as Gulf tanker attacks entered Month 11. Meanwhile, silver fell under $42/oz toward 15-month lows as sticky 3.4% U.S. core PCE reinforced expectations for another Fed hike in January.",
-        "altSources": [
-          {
-            "publisher": "Trading Economics",
-            "sourceType": "Global Wire",
-            "headline": "Silver hovers near 15-month low as Middle East inflation fears boost Fed hike bets",
-            "url": "https://tradingeconomics.com/commodity/silver"
-          }
-        ]
+        "whyItMatters": "Making urban driver-assistance free on sub-$10,000 EVs sharply raises competitive pressure on Tesla and legacy automakers in China and export markets including the UAE.",
+        "perplexitySummary": "BYD unveiled its Mixture-of-Experts God's Eye B6 foundation model alongside what it called the largest driver-assistance OTA update ever. Quantized cloud teacher models allow 100 TOPS vision-only hardware to deliver city navigation across mass-market lineups without recurring user fees.",
+        "altSources": []
       },
       {
         "id": "A4",
-        "headline": "Bank of Japan Summary Reveals Split Over Weak-Yen Inflation Risk vs. Fragile -0.8% Q3 Contraction",
-        "url": "https://www.ledger-enquirer.com/news/nation-world/national/article318751851.html",
-        "publisher": "Reuters / Ledger-Enquirer",
-        "date": "28 Dec 2026",
+        "headline": "Iran's IRGC threatens Gulf AI and cloud sites including G42 and U.S. hyperscalers",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM_1dyYjcax9TnheU2GtRa6cytHXW0yn2SfVFRp5E0BDj0e5kfPd7qY-j0qWq88t36PT_7_r1upSCeu3GxPWsv0ukWa7KVCnWkzyP_EZcLm1xxnuWnNisLHVFR2WaidNPJKKuEiug2VcdzGkrC6tUh79es4yD27M0qiTvHmLHuYs1RT7bRcdjyk18rSZAxlnz_MHj4FlJ1GsR7pGI=",
+        "publisher": "The Business Standard",
+        "date": "27 Dec 2026",
         "status": "NEW",
-        "sourceType": "Global Wire",
-        "tag": "Central Banks",
+        "sourceType": "Regional MENA",
+        "tag": "UAE & Tech Risk",
         "facts": [
-          "The BoJ's December Summary of Opinions released early Monday showed members debating how aggressively to raise rates toward a 1.1%–2.5% neutral band as weak-yen import costs push Tokyo core inflation above 2% for four straight months.",
-          "Two dissenting board members warned against tightening too fast after Japan's economy shrank an annualized 0.8% in Q3, nudging USD/JPY higher to 162.23."
+          "Iran's IRGC warned that renewed U.S. military action would trigger retaliatory strikes against American-linked AI and cloud computing infrastructure across Israel and the Gulf.",
+          "Published target lists reportedly cited facilities tied to Google, Microsoft, Oracle, Meta, Apple, and Abu Dhabi-based AI firm G42."
         ],
-        "whyItMatters": "A divided BoJ alongside USD/JPY above 162 keeps yen-intervention and global bond-yield volatility elevated heading into January.",
-        "perplexitySummary": "The Bank of Japan's December Summary of Opinions showed policymakers torn between curbing weak-yen inflation and protecting a fragile economy that contracted 0.8% annualized in Q3. Two members dissented on December's hike while hawks argued rates must keep moving toward neutral.",
+        "whyItMatters": "The threat underscores how sovereign AI infrastructure and hyperscaler data centers have moved alongside pipelines and ports as strategic assets requiring physical and cyber resilience in Abu Dhabi.",
+        "perplexitySummary": "Tehran escalated rhetoric toward regional technology investments as Gulf states expand multibillion-dollar compute partnerships with major U.S. firms. The warnings add a new geopolitical risk variable for regional cloud continuity, insurance pricing, and defense planning.",
         "altSources": []
       },
       {
         "id": "A5",
-        "headline": "Google Adds Cryptanalysis Safeguards to Gemini Neon and Carbon to Protect Post-Quantum Security",
-        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-        "publisher": "TechCrunch",
-        "date": "27 Dec 2026",
+        "headline": "AI-assisted cyberattack breaches over 50 Chinese payment firms, prompting regulator alert",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhm6tRQ307hKZexwVNdJTA0l1yPAuStvQiPq-WaVqy6j82t1Zh5jA95TZEeha5uLxvPSBdHKY7rwI9jhozrRi39RG0lmiqs0MfzYKRCiYhxNFTR-LXJCzhvmyaHdxks8IJGjIl8SQTecVKw_44VfqT4982VFmeFWR92ABPNDjZFjM5M9muRMgHpdtwsx7wDPKST2Xe7zx0fnnV48EWiadU9kU46GWv4B-A01xUedAnxQDaoZ2j9KpjTToY3bc0CPqLuw==",
+        "publisher": "Reuters / Profit",
+        "date": "28 Dec 2026",
         "status": "NEW",
         "sourceType": "Tech & Trade",
-        "tag": "AI Security",
+        "tag": "AI Cybersecurity",
         "facts": [
-          "Google announced new guardrails on Sunday for its frontier Gemini Neon and Gemini Carbon models to prevent them from being misused to weaken or break widely deployed cryptographic schemes.",
-          "The updates specifically address post-quantum cryptography (PQC) transition risks as frontier reasoning models grow more capable at mathematical cryptanalysis."
+          "Hackers leveraging AI exploited internal management systems at more than 50 Chinese third-party payment providers, altering code and issuing unauthorized bank transfer orders.",
+          "At least one breached institution lost several million yuan, prompting Chinese financial regulators to order heightened cybersecurity defenses across the sector."
         ],
-        "whyItMatters": "Signals that frontier AI security governance is shifting from content moderation to hard national-infrastructure and encryption defense.",
-        "perplexitySummary": "Google announced new cryptanalysis safeguards for its frontier Gemini Neon and Carbon models to stop them from weakening widely used encryption standards. The rollout includes two post-quantum cryptography updates designed to protect critical digital infrastructure.",
-        "altSources": [
-          {
-            "publisher": "9to5Google",
-            "sourceType": "Tech & Trade",
-            "headline": "Google adding 'cryptanalysis safeguards' to Gemini Neon and Carbon",
-            "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
-          }
-        ]
+        "whyItMatters": "Following recent government and corporate breaches across Asia, the incident signals escalating operational risk for banks and fintechs relying on legacy ERP-to-banking bridges.",
+        "perplexitySummary": "First reported by Caixin, the Thursday-night intrusions represent mainland China's first disclosed breach wave in a global surge of AI-assisted financial attacks since late September. Security teams are racing to harden enterprise management software integrations ahead of anticipated follow-on attempts.",
+        "altSources": []
       }
     ],
     "uaeMena": [
       {
         "id": "B1",
-        "headline": "Abu Dhabi's Liwa 2027 Enters Final Week With Sand Show & Tal Moreeb Championship",
-        "url": "https://gulfnews.com/uae/abu-dhabi/abu-dhabis-liwa-2027-drone-footage-captures-huge-crowds-as-festival-enters-final-week-1.500797394",
-        "publisher": "Gulf News",
-        "date": "27 Dec 2026",
+        "headline": "Abu Dhabi residential sales surge 50.6% YoY to Dh11.22bn ahead of 2027",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdymDCOAabY1z6qmy_DuriPByPM0Z3AVTpOG7KHJCS7sYhAqAdfjMwKAloTn_t9kl3Eys8w8QFLWPHCKwGA8sKhJd7g-b-nsK9SLhlU4E2QqCdt-CMIxJ8czwCW7VNdduUvuKm4FI1KaT8yxu2RRRV7-qfFOXsWnDJHjMJ4J5kg-fKo5S1oB6UdFq6rkEp9cDcJ0IbIrNt4rA6RtvTCQfnZ5ZBSg_df3NREkfKd_mN",
+        "publisher": "Gulf Today",
+        "date": "28 Dec 2026",
         "sourceType": "Regional MENA",
-        "fact": "Liwa International Festival drew massive crowds into its closing week ahead of Jan 2, featuring the Sand Show (Dec 27–28), Tal Moreeb Car Championship (Dec 30–Jan 2), and NYE concert.",
-        "takeaway": "Peak winter desert tourism and motorsport draw across Al Dhafra through New Year's weekend."
+        "fact": "Total Abu Dhabi property sales hit Dh12.50 billion across 2,827 transactions in November—up 99.6% year-on-year—with off-plan deals accounting for 74.8% of residential sales value.",
+        "takeaway": "Sustained off-plan demand and rising average unit prices (Dh4.27m vs. Dh3.60m a year prior) reinforce institutional investor conviction in the capital heading into 2027."
       },
       {
         "id": "B2",
-        "headline": "EWEC Receives Bids for 3.3 GW Al Nouf 1 Power Plant — Largest IPP of Its Kind in UAE",
-        "url": "https://www.magzter.com/stories/newspaper/Gulf-Today/UAE-ADVANCES-DEVELOPMENT-THROUGH-STRATEGIC-INFRASTRUCTURE-PROJECTS-IN-26",
-        "publisher": "Gulf Today",
+        "headline": "Dubai's RTA trials AI smart vehicle inspection system cutting times by 50%",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIlfRPy7ltcerRkI1VV9K2C6vX2AwGnkBb2-ls1xcLNQ-9GqUVV-HYmG0rYFvXHutpWjk5hxlXKpFV2orJBEX-WfCgv0rKGwhrIetIng22hrwgD37nY0r7J7cD-pl_uQNi7gFURHhO5bMLy1Kv6gAq8Pi5LjxjyrgmZbmjftyffhA795CpH80UJTseCXWPAmKSrYCjj9OexauV2zUlJUimea2BVg9J",
+        "publisher": "ARN News Centre",
         "date": "27 Dec 2026",
         "sourceType": "Regional MENA",
-        "fact": "Emirates Water and Electricity Company (EWEC) received bids for the up-to-3.3 GW Al Nouf 1 Independent Power Producer project in Abu Dhabi.",
-        "takeaway": "Major baseload grid expansion supporting Abu Dhabi's industrial and AI data-center power demand."
+        "fact": "Auto Check 360 launched at the upgraded Al Mutakamela Centre in Al Qusais to automate defect detection via AI image and data analysis, doubling lane capacity.",
+        "takeaway": "Practical computer-vision deployment across municipal transport services continues to shorten turnaround times and raise inspection consistency across the UAE."
       },
       {
         "id": "B3",
-        "headline": "UAE Traffic Safety Push Targets Lane-Hogging Ahead of Jan 1 Rules & Dubai's Mar 1 Speed Buffer Scrap",
-        "url": "https://www.thenationalnews.com/news/uae/2026/12/25/why-undertaking-and-hogging-the-fast-lane-are-putting-uae-motorists-in-danger/",
-        "publisher": "The National",
+        "headline": "Liwa 2027 enters final week in Al Dhafra with expanded Etihad Rail service",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoW5YwLO6GegsIGQPG5kQkKCRkegIgHJPl0sDcvEQuFYnUwmcvI4BRIMixkbf7i0eIa0quz-2ZKvPBSigyLjoxVP1xJXqvM9eoVk0HLHawY6nzXZ9teSD7DT6LVvmZ-NFpZgv7tG8GyfzBNKMkN75yWVrNd19-94gUlj--gB60KGT1EWJLiJxXMoqJknbTHoQubMLdtcRNO4KohOWlf3fYvs8qgmVNppPia9yZFHbqlTHiuNFY05tP7SWO",
+        "publisher": "Gulf News",
         "date": "27 Dec 2026",
         "sourceType": "Regional MENA",
-        "fact": "Safety experts highlighted AED 400 + 4-black-point fines for fast-lane hogging ahead of Jan 1 nationwide traffic updates and Dubai scrapping its 20 kph speed buffer on March 1.",
-        "takeaway": "Strict highway enforcement intensifies across Abu Dhabi–Dubai corridors starting this week."
+        "fact": "Etihad Rail is operating eight daily passenger trains between Abu Dhabi, Madinat Zayed, and Liwa through January 3 to meet heavy winter festival demand.",
+        "takeaway": "High-profile visitors and strong turnout around Tal Moreeb showcase how passenger rail is beginning to anchor Abu Dhabi's domestic tourism and event logistics."
       }
     ],
     "globalMacro": [
       {
         "id": "C1",
-        "headline": "Nvidia Faces January 1 U.S. China Chip-Export Bill Deadline as Markets Reopen",
-        "url": "https://moneymorning.com/2026/12/28/monday-market-pulse-december-28-2026",
-        "publisher": "Money Morning",
+        "headline": "Yen briefly hits 5-month low near 162.28 as BOJ flags inflation risk",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-fcYJMGVnBVda42Wc6HDYvX3sdt9puLL7X5cNfdxRgVlwA_oy-E96zkxbJ6RjQ2xa7MJtEWM8eVAALM1d2S-h0mUJwvyifVpHL0vbvFBd7OwRKavVSjdqveibF3CKEj9FpQEC-nyQfpf8VDpV6eUJPBq7qxCfDxUPA13J5Bf2au2LVl7ilZdl1DXTicPOzkpPFMd0lOZGztuFpw==",
+        "publisher": "Investing.com / Reuters",
         "date": "28 Dec 2026",
         "sourceType": "Global Wire",
-        "summary": "Congress sent President Trump legislation tightening advanced AI chip and semiconductor tool sales to China, creating a Jan 1 policy catalyst for Nvidia (NVDA) during thin year-end sessions."
+        "summary": "USD/JPY climbed up to 0.2% to levels that previously triggered Tokyo intervention, even after the BOJ raised rates to a 31-year high of 1.5% this month. Expectations of further Fed tightening—with markets pricing an 85% chance of a January U.S. hike—continue to outweigh hawkish BOJ signals."
       },
       {
         "id": "C2",
-        "headline": "WTI Drops Below $80 as IEA Flags Weak 2027 Demand & Rising Early-Year Inventories",
-        "url": "https://www.tradingkey.com/analysis/commodities/oil/262362297-commodity-oil-brent-wti-price-tradingkey",
-        "publisher": "TradingKey",
-        "date": "28 Dec 2026",
+        "headline": "Gold heads for worst year since 2013 with 16% drop; silver down 41%",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFH12T01ZcNpp4rAgCXWe65iXbrnoV2us7jQVMZz-dN6P4r9R8Se9X0taqBhDD_tr15mAcZZI3890x7CUI2R4dT3fIqnFqSHw_Bj5MmZAgHsuq-CPPTYfw-ARYoVcBj1YeVmMBbk_C-5QS95gtsPfDe0DDuqOWW9WWH3yu9ANUtwKvURtkauWd2ifAUK07IktKu_FjwoaQlt-aCqj1pHeK91PX4pHKMYaW4-LkxV-jh5p729C-XVT3nQfnCluyUlr3w5mv4S4yaaWNLTl_Q2xpvQdT4v5PT098KU1O1AtDm6JurOymaRfDMEwkGAlMjQ==",
+        "publisher": "Mint",
+        "date": "27 Dec 2026",
         "sourceType": "Global Wire",
-        "summary": "Despite Hormuz war risk keeping Brent near $90, WTI slipped toward $80 on profit-taking as the IEA projects softer 2027 demand growth and higher early-year stockpiles."
+        "summary": "After peaking near $5,600/oz earlier in 2026, gold has reversed roughly 36% under pressure from a dollar index hovering near 106 and 10-year Treasury yields above 5%. Year-end margin calls and rate-hike pricing for early 2027 have accelerated unwinding across precious and industrial metals."
       },
       {
         "id": "C3",
-        "headline": "U.S. Dollar Index Eyes Wednesday Fed Minutes After Thin Holiday Reopen",
-        "url": "https://www.stl.news/us-dollar-index-weekly-outlook-december-27-2026/",
-        "publisher": "STL.News",
-        "date": "28 Dec 2026",
+        "headline": "China wraps up U.S. trade barrier probes but keeps findings under wraps",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6IgZZZWn2w-ohCFHxA0ZM1r_SUt0ZEFdCexYtpUjNtcpSyCwB-lr1liWKzoDgqjiVWtogA5S1Zh7jMEiqD78YfKyMdBvu0wPy1cJptUe36-tlZ0ybmYNI7n5JnQde2PGMBLz3FWI9fuJ4_BqhfULW_5fPATZpkGIL4gLd_9JhBqkm6lHRSxRV_rQfsYYLS54=",
+        "publisher": "GV Wire / Reuters",
+        "date": "27 Dec 2026",
         "sourceType": "Global Wire",
-        "summary": "With DXY near 106.15 and markets pricing an 85% chance of a January Fed hike, Wednesday's FOMC minutes are the week's main FX and Treasury-yield trigger before Thursday's early close."
+        "summary": "Beijing concluded two reciprocal probes into U.S. practices affecting green products and supply chains without disclosing penalties. Holding back results gives China policy leverage as it evaluates retaliation against Washington's new AI chip export law despite a six-month tariff truce."
       }
     ],
     "interestRadar": [
       {
         "id": "D1",
         "topic": "AI & Tech",
-        "headline": "Nothing Phone (4c) Launches Today (Dec 28) Under ₹25k as Minimalist Budget Entry",
-        "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/?extended-comments=1",
-        "publisher": "9to5Google",
+        "headline": "Google DeepMind adds safeguards to Gemini models to block cryptography abuse",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxbDCy_xPC_YIvWg1PMmMtz0E5ouyr_nO_TZD8c3ouQoLX8mSN_5q4rcWjSsBBZpRxRGywjiXOjyRHEx9IDoF7pFV01OCQaVYoNA1GPfD8juN26gzcRtxpGgAiCyd6BgtFR7JOyF3nsBZ0zmLZ3JzMv_tqAVF8Y0NtuI_zZql-abilyO0W5gcX5d3BOFg_mFA=",
+        "publisher": "Reuters / DZRH",
         "date": "28 Dec 2026",
-        "summary": "Nothing officially debuts its budget Phone (4c) today with a stripped-back design targeting sub-₹25,000 (~AED 1,075) everyday buyers."
+        "summary": "Alphabet's AI lab updated its latest Gemini Carbon and Neon models and prohibited-use policies to stop attempts to weaken widely used encryption. Defenders can still use the models to migrate legacy codebases toward post-quantum cryptography following recent NSA warnings."
       },
       {
         "id": "D2",
-        "topic": "AI & Tech",
-        "headline": "New Survey Shows Rising Public Pessimism Toward AI Across the U.S. and Europe",
-        "url": "https://mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe",
-        "publisher": "Mashable",
-        "date": "28 Dec 2026",
-        "summary": "Fresh polling highlights widening public skepticism over AI job disruption and governance across Western markets heading into 2027."
+        "topic": "EVs & Mobility",
+        "headline": "BYD opens 3,000th highway flash-charging station in China, eyes 3,000 more in 2027",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkNA82paxaCqnTzL9JcDH9BKrKS6dSO6eIlVss96wEgY9bTp0x08PNRvqnRBiVFUE8WF7-0in4btonZCVBJNDXgJx5SEC292SyrGHqyGyhWwfqGNa_hqb1-q-35Q4zsiNPrH45gbpWtYa7BsZnF8ysQHLB5FsZlhCclaFWr66s33O1fYvsPzJF4HuUEw==",
+        "publisher": "CnEVPost",
+        "date": "26 Dec 2026",
+        "summary": "Surpassing its 2026 highway target by 50%, BYD now runs 31,894 ultra-fast connectors across 356 Chinese cities capable of peaking at 1,500 kW. The automaker is also extending flash charging to commercial light trucks and signed a UK deployment deal this month."
       },
       {
         "id": "D3",
         "topic": "Investing",
-        "headline": "Oilprice 2026 Year-End Review: Venezuela Cargoes, Chevron's $7B Bet & Saudi Hedging",
-        "url": "https://oilprice.com/Energy/Energy-General/The-5-Most-Read-Oilprice-Stories-of-2026-and-the-Politics-Behind-Them.html",
-        "publisher": "Oilprice.com",
-        "date": "28 Dec 2026",
-        "summary": "Beyond Hormuz, 2026's biggest energy shifts centered on discounted Venezuelan barrels, Chevron's $7B expansion plan, and India's crude-import rerouting."
+        "headline": "Goldman Sachs lifts December Brent forecast to $90/bbl, holds $80 for 2027",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaaPdIgoDEg-3CF-Yh1erZESOXE9RoQi_9PfNwuSBLckrtlOlb45847yd4gaQQZeHHpcUId9PDaGPd0Ag_qEeenHWSpV2PC71aqxIW6GKjOPlTUimxLhE3qwwLwU7XNt_kabCbl4d62_x1tsGhHV3pCAriCzfqUBUZkzXeV-xslp1WRRxyV9yanqpPHopkujRykXM_MQ==",
+        "publisher": "EnergyNow Media",
+        "date": "27 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Goldman Sachs raised its near-term Brent call from $85 citing persistent Gulf supply risk premiums, while noting Brent could spike toward $125 in 2027 if output stays constrained or fall into the $60s on a rebound. The bank recommends long summer 2027 European gasoline positions as a hedge."
       },
       {
         "id": "D4",
-        "topic": "AI & Tech",
-        "headline": "Apple Brings Limited-Edition Daruma AirTag Blind Boxes to Japan's Jan 2 New Year Sale",
-        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
-        "publisher": "9to5Mac",
-        "date": "27 Dec 2026",
-        "summary": "Apple will sell six Native Union Daruma AirTag cases in surprise blind-box packaging for ¥3,800 (~$23.50) across Japan from Jan 2–15."
+        "topic": "AI Productivity",
+        "headline": "BCG study flags 'AI brain fry' when workers juggle four or more AI tools",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn-SvrLEub-MD-PlBw4skOUlYf7gy8MiHIbOYCWWWFjWG3-Vy-g04r7aPZSMF05TCJaBDo8q0VA1T-pjlsw1spO5pEyxDcSlMuuwQnFdPSEgizRPDYn3VZcf0Yg79tytpZkM371bL05hhfhaTgXaqPfmXLZE2Yg2ki-OUXpq-lEZ7lsDXIzVwdA35RjAgpqOIllOzGukzD2AC5MJdkfGvwbPE80IOh1ZvAauwGFN2D0C0z1zgPU2Z2GfuzlEfB1ggRO2kXtOdPP65I",
+        "publisher": "People Matters / HBR",
+        "date": "23 Dec 2026",
+        "summary": "A Harvard Business Review survey of 1,488 U.S. workers found productivity rose for users of three or fewer AI tools but dropped sharply beyond four. Supervising fragmented outputs drove 14% higher mental effort and 19% more information overload."
       },
       {
         "id": "D5",
-        "topic": "Gaming",
-        "headline": "January 2027 Game Slate Packed With Until Dawn 2, Metroid Ravenous & Forza Horizon 6 on PS5",
-        "url": "https://www.oyungunlugu.com/en/galleries/january-2027-game-releases-every-date-you-need/13",
-        "publisher": "Oyun Gunlugu",
+        "topic": "Leadership",
+        "headline": "Sustained concentration emerges as the scarcest executive skill in the AI era",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAAfhg7KX4bO-kyNfqx9LdosEPOb6TvqAPBgJMO1yuyUOjD1dSkGVIia-xd6sCNfOuanovRwhWOOAC_EWx-yeRSCG2cSqr_clrTLzk8GHhw9j5X83LnKkgLlYjJpSTEyPdOhgOTGiI5Y-B37HkeDJcG2JHcYJYPu1Vb-zEMnIC2wDJarGyWxc3DzqTDqQuwqIcx4TCZI6xlSWbg7wskxmBYL8qhGOm3lFpt6jb1alT8w==",
+        "publisher": "Forbes",
         "date": "26 Dec 2026",
-        "summary": "January 2027 opens fast across PS5, Xbox, Switch 2, and PC, peaking Jan 28 when eight major titles launch simultaneously including Tropico 7 and WH40K: Dark Heresy."
+        "summary": "UC Berkeley research cited by Forbes shows AI accelerates parallel multitasking rather than reducing workload, pushing leaders toward high-frequency novelty loops. Protecting deep-reading capacity to critically audit complex AI outputs is becoming a durable competitive moat."
       }
     ],
     "catalystWatch": [
       {
         "id": "E1",
-        "date": "Mon 28 Dec · 18:30 UAE",
-        "title": "U.S. Equities Post-Christmas Reopen & World Sports Summit Dubai (Dec 28–29)",
-        "url": "https://gulfnews.com/uae/dubai/dubai-steps-up-security-ahead-of-major-world-sports-summit-2026-1.500796031",
-        "why": "Wall Street reopens to price BoJ opinions, <$90 Brent dip, and Nvidia's Jan 1 chip bill; Madinat Jumeirah hosts World Sports Summit."
+        "date": "Mon 28 Dec · 10:10 UAE",
+        "title": "World Sports Summit 2026 opens in Dubai with inaugural World Sports Cities Index",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYBVbrH9Zj6pUvBQeKA__oQMDgnPKwkpMD64bqojQcvKHNZNt1YH0RPtXbmUccpW4fB-k0rLmHsucUQ0v2VQnqsF9Y-RsCbdztXK66VFIJhqLHsubJAZKehM46VUPynYC3lTVYQeaqJg6zyThHvQceU9oU20MnQ2FRRZZ6EOwo9Hj3VNG9bsQHFox6OEKG1jynFPPXhk45DUSFafACcJ_wDdbMAIXtEZztb0EDFjTlMgtsNzj7Gs6XssL1tQ==",
+        "why": "Over 2,000 sports executives and global icons convene at Madinat Jumeirah alongside the Globe Soccer Awards to benchmark 50 city sports ecosystems."
       },
       {
         "id": "E2",
-        "date": "Tue 29 Dec · 15:30 UAE",
-        "title": "BYD Denza Z China Launch & UAE E64/E84 100 kph Speed Limit Go-Live",
-        "url": "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life/",
-        "why": "Denza's flagship EV pricing drops right after BYD's free city-NOA bombshell; UAE highway speed cuts take effect 00:00."
+        "date": "Wed 30 Dec · 23:00 UAE",
+        "title": "Federal Reserve releases December FOMC meeting minutes",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI30SO389_Umqk8Zwa9q8FNh9KAoFvzxeoFfYyGP4TAVbvH8Mdc2vZnF5LT-tlbgMW0GgADuGx2DyAYy-xD7NrrQ7_hDKWdD8TrrZuRadbpyHJR41cLiOeSKfIQ6xbBpTe8nECHU3GImGioFr6RXGuUJ0F9AjHHpi6VnOTZydC1lm-hFGwiQ==",
+        "why": "Thin year-end markets will parse clues on whether policymakers plan another 25 bps hike in January after lifting rates to 4.00%–4.25% this month."
       },
       {
         "id": "E3",
-        "date": "Wed 30 Dec · 23:00 UAE",
-        "title": "Federal Reserve Policy Minutes Release & Tal Moreeb Car Championship Start",
-        "url": "https://tradingeconomics.com/articles/12242026175241.htm",
-        "why": "Key rate guidance with markets pricing 85% odds of a Jan Fed hike; Abu Dhabi's Tal Moreeb hill-climb runs Dec 30–Jan 2."
+        "date": "Thu 31 Dec · 05:30 UAE",
+        "title": "China official December NBS Manufacturing & Services PMIs",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZRUvTRNoUGBv6_sFqmTLUoZleTVhPVMjn8RKd62rpTXSq8BF44WRZYX7dfmbQDLLfaA9id2UEqNPuDZIRDizXawpjb8IL5g14YEPusb4be_UMxIpbO-hT100fmdR25J-QqoY3xpcF-YhksPezhryEl7-0NlrSEKg=",
+        "why": "Consensus expects manufacturing to remain in contraction near 49.4, a key barometer for crude oil, industrial metals, and Asian FX heading into 2027."
       },
       {
         "id": "E4",
-        "date": "Fri 01 Jan 2027 · 00:00 UAE",
-        "title": "UAE New Year Holiday, Mandatory E-Invoicing (AED 50M+), Traffic Rules & U.S. Chip Bill Deadline",
-        "url": "https://moneymorning.com/2026/12/28/monday-market-pulse-december-28-2026",
-        "why": "Major UAE regulatory go-live day plus Washington's deadline on tightened China semiconductor export curbs."
+        "date": "Sat 02 Jan · 08:59 UAE",
+        "title": "Presidential signature window closes on U.S. Export Controls Modernization Act",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHRJigz_wDDj8A2PIN_WU_MelzlOcSDbQYEgyGfE-GZGv3Tj2kpjNHZZGhGpN8vK8jBHN5bKbG7f8iioKY7IZ_kEjBsPq0onjKOpipcyYthl3tlEfmunYrQjlY-5PoFSC2-7yMNtY0U16Od6366eP9kBe9pLgk4tf5uWBGNtr71xz50iVLtYv0XpsbuOt6z11uZ7yejH5icKNRBkX7AmEIRZRxMrmBuPVkr9uYfw==",
+        "why": "Barring a last-minute veto, the AI chip-tracking and export-curb package takes effect automatically, setting up fresh semiconductor trade risks in early January."
       }
     ],
     "entertainmentRadar": [
@@ -326,133 +306,166 @@
         "id": "F1",
         "category": "Movies (Cinemas)",
         "status": "TRENDING",
-        "releaseWindow": "Now Showing · IMAX",
-        "title": "Avengers: Doomsday & Dune: Part Three ('Dunesday')",
-        "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Avengers: Doomsday",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5jjg9IBPugV9VFgK8mxlEQVa8VM_UbHsv1QZloNGm5lAugRcIGxPWkh4UCRB1HJJS6bmjlreEAFRFQ5iqEAudaFhTKqbgQPBLwufixnBZyGogcMHB1_-RG3RFHRB1GETn2Nm_aDdZc7oMvkU8zt-cCgxJJdNS-0GTzc1rtVD3PgouSsEHpKeGL5FLtU1q_Eg6PqFU",
         "platform": "VOX Cinemas UAE / IMAX",
-        "publisher": "Tbreak",
-        "hook": "Holiday tentpoles continuing to pack UAE IMAX and Infinity Vision auditoriums through New Year's week."
+        "publisher": "Forbes",
+        "hook": "The Russo brothers' massive crossover uniting Avengers, X-Men, and Fantastic Four against Robert Downey Jr.'s Doctor Doom is dividing critics while drawing huge UAE holiday crowds."
       },
       {
         "id": "F2",
         "category": "Movies (Cinemas)",
-        "status": "NEW",
-        "releaseWindow": "Opened 24 Dec · UAE",
-        "title": "Jumanji: Open World, The Angry Birds Movie 3 & King (Hindi)",
-        "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
-        "platform": "VOX Cinemas UAE",
-        "publisher": "Tbreak",
-        "hook": "Jumanji: Open World set a Christmas Day opening record alongside family and Hindi holiday openers across UAE screens."
+        "status": "TRENDING",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Dune: Part Three",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ro0y9tIPBqBm3bWM_aSW1HC221xh0t0bngZ01aafNUNCIo7CRN2IXbbm1kgDHlFgfSbZkxg8h2lFJ4zetR48ytLzQgyj6PSn8UvYq5cEqwbeYJX97CRXqNWbQ8evWYZwNsgznR0yHjrSJ6r4OAGS6PW28EdX8e6r2k--h34nqbKtCDJ0YrvERgtn5ymaB26B6zOvrVVnDCurjWHUzs4EfSyLrReoLvRNZaGTAJ03axuUOrtCAEoLp73dqqzRntpHmkzhYcZ2UNPF",
+        "platform": "VOX Cinemas UAE / IMAX",
+        "publisher": "Gulf News",
+        "hook": "Denis Villeneuve's brooding finale to the Arrakis saga showcases Abu Dhabi's Liwa Desert on IMAX alongside standout turns from Robert Pattinson and Florence Pugh."
       },
       {
         "id": "F3",
         "category": "Movies (Cinemas)",
-        "status": "THIS WEEK",
-        "releaseWindow": "Tomorrow · Tue 29 Dec",
-        "title": "BTS World Tour 'Arirang' in Jakarta (Live Cinema Viewing)",
-        "url": "https://tbreak.com/uae-cinema-releases-december-2026/",
-        "platform": "VOX Cinemas UAE",
-        "publisher": "Tbreak",
-        "hook": "One-night global live concert broadcast screening tomorrow at participating UAE VOX Cinemas."
+        "status": "NEW",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Jumanji: Open World",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExfTRisYlQi_fnl-EGlyPcLuszjMuKpRHzITWt7VyGZcv2qJ1aUtR_UmjWMlXf-vlSuCsR6tEIbMj-DUKmHll2sFI36G9y3sqv2i-qSHrs9dS0BhaUDANUbZ9XANinmOx4tcJstW1tybH_0a9bKTTrM6ApCsv",
+        "platform": "VOX / Reel / Roxy Cinemas UAE",
+        "publisher": "IGN Middle East",
+        "hook": "Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan return for an easy festive crowd-pleaser, opening in the UAE ahead of its U.S. debut."
       },
       {
         "id": "F4",
         "category": "Movies (Cinemas)",
-        "status": "LOOKOUT",
-        "releaseWindow": "7–15 Jan 2027",
-        "title": "Mamsous (Arabic), The Beekeeper 2 & Children of Blood and Bone",
-        "url": "https://uae.voxcinemas.com/movies/comingsoon",
-        "platform": "UAE Cinemas / IMAX",
-        "publisher": "VOX Cinemas UAE",
-        "hook": "Arabic horror Mamsous opens Jan 7 in UAE, followed Jan 15 by The Beekeeper 2 and Children of Blood and Bone."
+        "status": "NEW",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "The Angry Birds Movie 3",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOUMoD5xLP8LQXjK5jtB-1kr77j_izjBsx4_sXyjHGzxahgCexomI9M2BOyiBuUBMg0TbaJIQj7Pn5QrJFTrnBMNbCb_829mgEhCHE3nhwhnNDeqvpdV0u5bbiiEkSkq9z7rZD2osvHZJCdQ==",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "Tbreak",
+        "hook": "The top family-friendly animated release of the New Year school break follows Red juggling fatherhood and global chaos."
       },
       {
         "id": "F5",
         "category": "Streaming",
-        "status": "THIS WEEK",
-        "releaseWindow": "Today · Mon 28 Dec",
-        "title": "Dolphins: My Close Encounters & Spider-Man: Brand New Day",
-        "url": "https://www.tvline.com/2356761/what-to-watch-week-of-december-27-2026-tv-shows-movies-streaming/",
+        "status": "TRENDING",
+        "releaseWindow": "Streaming Now",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHFgW3APuHi8xz4Yb4_sYV2WjFofrYhQwV9JMW8DcjRy9N6678RcZ4EuV9971NefjqbgO80c4z90Ot6PJhyMOK4te1t1itVxTkEO0kN4-_j9KVM6hlSjnZFHAvpr44ECKssMytc823FP8B0Urpc0JVAKahczQEL1OjKR3dZmmmcqBtt5fXihJL8-SJrwAXwKShRjhJ",
         "platform": "Netflix",
-        "publisher": "TVLine",
-        "hook": "Red Sea marine documentary Dolphins: My Close Encounters drops today on Netflix alongside Spider-Man: Brand New Day's streaming arrival."
+        "publisher": "Netflix Tudum",
+        "hook": "David Fincher directs Quentin Tarantino's 1977 L.A. noir follow-up starring Brad Pitt as the former stuntman turned Hollywood fixer."
       },
       {
         "id": "F6",
         "category": "Streaming",
-        "status": "TRENDING",
+        "status": "NEW",
         "releaseWindow": "Streaming Now",
-        "title": "New Alien Entry (HBO Max) & Mortal Kombat (Prime Video)",
-        "url": "https://www.tomsguide.com/entertainment/streaming/5-best-new-movies-to-watch-this-weekend-on-netflix-hbo-max-paramount-and-more-dec-26-27",
-        "platform": "HBO Max / Prime Video",
-        "publisher": "Tom's Guide",
-        "hook": "Holiday streaming standouts include the latest Alien horror entry on HBO Max, a new Mortal Kombat film on Prime Video, and a Tarantino spin-off starring Brad Pitt."
+        "title": "I Love Boosters",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNHGMw1sECAb4DT-SoiFhsq7yaA-mJl92vHk6SPykP0dtt_y_UuwlD4uEAw7EVzmOl03oRH3RIvNlhSFZK8q2BL--bSXhHy6FTpz7ViHqRKM4JsZVybsJbliZWzSbOrQclI33fRxYuNqa6OtP9KRiBKU0AMT643jooDgdjnapF41Tc_EF2GiiTXQH88I_YdIdI7hSdP5T",
+        "platform": "Hulu / Disney+",
+        "publisher": "PCMag",
+        "hook": "Director Boots Riley pairs Keke Palmer, Taylour Paige, and Naomi Ackie in a sharp offbeat comedy arriving just in time for post-holiday streaming."
       },
       {
         "id": "F7",
-        "category": "TV Shows",
-        "status": "THIS WEEK",
-        "releaseWindow": "Today · Mon 28 Dec",
-        "title": "One Night in Idaho: Catching a Killer & Fixer-Upper: Chip Bought a Mansion",
-        "url": "https://www.pcmag.com/news/whats-new-to-watch-on-hbo-max-streaming-this-week-dec-25-2026",
-        "platform": "Prime Video / HBO Max",
-        "publisher": "PCMag",
-        "hook": "Prime Video drops a 3-episode true-crime binge today while HBO Max debuts Fixer-Upper: Chip Bought a Mansion."
+        "category": "Streaming",
+        "status": "LOOKOUT",
+        "releaseWindow": "Jan 2027",
+        "title": "The Pitt: Season 3 & A24's PRIMETIME",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxHjgZaaJe6Y7Jw1ZZg7nY6kOfn-jCdNhUFle_oDAtisPdmaFyOwaztT9h30OKWExokwKJ_cznaAuXUJwuEV2iS__hd_pHE4CFnPD6YQTiKaQE4QeLG-fJxjfKx2bA3mEksjTgwBR2CVKpoQO47ViWvWLVfErOzYO6U0Fk72JrKhOi",
+        "platform": "HBO Max",
+        "publisher": "Hypebeast",
+        "hook": "The acclaimed medical drama returns alongside A24's buzzy January slate to headline HBO Max's kickoff to 2027."
       },
       {
         "id": "F8",
         "category": "TV Shows",
-        "status": "NEW",
-        "releaseWindow": "Streaming Now",
-        "title": "Harry Potter (Series Debut) & Six Kings Slam: Season 2",
-        "url": "https://uk.pcmag.com/video-streaming-services/169169/whats-new-to-watch-on-netflix-the-week-of-dec-25-2026",
-        "platform": "HBO Max / Netflix",
-        "publisher": "PCMag",
-        "hook": "HBO's live-action Harry Potter series continues drawing huge buzz while Netflix's Six Kings Slam S2 (Djokovic, Alcaraz) rolls through Dec 28–29."
+        "status": "TRENDING",
+        "releaseWindow": "Full Season Streaming",
+        "title": "Percy Jackson and the Olympians: Season 3",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVypLbF7lVtyOsuSdImwb125utdybt2Y9n7o8hXX7gCxL1dW8sAh8WyvChCajTjNHQiJKdBsb9r-bRh5wJAx8vU6AjAmWoBU4JG5wt3vWG4SLQ8y6jApIajiayn6EysTF-yr5UYHDxF3zvHg9ns0xD7pFP7XsAg=",
+        "platform": "Disney+",
+        "publisher": "Explore Disney+",
+        "hook": "All eight episodes adapting The Titan's Curse are now bingeable following a critically praised finale run this month."
       },
       {
         "id": "F9",
-        "category": "PC Games",
-        "status": "TRENDING",
-        "releaseWindow": "Out Now · Dec 2026",
-        "title": "Path of Exile 2 (1.0) & Warhammer 40K: Dawn of War 4",
-        "url": "https://www.pcgamer.com/games/new-pc-games-2026/",
-        "platform": "Steam / PC",
-        "publisher": "PC Gamer",
-        "hook": "PoE 2's 1.0 launch and Dawn of War 4 dominate year-end PC playtime ahead of January's RPG wave."
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "releaseWindow": "Fri 22 Jan 2027",
+        "title": "Neuromancer",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2MqRyymcujQLSHF6dYmTLaKpeW0pHOQZBHbW4abozaoF-OEAaCMA-x9j2W5MJuxkwPq-nFkTe3FO1EgIzJ0jFZtrvgv3RkiikeZTnovz58DNsW_BLHcl_2Aik-hMJNI2wTntVrTH5Ub6Cl6ZqR5BmtgzsPfIrcEoMspIDfz7HnPFhKYKqLYQxLwlkZoapyapCyA==",
+        "platform": "Apple TV+",
+        "publisher": "Bleeding Cool",
+        "hook": "William Gibson's foundational cyberpunk novel finally gets a prestige 10-episode adaptation starring Callum Turner and Briana Middleton."
       },
       {
         "id": "F10",
-        "category": "PC Games",
+        "category": "TV Shows",
         "status": "LOOKOUT",
-        "releaseWindow": "Jan 2027 (Peaks 28 Jan)",
-        "title": "Tropico 7, Witchbrook & Warhammer 40,000: Dark Heresy",
-        "url": "https://www.oyungunlugu.com/en/galleries/january-2027-game-releases-every-date-you-need/13",
-        "platform": "Steam / PC",
-        "publisher": "Oyun Gunlugu",
-        "hook": "January 28 is PC gaming's biggest winter drop with eight launches including Tropico 7, Witchbrook, and WH40K: Dark Heresy."
+        "releaseWindow": "Wed 06 Jan 2027",
+        "title": "The Wanted Man",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoPcJ1M1Ac4wSks4Q2DOTpDe_lMAMUCI7s5xUPVY_Q4kyB5VoCAcrQb4m0KHU-wEa81HmFzsWlV0CiXfdOEeg36NG4CZYAZbeh2hfOmtURwlGBldrzI3R0EHaYbwhkrSUsSeih8m0PD82NBBoiLD-FmKAwQWDFn8mioHq9JwequgAWDdMMINLjEC7tWq1ba1LQ9BIh7mh3DUolAzj2YJvHJX6l9_nki4LP4FsDRjeQxPmFf_NKnDLLMRpL8CJZ-3_Lxq3f4I-RqBzG4Wk=",
+        "platform": "Apple TV+",
+        "publisher": "Sortiraparis",
+        "hook": "Hugh Laurie plays an incarcerated crime mastermind in this high-tension thriller from the creator of Hijack."
       },
       {
         "id": "F11",
-        "category": "Console & Digital",
-        "status": "THIS WEEK",
-        "releaseWindow": "Wed 30 Dec / Ends 4 Jan",
-        "title": "PS Plus Jan 2027 Reveal & Final Week for Dec Monthly Games",
-        "url": "https://gamizm.com/en/ps-plus-january-2027-free-games-our-wishlist",
-        "platform": "PS5 / PS4 / PS Plus UAE",
-        "publisher": "Gamizm",
-        "hook": "Sony reveals Jan 2027 PS Plus Monthly games this Wednesday; last week to claim Tony Hawk 3+4, DB Xenoverse 2, and Amnesia: The Bunker."
+        "category": "PC Games",
+        "status": "TRENDING",
+        "releaseWindow": "Out Now · Free-to-Play",
+        "title": "Path of Exile 2 (Version 1.0)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfT75OqilIICqHouhbrkmTG-n9-Ry4Yaa_tRRbf5WBQkh3-FNofPWxXZy1FhXDsrNdlOEYHdYdXjbvQpmHk5lpgKN4yAimufMHGN0TsXdOe6qa4H5_Ysdm6oH10L4KcZkkAdYVMFoFzU1aGz2w1w==",
+        "platform": "Steam / PC",
+        "publisher": "PC Gamer",
+        "hook": "Scoring 95/100 at PC Gamer, Grinding Gear's free-to-play 1.0 release finishes its six-act campaign and peaked at 682,000 concurrent Steam players."
       },
       {
         "id": "F12",
+        "category": "PC Games",
+        "status": "NEW",
+        "releaseWindow": "Out Now",
+        "title": "Warhammer 40,000: Dawn of War IV",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSJyM1dbxpl7j7XWWidL-UQUtKyDbJ8Xz1-j9Z50Z5WDLxV-VXM4yekoRvDgKNshrtxW9O1fUhrtuwVMBJtIy3tnHTTACgyPwzLLG6JO9ZrUpq2mTeoVcf46woi6k_EsEm-CEqLJduiB01B5asaA==",
+        "platform": "Steam / PC",
+        "publisher": "IGN",
+        "hook": "A classic RTS comeback featuring four factions—including the Adeptus Mechanicus' debut—and over 70 campaign missions."
+      },
+      {
+        "id": "F13",
+        "category": "Console & Digital",
+        "status": "NEW",
+        "releaseWindow": "Available Now",
+        "title": "Astro Bot (PS Plus Game Catalog)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRrKaWmuKrq-MGoAdNKT5mGg0j9n3IX4XCmsmqqVfqsf9QdkgjTok4Y6y9ChrxDWcF1BE5UyrUcdo6TF9bskmuRcJ7noXmsKqtnNexagYUEOLll_7cBlZ_gJ-PMWlC2wg2qtRUJJcWojJe_xEmuSosWXjZMARTthhPQDWpVU6t7YEMQRh8vRlfKex4uhlv",
+        "platform": "PS5 / PS Plus Extra & Premium",
+        "publisher": "GameSpot",
+        "hook": "Sony's GOTY-winning platformer joins Dynasty Warriors: Origins and Mass Effect Legendary Edition as the headliner of PS Plus's December catalog drop."
+      },
+      {
+        "id": "F14",
+        "category": "Console & Digital",
+        "status": "NEW",
+        "releaseWindow": "Available Now",
+        "title": "Hela: of Mice & Magic & There Are No Ghosts at the Grand",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH59o887Wu51awmwQFwzqn147eVnovuQlI6JNaNONOfl9oL9Euo2QAn-6fgo7Rk-bavjawm3T1YvAwXu6YDZHrlNKIdE0R654GLMXraSqsyQ9EX3mFqRtBCzQwu-qB-VMMqjAbBlpG1CwvQ7QUaxuh-T0P4MtDAdtRM_b6KepZOYtE=",
+        "platform": "Xbox / PC Game Pass",
+        "publisher": "Xbox Wire",
+        "hook": "Cozy day-one co-op adventure Hela leads Microsoft's final Game Pass wave of 2026 alongside The Outlast Trials and The Outer Worlds 2 on Premium."
+      },
+      {
+        "id": "F15",
         "category": "Console & Digital",
         "status": "LOOKOUT",
-        "releaseWindow": "Jan 2027",
-        "title": "Until Dawn 2 (PS5), Forza Horizon 6 (PS5), Metroid Ravenous (Switch 2) & Stranger Than Heaven",
-        "url": "https://www.oyungunlugu.com/en/galleries/january-2027-game-releases-every-date-you-need/13",
-        "platform": "PS5 / Xbox / Switch 2",
-        "publisher": "Oyun Gunlugu",
-        "hook": "Massive January console slate brings Forza Horizon 6 to PlayStation alongside Until Dawn 2 (PS5) and Metroid Ravenous (Switch 2)."
+        "releaseWindow": "Out Now / 28 Jan 2027",
+        "title": "Monster Hunter Wilds & Metroid Ravenous",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGyfZceRG9QmckW6XG1b3eiVNdZAE2Bp5FEQsHFh67zYYe-DU6cm-TwHaysQ06EPSMTbwDQP5x17lTRuMBpta8uTbftCV9uqufGBFaALWjEiZBfhU-8A4lkIyTrrpFScj3Dz6StI3fDYLAtKE0SMW-nqPxM0RfgrZP9AIzSGN-ThyHRBWO58C0Nnl_Nvy9-it5h84BfwAfDztBVrIxu7AtWJKStBrfbA==",
+        "platform": "Nintendo Switch 2",
+        "publisher": "Nintendo Life",
+        "hook": "Capcom's December port keeps Switch 2 buzzing right into Samus Aran's brand-new side-scrolling adventure launching January 28."
       }
     ]
   },
