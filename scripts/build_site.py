@@ -356,6 +356,56 @@ def build_home_html(manifest: list[dict]) -> str:
   .cat-title {{ font-size: 14.5px; font-weight: 700; margin: 0 0 6px; }}
   .cat-why {{ font-size: 13px; color: var(--text-muted); margin: 0; }}
 
+
+  /* Entertainment & Gaming Radar */
+  .ent-group {{ margin-bottom: 18px; }}
+  .ent-group:last-child {{ margin-bottom: 0; }}
+  .ent-group-head {{
+    display: flex; align-items: center; justify-content: space-between;
+    margin: 0 0 10px; padding-bottom: 6px; border-bottom: 1px dashed var(--border);
+  }}
+  .ent-group-title {{
+    margin: 0; font-size: 14px; font-weight: 800; letter-spacing: 0.03em;
+    text-transform: uppercase; color: var(--text); display: flex; align-items: center; gap: 7px;
+  }}
+  .ent-grid {{
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px;
+  }}
+  .ent-card {{
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 11px; padding: 14px 16px; box-shadow: var(--shadow);
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    transition: border-color 0.14s ease, transform 0.14s ease;
+  }}
+  .ent-card:hover {{ border-color: var(--accent-border); transform: translateY(-1px); }}
+  .ent-top {{ display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }}
+  .ent-badge {{
+    display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px;
+    font-size: 10.5px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+  }}
+  .ent-badge-new {{ background: rgba(16, 185, 129, 0.14); color: #047857; }}
+  .ent-badge-week {{ background: rgba(14, 165, 233, 0.14); color: #0369a1; }}
+  .ent-badge-trending {{ background: rgba(245, 158, 11, 0.16); color: #b45309; }}
+  .ent-badge-lookout {{ background: rgba(139, 92, 246, 0.14); color: #6d28d9; }}
+  [data-theme="dark"] .ent-badge-new {{ background: rgba(16, 185, 129, 0.22); color: #6ee7b7; }}
+  [data-theme="dark"] .ent-badge-week {{ background: rgba(56, 189, 248, 0.22); color: #7dd3fc; }}
+  [data-theme="dark"] .ent-badge-trending {{ background: rgba(251, 191, 36, 0.22); color: #fcd34d; }}
+  [data-theme="dark"] .ent-badge-lookout {{ background: rgba(167, 139, 250, 0.22); color: #c4b5fd; }}
+  .ent-genre {{
+    font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 6px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);
+  }}
+  .ent-when {{ font-size: 11.5px; font-weight: 600; color: var(--text-soft); font-family: var(--mono); }}
+  .ent-title {{ font-size: 15px; font-weight: 700; margin: 7px 0 4px; line-height: 1.32; }}
+  .ent-title a {{ color: var(--text); }}
+  .ent-title a:hover {{ color: var(--accent); }}
+  .ent-hook {{ font-size: 13px; color: var(--text-muted); margin: 0; }}
+  .ent-foot {{
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    font-size: 11.5px; color: var(--text-soft); padding-top: 8px; border-top: 1px solid var(--border);
+  }}
+  .ent-plat {{ font-weight: 600; color: var(--text); }}
+
   /* Archive Grid */
   .archive-grid {{
     display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px;
@@ -463,6 +513,18 @@ def build_home_html(manifest: list[dict]) -> str:
     <div id="catalystGrid" class="catalyst-grid"></div>
   </section>
 
+  <section id="entSection" aria-label="Entertainment & Gaming Radar">
+    <div class="sec-head">
+      <h2 class="sec-title">Entertainment &amp; Gaming Radar</h2>
+      <span class="sec-sub">UAE Cinemas · Streaming · TV Shows · PC &amp; PS5 (New · This Week · Trending · Lookout)</span>
+    </div>
+    <div class="filter-bar">
+      <div id="entCatPills" class="filter-pills"></div>
+      <div id="entStatusPills" class="scope-toggle" role="group" aria-label="Release status"></div>
+    </div>
+    <div id="entGrid"></div>
+  </section>
+
   <section aria-label="Daily Editions Archive">
     <div class="sec-head">
       <h2 class="sec-title">Per-Date Editions Archive</h2>
@@ -499,7 +561,9 @@ const SITE_MANIFEST = {manifest_json};
 const state = {{
   topic: "All",
   scope: "latest",
-  query: ""
+  query: "",
+  entCat: "All",
+  entStatus: "All"
 }};
 
 const TOPICS = [
@@ -667,6 +731,113 @@ function renderRadar() {{
   `).join("");
 }}
 
+
+const ENT_CATS = ["All", "Movies (Cinemas)", "Streaming", "TV Shows", "PC Games", "Console & Digital"];
+const ENT_ICONS = {{
+  "Movies (Cinemas)": "🎬",
+  "Streaming": "📡",
+  "TV Shows": "📺",
+  "PC Games": "🖥️",
+  "Console & Digital": "🎮"
+}};
+const ENT_STATUSES = ["All", "NEW", "THIS WEEK", "TRENDING", "LOOKOUT"];
+
+function entBadgeClass(s) {{
+  const u = String(s || "").toUpperCase();
+  if (u === "NEW") return "ent-badge-new";
+  if (u === "THIS WEEK") return "ent-badge-week";
+  if (u === "TRENDING") return "ent-badge-trending";
+  return "ent-badge-lookout";
+}}
+
+function renderEntCard(item) {{
+  const genreBadge = item.genre ? `<span class="ent-genre">${{esc(item.genre)}}</span>` : "";
+  return `<article class="ent-card">
+    <div>
+      <div class="ent-top">
+        <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+          <span class="ent-badge ${{entBadgeClass(item.status)}}">${{esc(item.status || 'NEW')}}</span>
+          ${{genreBadge}}
+        </div>
+        <span class="ent-when">${{esc(item.releaseWindow || '')}}</span>
+      </div>
+      <h3 class="ent-title"><a href="${{esc(item.url)}}" target="_blank" rel="noopener">${{esc(item.title)}}</a></h3>
+      <p class="ent-hook">${{esc(item.hook)}}</p>
+    </div>
+    <div class="ent-foot">
+      <span class="ent-plat">${{esc(item.platform || item.category)}}</span>
+      <span>${{esc(item.id || '')}} · ${{esc(item.publisher || '')}}</span>
+    </div>
+  </article>`;
+}}
+
+function renderEntertainment() {{
+  const latest = SITE_MANIFEST[0] || {{}};
+  const allEnt = latest.entertainmentRadar || [];
+  const sec = document.getElementById("entSection");
+  if (!allEnt.length) {{
+    if (sec) sec.style.display = "none";
+    return;
+  }}
+  if (sec) sec.style.display = "";
+
+  const catContainer = document.getElementById("entCatPills");
+  catContainer.innerHTML = ENT_CATS.map(c => {{
+    const cnt = c === "All" ? allEnt.length : allEnt.filter(i => i.category === c).length;
+    const label = c === "All" ? `All (${{cnt}})` : `${{ENT_ICONS[c] || ""}} ${{c}} (${{cnt}})`;
+    return `<button class="filter-pill ${{state.entCat === c ? 'active' : ''}}" data-ent-cat="${{esc(c)}}" type="button">${{label}}</button>`;
+  }}).join("");
+  catContainer.querySelectorAll(".filter-pill").forEach(btn => {{
+    btn.addEventListener("click", () => {{
+      state.entCat = btn.dataset.entCat;
+      renderEntertainment();
+    }});
+  }});
+
+  const stContainer = document.getElementById("entStatusPills");
+  stContainer.innerHTML = ENT_STATUSES.map(st =>
+    `<button class="scope-btn ${{state.entStatus === st ? 'active' : ''}}" data-ent-st="${{esc(st)}}" type="button">${{st === "All" ? "All Status" : st}}</button>`
+  ).join("");
+  stContainer.querySelectorAll(".scope-btn").forEach(btn => {{
+    btn.addEventListener("click", () => {{
+      state.entStatus = btn.dataset.entSt;
+      renderEntertainment();
+    }});
+  }});
+
+  const q = state.query.trim().toLowerCase();
+  let items = allEnt.slice();
+  if (state.entCat !== "All") items = items.filter(i => i.category === state.entCat);
+  if (state.entStatus !== "All") items = items.filter(i => String(i.status || "").toUpperCase() === state.entStatus);
+  if (q) {{
+    items = items.filter(i =>
+      (i.title + " " + (i.hook || "") + " " + (i.genre || "") + " " + (i.platform || "") + " " + (i.category || "")).toLowerCase().includes(q)
+    );
+  }}
+
+  const grid = document.getElementById("entGrid");
+  if (!items.length) {{
+    grid.innerHTML = `<div class="empty-state">No matching entertainment or gaming picks for this filter.</div>`;
+    return;
+  }}
+
+  if (state.entCat === "All") {{
+    grid.innerHTML = ENT_CATS.slice(1).map(cat => {{
+      const grp = items.filter(i => i.category === cat);
+      if (!grp.length) return "";
+      return `<div class="ent-group">
+        <div class="ent-group-head">
+          <h3 class="ent-group-title"><span>${{ENT_ICONS[cat] || ""}}</span>${{esc(cat)}}</h3>
+          <span class="sec-sub">${{grp.length}} ${{grp.length === 1 ? "pick" : "picks"}}</span>
+        </div>
+        <div class="ent-grid">${{grp.map(renderEntCard).join("")}}</div>
+      </div>`;
+    }}).join("");
+  }} else {{
+    grid.innerHTML = `<div class="ent-grid">${{items.map(renderEntCard).join("")}}</div>`;
+  }}
+}}
+
 function renderCatalysts() {{
   const latest = SITE_MANIFEST[0];
   document.getElementById("catalystGrid").innerHTML = (latest.catalystWatch || []).map(c => `
@@ -761,6 +932,7 @@ document.getElementById("searchBox").addEventListener("input", e => {{
     document.querySelectorAll(".scope-btn").forEach(b => b.classList.toggle("active", b.dataset.scope === "all"));
   }}
   renderRadar();
+  renderEntertainment();
 }});
 
 document.getElementById("themeToggle").addEventListener("click", () => {{
@@ -775,6 +947,7 @@ renderBigFive();
 renderTopicPills();
 renderRadar();
 renderCatalysts();
+renderEntertainment();
 renderArchive();
 </script>
 </body>

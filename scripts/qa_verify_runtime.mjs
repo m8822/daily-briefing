@@ -111,6 +111,9 @@ function runHtmlInVm(filePath) {
       btn.dispatch("click");
       const rendered = appRoot.innerHTML || "";
       outputs[t] = rendered;
+      if (html.includes('"entertainmentRadar": [') && !html.includes('"entertainmentRadar": []') && !rendered.includes("ent-card")) {
+        throw new Error(`Theme '${t}' failed to render Entertainment & Gaming Radar (.ent-card)`);
+      }
       if (rendered.length < 4000) {
         throw new Error(`Theme '${t}' rendered too short (${rendered.length} chars)`);
       }
@@ -132,6 +135,12 @@ function runHtmlInVm(filePath) {
   }
   if (totalRendered < 4000) {
     throw new Error(`Homepage rendered containers too short (${totalRendered} chars)`);
+  }
+  if (/"entertainmentRadar":\s*\[\s*\{/.test(html)) {
+    const entEl = elements.get("entGrid");
+    if (!entEl || !entEl.innerHTML.includes("ent-card")) {
+      throw new Error("Homepage failed to render Entertainment & Gaming Radar (.ent-card) despite entertainmentRadar data");
+    }
   }
   if (combinedPlain.includes("NaN%")) throw new Error("Homepage contains 'NaN%'");
   if (/\bundefined\b/.test(combinedPlain)) throw new Error("Homepage contains 'undefined'");
