@@ -2,8 +2,8 @@ name: Generate & Publish Daily Briefing (06:00 UAE)
 
 on:
   schedule:
-    # 01:30 UTC = 05:30 AM Asia/Dubai (UTC+4) daily — finishes & deploys before 06:00 AM UAE
-    - cron: "30 1 * * *"
+    # 01:17 UTC = 05:17 AM Asia/Dubai (UTC+4) daily (off-peak minute to avoid :00/:30 GitHub cron drops, finishes well before 06:00 AM UAE)
+    - cron: "17 1 * * *"
   workflow_dispatch:
     inputs:
       force_date:
