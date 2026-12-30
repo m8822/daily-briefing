@@ -1,5 +1,489 @@
 [
   {
+    "dateIso": "2026-12-30",
+    "dateMeta": {
+      "iso": "2026-12-30",
+      "short": "30 Dec 2026",
+      "day": "Wednesday",
+      "dayShort": "Wed",
+      "monthDay": "Dec 30"
+    },
+    "title": "Daily Briefing | 30 Dec 2026 | 06:00 UAE",
+    "storyCount": 39,
+    "morningPulse": [
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "5.06%",
+        "pct": 0.4,
+        "url": "https://thebostonreport.com/2026/12/29/stock-market-december-29-2026-death-cross-micron/",
+        "source": "The Boston Report (Dec 29 close; +2 bps vs 5.04%)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "¥162.43",
+        "pct": -0.21,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiYYpjfdcfQKcRrwV8DUwjGs9ieNZjoWwE9AlmeyU1xVsjbslN7zTLAUcgF9fRW6DENJlTENsIQViY81Y0q_3QhIAgfjMHWeA8UTYO4NfyWKIyzAo3lDB_ZH-i320AkWq8",
+        "source": "Trading Economics (Dec 30 Asian session)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "7,393.40",
+        "pct": -0.34,
+        "url": "https://www.moomoo.com/index/.SPX-US?chain_id=Name1K9-3FXPhg.1lj90e0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A60%2C%22f%22%3A%22www.moomoo.com%2Ffutures%2FMESNEXT-US%22%7D",
+        "source": "Moomoo / SPX (Dec 29 NY close)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$84.65/bbl",
+        "pct": -0.51,
+        "url": "https://oilprice.com/oil-price-charts/",
+        "source": "Oilprice.com / Platts (Dec 29 assessment)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "$674.72 (QQQ)",
+        "pct": -0.58,
+        "url": "https://www.heygotrade.com/en/news/stock-market-today-dec-29-2026-close/",
+        "source": "Gotrade / QQQ ETF proxy (Dec 29 NY close)"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$48,663",
+        "pct": -0.91,
+        "url": "https://pluang.com/en/news-feed/harga-bitcoin-di-bawah-49000-yield-obligasi-dan-arus-keluar-etf",
+        "source": "Pluang (Dec 30 24h snapshot)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$86.31/bbl",
+        "pct": -1.0,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETITUz1VIvPjH_-NYx45BpuuhYd6GPUoVVMKOTS2PhnEOH4rU50nUEnXNmGhO7AA3TwbODQPlHVHqcV2FzZRdN6bfBTS7HZHwj1QhSSsSOtNbE5l83768z4szNU4OjHtEWOQOVK5TP8dOE8XQ=",
+        "source": "Trading Economics CFD (Dec 30)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,542.20/oz",
+        "pct": -1.41,
+        "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens",
+        "source": "Kitco PM Report (Dec 29 spot)"
+      },
+      {
+        "name": "Silver",
+        "price": "$41.07/oz",
+        "pct": -1.7,
+        "url": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens",
+        "source": "Kitco PM Report (Dec 29 spot)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "Tanker attacks widen across Strait of Hormuz and Jazan as oil still slips",
+        "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
+        "publisher": "Gulf News",
+        "date": "30 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "Gulf Security",
+        "facts": [
+          "UK Maritime Trade Operations reported a tanker struck by an unidentified projectile during an inbound transit of the Strait of Hormuz early Wednesday, with all crew safe and no environmental impact.",
+          "A separate tanker near Saudi Arabia's Jazan refinery was also attacked while WTI fell to $78/bbl, Brent slid to $88.40/bbl, and Murban eased to $84.65/bbl in Asian trade."
+        ],
+        "whyItMatters": "Escalating attacks around both Hormuz and Red Sea corridors elevate marine insurance, freight, and operational risk for Abu Dhabi exporters despite muted headline crude moves.",
+        "perplexitySummary": "Commercial shipping faces renewed strikes across the Strait of Hormuz and near Saudi Aramco's Jazan refinery as US-Iran diplomatic conditions remain deadlocked. Energy benchmarks traded lower on Wednesday morning despite the heightened regional security alerts.",
+        "altSources": []
+      },
+      {
+        "id": "A2",
+        "headline": "Google confirms hacker stole code from two Gemini 4 AI models",
+        "url": "https://cyprus-mail.com/2026/12/30/google-confirms-theft-of-code-from-two-gemini-ai-models",
+        "publisher": "Reuters / Cyprus Mail",
+        "date": "30 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "AI Security",
+        "facts": [
+          "Google disclosed that an attacker exploited a vulnerability involving an employee credential on Dec 24–25 to access a cloud testing environment and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon.",
+          "Security experts called it the first publicly disclosed theft of AI model code from a major Silicon Valley firm, sending Alphabet shares down nearly 2% intraday."
+        ],
+        "whyItMatters": "Model-IP breaches intensify regulatory scrutiny on frontier AI cloud controls and validate rising enterprise demand for sovereign and air-gapped AI deployments in the UAE.",
+        "perplexitySummary": "Alphabet confirmed the first known theft of AI model code from a leading US developer after a credential-based breach of a testing sandbox. Google stated no customer, user, or training data was accessed and unreleased next-generation models remain unaffected.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "Abu Dhabi replaces 5% rent cap with five-tier residential rental index",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+        "publisher": "The National",
+        "date": "29 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "Abu Dhabi Policy",
+        "facts": [
+          "Effective January 1, 2027, Abu Dhabi's new plot-level rental index ends the summer rent freeze and caps renewal increases between 0% and 20% based on comparable market values.",
+          "Tenants paying at, above, or within 5% below the benchmark index will face no increase upon lease renewal."
+        ],
+        "whyItMatters": "The shift brings Abu Dhabi in line with Dubai's Smart Rental Index, reshaping 2027 corporate housing budgets and institutional residential yields across the capital.",
+        "perplexitySummary": "Led by ADREC and the ADGM Registration Authority, Abu Dhabi is overhauling tenancy renewals by shifting from a flat 5% cap to a market-benchmarked five-tier index. Landlords with below-market units gain phased catch-up headroom of up to 20%, while market-rate tenants stay protected.",
+        "altSources": []
+      },
+      {
+        "id": "A4",
+        "headline": "China boosts 2027 NEV subsidies to 6% direct buys, cuts gasoline cars",
+        "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/",
+        "publisher": "CnEVPost",
+        "date": "29 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "China EV Policy",
+        "facts": [
+          "China's NDRC and Ministry of Finance announced a 6% central subsidy for direct purchases of new passenger NEVs and new energy pickup trucks under the 2027 program.",
+          "Existing NEV trade-in and scrappage subsidy rates remain intact, while traditional gasoline passenger vehicles lose eligibility completely."
+        ],
+        "whyItMatters": "Fresh domestic demand support bolsters Chinese EV volumes and battery supply chains just as automakers like BYD accelerate high-voltage exports to the Gulf and Europe.",
+        "perplexitySummary": "Beijing expanded its 2027 consumer auto-incentive program to reward direct purchases of new energy vehicles while ending subsidies for internal-combustion cars. The policy notice dated December 28 provides strong demand tailwinds for Chinese NEV leaders entering 2027.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "US faces broad UN Security Council rebuke over Havana military strikes",
+        "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+        "publisher": "The Guardian",
+        "date": "30 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Global Wire",
+        "tag": "Global Geopolitics",
+        "facts": [
+          "At an emergency UN Security Council meeting requested by Russia and China, four of five permanent members—Russia, China, France, and the UK—denounced or questioned Washington's strikes on Havana.",
+          "US Ambassador Mike Waltz defended the operation as neutralizing a nearby drone and missile threat, while Cuba severed remaining diplomatic ties."
+        ],
+        "whyItMatters": "Multi-theatre US military actions across both the Middle East and the Caribbean compound safe-haven dollar demand, sovereign fiscal pressure, and 2027 geopolitical risk premiums.",
+        "perplexitySummary": "Washington stood diplomatically isolated at the United Nations as both rivals and European allies criticized Monday's strikes on a Havana naval shipyard as a breach of international law. Markets remained cautious over potential retaliatory escalation and broader defence-spending inflation risks.",
+        "altSources": []
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "Abu Dhabi bans heavy vehicles and workers' buses from island on NYE",
+        "url": "https://gulfnews.com/uae/transport/abu-dhabi-bans-heavy-vehicles-workers-buses-from-entering-island-on-new-years-eve-1.500800275",
+        "publisher": "Gulf News",
+        "date": "30 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Abu Dhabi Mobility announced an 18-hour entry ban for all heavy vehicles and workers' buses—including permit holders—from 12:00 PM on Dec 31 to 6:00 AM on Jan 1, exempting cleaning and logistics support vehicles.",
+        "takeaway": "Operations and site-delivery teams on Abu Dhabi Island should reschedule non-exempt dispatches ahead of Thursday noon."
+      },
+      {
+        "id": "B2",
+        "headline": "UAE insurer Takaful discloses cyber incident amid national warnings",
+        "url": "https://enterpriseam.com/uae/issues/uaes-pharma-ambitions-move-beyond-generics-but-manufacturing-is-still-catching-up/",
+        "publisher": "EnterpriseAM",
+        "date": "30 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Takaful contained a cybersecurity incident and notified the Central Bank of the UAE, one day after the UAE Cyber Security Council warned of heightened risks targeting critical finance and infrastructure sectors.",
+        "takeaway": "Regional financial institutions should enforce heightened phishing checks and credential hardening through the New Year holiday window."
+      },
+      {
+        "id": "B3",
+        "headline": "Projectile strikes tanker off Iraq's Al Faw, another hit near Oman",
+        "url": "https://www.arabnews.jp/en/middle-east/tanker-attacked-off-iraq-another-in-hormuz-ukmto-says-3002138",
+        "publisher": "Arab News",
+        "date": "30 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "UKMTO confirmed a projectile exploded near a tanker 42 nautical miles south of Al Faw, Iraq, alongside an onboard fire extinguished on an outbound tanker off Khasab, Oman.",
+        "takeaway": "Northern Gulf maritime risk now stretches well beyond the strait narrows, keeping Iraqi and GCC export lanes on alert."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Wall Street slips for second session as chipmakers drag ahead of China curbs",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHdBPKjIqPXav-VpIDB_LVEdzDyWTwKkwtyszO1Y03cz_-JX2kbTKcwR4AGzE0zmv0M_UR0P74QZbfHOyQFcMFLCwKkxV25S3KdsoYE3_Lt-dChxaAS6d21sEoRLLDlAV6uMS8ipcCX-gL8Nux3IZ9CPm3QTtm-hrrXwnp7phq0vUrZnFVPsXPPFmR_WsH5owd8agc9GgVdfSDfYTrSVIeOtWdJRuOb60kkA6z6nzA1qaeRxLLJ2rdh_Apg==",
+        "publisher": "BNN Bloomberg / AP",
+        "date": "29 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "The S&P 500 fell 0.3% and the Nasdaq Composite dropped 0.6% Tuesday as Micron (-4.5%), Intel (-1.6%), and Nvidia (-1.2%) declined ahead of Friday's US China-chip export restrictions. Roughly 58% of S&P 500 stocks closed lower as the benchmark simultaneously logged a technical death cross."
+      },
+      {
+        "id": "C2",
+        "headline": "Chinese chip designers CVA Innovation and XTX surge in Hong Kong debuts",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_mFizJZ4ee6B_HLiMq4TOf-n4nMjAsCCybwRwz3QQApumFfB7C3I1vVEXBsfBzDu-miXDqRSc-io2VLsJWFQ9QDaC9vSQcHIYLpfM7y9MN2hLd2EzizWU6yZFiEB6Y9sPFP5o7k3LARvdEqL8ny59vbCgWtK5-NjAaFnxOqM8j4W6jm8IGFHyKSD7vXAvarPwt4TbXb4fOtAW7jGVocfJN2ejMWOAS_lBf_usOA==",
+        "publisher": "Investing.com",
+        "date": "30 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Edge-AI chipmaker CVA Innovation opened 107.8% above its HK$38.88 IPO price at HK$80.80, while memory designer XTX Technology jumped 60.4% to HK$60.75. Robust appetite lifted the Hang Seng Index 0.23% despite looming US hardware export controls."
+      },
+      {
+        "id": "C3",
+        "headline": "Dollar holds near 22-month high as Asian shares steady before Fed minutes",
+        "url": "https://www.globalbankingandfinance.com/asia-shares-stumble-dollar-steady-ahead-fed-minutes/",
+        "publisher": "Global Banking & Finance Review",
+        "date": "30 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "MSCI Asia-Pacific ex-Japan edged up 0.03% while Japan's Nikkei rose 0.4% on Wednesday as traders stayed defensive before the December FOMC minutes. Morgan Stanley expects modest dollar strength to persist into 2027 alongside elevated US Treasury yields."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "EVs & Mobility",
+        "headline": "BYD Denza delivers 10,000th revamped N8 SUV 1.5 months post-launch",
+        "url": "https://cnevpost.com/2026/12/30/byd-denza-delivers-10000th-n8-suv/",
+        "publisher": "CnEVPost",
+        "date": "30 Dec 2026",
+        "summary": "Built on a 1,000V platform with second-gen Blade Battery and God's Eye 5.0 ADAS, the updated 5-seat Denza N8 offers up to 1,003 km BEV range or 1,567 km combined PHEV range."
+      },
+      {
+        "id": "D2",
+        "topic": "EVs & Mobility",
+        "headline": "CATL-backed AutoFlight flies 2-ton eVTOL demo in Hong Kong",
+        "url": "https://cnevpost.com/2026/12/30/autoflight-completes-hk-public-flight-demo-2-ton-class-evtol/",
+        "publisher": "CnEVPost",
+        "date": "30 Dec 2026",
+        "summary": "AutoFlight's V2000CG CarryAll—with a 2,000 kg max takeoff weight and 400 kg payload—completed Hong Kong's first public 2-ton unmanned eVTOL demonstration under the Regulatory Sandbox X program."
+      },
+      {
+        "id": "D3",
+        "topic": "AI & Tech",
+        "headline": "BYD opens 3,000th megawatt highway Flash Charging station in China",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOyn-J4Jmfd9fd4bYpv_GVR5sZ9h63w1IzezSshZaZtu3uejPP8JpWuOJZIPjJTfWU98-_mDnnz-AZZtnHcD-9xF2zNDdvMpUoHN_j7yLlER5rcTtyINSpfwnZl-1hrLURMs8Vx1cYl6teOKfwwM5AYJvjPJc=",
+        "publisher": "InsideEVs",
+        "date": "29 Dec 2026",
+        "summary": "Exceeding its 2026 goal by 50%, BYD's 1.5 MW highway chargers deliver 10–97% refills in as little as 9 minutes across roughly half of China's highway rest stops, with European rollouts already underway."
+      },
+      {
+        "id": "D4",
+        "topic": "Leadership",
+        "headline": "Why AI amplifies existing leadership culture rather than replacing it",
+        "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/29/ai-is-a-mirror-with-horsepower/",
+        "publisher": "Forbes",
+        "date": "29 Dec 2026",
+        "summary": "As executives plan 2027 AI rollouts, this Forbes Business Council analysis argues AI acts as 'a mirror with horsepower,' magnifying disciplined workflows and weak governance alike."
+      },
+      {
+        "id": "D5",
+        "topic": "Gaming",
+        "headline": "How GTA 6 sparked renewed appreciation for Crimson Desert's fantasy sandbox",
+        "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+        "publisher": "PC Gamer",
+        "date": "29 Dec 2026",
+        "summary": "In its year-end personal picks, PC Gamer compares Grand Theft Auto 6's systemic detail with Pearl Abyss's open-world fantasy RPG Crimson Desert, noting both push immersive-sim freedom."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Wed 30 Dec · 23:00 UAE",
+        "title": "FOMC December 8–9 Meeting Minutes Release",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVMmbNIzcBj5eeWbFqg3YkNH6-QaCjleb8V6hhxPofaLaopNSd3lPsfGReXTANLG1mrLH-8FKM2dE0Pr-DoH8eE_AeNPixVy-a_nAxyvWxh5HGGIet-75Cv0IJZth9wipPdIFVFrC8qlv87nvcdKfHBvzIINt",
+        "why": "Thin year-end markets will parse the minutes for how united Fed officials are behind another 25 bps hike in January 2027 after raising the target range to 4.00%–4.25%."
+      },
+      {
+        "id": "E2",
+        "date": "Thu 31 Dec · 05:30 UAE",
+        "title": "China Official December Manufacturing PMI",
+        "url": "https://www.financecalendar.com/china/",
+        "why": "Investors watch whether Chinese factory activity rebounds above the 50 expansion line after two straight months of contraction (Nov reading: 49.4)."
+      },
+      {
+        "id": "E3",
+        "date": "Fri 01 Jan · All Day UAE",
+        "title": "Abu Dhabi Five-Tier Residential Rental Index Takes Effect",
+        "url": "https://www.thenationalnews.com/news/uae/2026/12/29/abu-dhabi-announces-new-rental-index-allowing-rent-increases-of-20-per-cent/",
+        "why": "The temporary rent freeze and flat 5% cap expire, ushering in plot-level renewal benchmarks allowing 0%–20% adjustments across Abu Dhabi."
+      },
+      {
+        "id": "E4",
+        "date": "Sat 02 Jan · US Deadline",
+        "title": "Trump Decision Deadline on Export Controls Modernization Act (S. 6088)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv67wtBA926lC3diUoxOqw5qW9JRfIYrFCRAwK9oxolCjZoyAkhQgV8lH8Amn5Gk7HhnkhFPi0Yo8zNCC5u2WRVjWvCxJcMJuUYQB1neHlDnwDt5VECEB1DCIz3WoEOXSYZpGLQMZjO0JsQ2WNJn1UbnQGpY8y5jE=",
+        "why": "Enactment locks sweeping AI chip export, remote cloud-access, and chip-tracking restrictions into statute, heavily impacting global semiconductor and GPU cloud supply chains."
+      }
+    ],
+    "entertainmentRadar": [
+      {
+        "id": "F1",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Sci-Fi / Action-Adventure",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Dune: Part Three",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEO9nYKPmD2q6Z2G8m7xAUxTvoHaHxuZO0qkxRbYkX2FtP5CbXyK927LIJPpCToM-45TYX7hkcBOcaDlwdeeL_jtoGeb0iJk7jbiENF6I1ViDH1emurFAz3OtHKCTnhxvIvYfjB38hU",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "VOX Cinemas UAE",
+        "hook": "Denis Villeneuve's trilogy finale—filmed in Abu Dhabi's Liwa Desert—is playing in IMAX across Yas Mall, The Galleria Al Maryah Island, and Reem Mall."
+      },
+      {
+        "id": "F2",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Superhero / Sci-Fi Action",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Avengers: Doomsday",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmMQkobDopVOpI-WOLuBOySsNKa8Dhjoeku2ljD59ehorFyOrCryCxZoWPK72E2bMeDk4JNW490liPLFLrhAA1KtsJLJAkqRsAxDF6zYXTNB_AWChHgyG3Tmcksdo9GOrbO1Na8kUonA==",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "VOX Cinemas UAE",
+        "hook": "Robert Downey Jr. returns as Doctor Doom in the Russo Brothers' massive multiverse crossover, leading the UAE holiday box office in IMAX and 4DX."
+      },
+      {
+        "id": "F3",
+        "category": "Movies (Cinemas)",
+        "status": "THIS WEEK",
+        "genre": "Action-Adventure / Comedy",
+        "releaseWindow": "Thu 31 Dec · UAE",
+        "title": "Jumanji: Final Countdown - NYE Edition",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtZSKJ3FfFlaIBQYi13qcd7AwVjwcfVaUmbvrxkFemT5CVR09FGaMQ8diZ_ULA-XkoXEC2ONpbCw7drPqKpMh3RntdEPn9DLNKUAcgOOgvdEJlLgJSWRcU30umry2Bbt5D7cI=",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "VOX Cinemas UAE",
+        "hook": "Special 2h 5m New Year's Eve advance-booking edition screening at VOX Cinemas across the UAE starting December 31."
+      },
+      {
+        "id": "F4",
+        "category": "Streaming",
+        "status": "THIS WEEK",
+        "genre": "Crime / Prestige Drama",
+        "releaseWindow": "Fri 01 Jan 2027",
+        "title": "The Twin",
+        "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-in-january-2027/",
+        "platform": "Netflix",
+        "publisher": "What's on Netflix",
+        "hook": "Jamie Dornan and Mackenzie Davis headline this Scottish Highlands crime-noir miniseries adapting Norway's hit drama Twin."
+      },
+      {
+        "id": "F5",
+        "category": "Streaming",
+        "status": "THIS WEEK",
+        "genre": "Documentary / Tech Competition",
+        "releaseWindow": "Fri 01 Jan 2027",
+        "title": "Mark Rober's Schooled!",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyw-vxx6cvluGAINodwTMTnfiev1uQ7qNDk0wDi6pH-oMi4ZqbD1wabEigP6ye8QNvDpoK2uA-9ILLHfgOJfWeQJMcWNNPI6kqlH8f8z9L0LtOZFwk7BxBJNsXBePEt4_Z449S7pRz4ehb9dJA-OeTCOLR7e8KqiP",
+        "platform": "Netflix",
+        "publisher": "PCMag",
+        "hook": "Engineer and YouTuber Mark Rober pits inventive young builders against creative tech challenges in a feel-good New Year's Day premiere."
+      },
+      {
+        "id": "F6",
+        "category": "Streaming",
+        "status": "LOOKOUT",
+        "genre": "Action / Heist Thriller",
+        "releaseWindow": "Fri 15 Jan 2027",
+        "title": "The Take",
+        "url": "https://lifehacker.com/entertainment/whats-new-on-netflix-in-january-2027",
+        "platform": "Netflix",
+        "publisher": "Lifehacker",
+        "hook": "Denzel Washington, Robert Pattinson, and Daisy Edgar-Jones star in Netflix's headline January bank-heist thriller."
+      },
+      {
+        "id": "F7",
+        "category": "TV Shows",
+        "status": "THIS WEEK",
+        "genre": "Crime / Prestige Drama",
+        "releaseWindow": "Wed 06 Jan 2027",
+        "title": "The Wanted Man",
+        "url": "https://www.tomsguide.com/entertainment/apple-tv/everything-new-on-apple-tv-in-january-2027-a-fleetwood-mac-doc-hugh-laurie-led-crime-drama-and-more",
+        "platform": "Apple TV+",
+        "publisher": "Tom's Guide",
+        "hook": "Hugh Laurie plays a double-crossed crime boss plotting a prison break to save his empire in a sharp two-episode premiere."
+      },
+      {
+        "id": "F8",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Sci-Fi / Prestige Drama",
+        "releaseWindow": "Thu 14 Jan 2027",
+        "title": "3 Body Problem (Season 2)",
+        "url": "https://www.tomsguide.com/entertainment/netflix/new-on-netflix-in-january-2027-5-best-movies-and-shows-to-stream-plus-full-release-list",
+        "platform": "Netflix",
+        "publisher": "Tom's Guide",
+        "hook": "Adapting Cixin Liu's 'The Dark Forest,' the six-episode second season escalates humanity's preparations against the approaching San-Ti invasion."
+      },
+      {
+        "id": "F9",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Sci-Fi / Action-Adventure",
+        "releaseWindow": "Wed 20 Jan 2027",
+        "title": "Star Wars: Ahsoka (Season 2)",
+        "url": "https://www.pcmag.com/news/what-to-watch-on-disney-plus-and-hulu-in-january-2027",
+        "platform": "Disney+",
+        "publisher": "PCMag",
+        "hook": "Rosario Dawson returns as Ahsoka and Sabine uncover secrets of the Mortis gods while confronting fallen Jedi Baylan Skoll."
+      },
+      {
+        "id": "F10",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Anime / Action-Drama",
+        "releaseWindow": "Tue 19 Jan 2027",
+        "title": "Blue Eye Samurai (Season 2)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2DxvIInFNhRn_cTMNPca7nU_fOKe3YyT2cqV1ptp72srPqTTsBrDv4cISoo2YhZTa5bYu85MhQPxNTpBKyyRQory6vfYKF6WiNINbNY9bLlfXVadadon8im5GUMF03LwVpXP7UX1_3tiSVEXvqWOlcJnpfLWUIshGKpremCHOWD-7eDQgTGdXKJ5rHMXGgFwUaNrl2SCROHqiblN23XPkSkl1oNDGtsT5EfVz2zUFR2iy8f7eCsRw3v9meeDT77khQD-B",
+        "platform": "Netflix",
+        "publisher": "Croma Unboxed",
+        "hook": "Mizu's revenge saga jumps from Edo Japan to 17th-century London across six prestige animated episodes featuring Kenneth Branagh and Jonathan Pryce."
+      },
+      {
+        "id": "F11",
+        "category": "PC Games",
+        "status": "TRENDING",
+        "genre": "ARPG / Soulslike",
+        "releaseWindow": "Out Now · Free-to-Play",
+        "title": "Path of Exile 2 (Version 1.0)",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+        "platform": "Steam / Epic",
+        "publisher": "PC Gamer",
+        "hook": "Following its Dec 11 1.0 launch adding Acts 5–6 plus the Shadow and Duelist classes, PC Gamer calls the 682k-peak ARPG the pinnacle of the genre."
+      },
+      {
+        "id": "F12",
+        "category": "PC Games",
+        "status": "TRENDING",
+        "genre": "Action-Adventure / RPG Deals",
+        "releaseWindow": "Live Now · Awards 02 Jan",
+        "title": "Steam Winter Sale 2026",
+        "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+        "platform": "Steam",
+        "publisher": "PC Gamer",
+        "hook": "Deep holiday discounts across thousands of PC titles remain live alongside Steam Awards voting ahead of the January 2 winners reveal."
+      },
+      {
+        "id": "F13",
+        "category": "PC Games",
+        "status": "LOOKOUT",
+        "genre": "JRPG / Story RPG",
+        "releaseWindow": "Fri 15 Jan 2027",
+        "title": "The Legend of Heroes: Trails Beyond the Horizon",
+        "url": "https://www.pcgamer.com/games/new-pc-games-2026/",
+        "platform": "Steam",
+        "publisher": "PC Gamer",
+        "hook": "The next chapter following Trails Through Daybreak 2 headlines Steam's mid-January lineup for story-driven RPG fans."
+      },
+      {
+        "id": "F14",
+        "category": "Console & Digital",
+        "status": "TRENDING",
+        "genre": "Action-Adventure / Sci-Fi RPG",
+        "releaseWindow": "Live Now · PS Plus Extra",
+        "title": "Astro Bot, Mass Effect Legendary Edition & Dynasty Warriors: Origins",
+        "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+        "platform": "PS5 / PS Plus UAE",
+        "publisher": "PlayStation Blog",
+        "hook": "Sony's heavyweight December PS Plus Extra Game Catalog drop delivers three standout holiday story adventures on PS5 at no extra cost."
+      },
+      {
+        "id": "F15",
+        "category": "Console & Digital",
+        "status": "TRENDING",
+        "genre": "Action-Adventure / Open-World",
+        "releaseWindow": "Out Now · PS5",
+        "title": "Grand Theft Auto 6",
+        "url": "https://www.ign.com/articles/best-deals-for-december-14-2026",
+        "platform": "PS5",
+        "publisher": "IGN",
+        "hook": "Rockstar's blockbuster crime epic remains the defining open-world PS5 showcase heading into the New Year holiday stretch."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-29",
     "dateMeta": {
       "iso": "2026-12-29",
