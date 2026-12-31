@@ -1,5 +1,489 @@
 [
   {
+    "dateIso": "2026-12-31",
+    "dateMeta": {
+      "iso": "2026-12-31",
+      "short": "31 Dec 2026",
+      "day": "Thursday",
+      "dayShort": "Thu",
+      "monthDay": "Dec 31"
+    },
+    "title": "Daily Briefing | 31 Dec 2026 | 06:00 UAE",
+    "storyCount": 37,
+    "morningPulse": [
+      {
+        "name": "Bitcoin",
+        "price": "$50,969.68",
+        "pct": 5.58,
+        "url": "https://fxnx.com/en/analysis/btcusd-2026-12-31",
+        "source": "FXNX MT5 (31 Dec intraday, UTC+3)"
+      },
+      {
+        "name": "Silver",
+        "price": "$42.16/oz",
+        "pct": 4.25,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZFXF_NGZ-bXwuMOmMX_wny8DWaDCeDKeMaE75OvW7paCJAlMgYBavWV61C-FycnTg8q0-icBjeqfDcWBBjVV_IV7kUgC4XWJVKW7ojFwoMf9aDiyjdBKsVfZb1hSb_qIvwQ==",
+        "source": "Trading Economics (31 Dec CFD)"
+      },
+      {
+        "name": "Brent Oil",
+        "price": "$87.46/bbl",
+        "pct": 3.72,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrWeD3O7HMoVbK1EkL4aV2skW1hxUipBdETVrAhiSklB9ygVIZIvhF1i1W9_dWvJnRQ8YOgh6aPabqcx0c0omagdjWACr8v_KrAKelLbCeUusFbPi4zOA5DyXaMNe2uKav4Ln5xsmXP-pnvUQ=",
+        "source": "Trading Economics (31 Dec CFD)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,564.14/oz",
+        "pct": 1.12,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVKF-O0CuK9_GlWAFLa3NYExrgLGRAV4MFyM_E4CIU02vIP5XgoHYL7kk02D4RULIaKnnZ9iuCSilzb-AtSmmfNgxOtmIiQoMJYRr2diL69uo_bVvfFBzxdK51PapVaEJv",
+        "source": "Trading Economics (31 Dec CFD)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "5.09%",
+        "pct": 0.39,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZhLAHFm_u43RrVpe7D46vxu2TY-VSlUhb_jO7h2GHVD1d_eKmqxf_u8TaIhXE50q86vJd5SHceM47mUzwQSiR2QP5_wcW19S2bjmIwo7hKAitp8hEieSeWI9MBAwlZNiZi80fHQspJg4sroGCYVA7aW-5Wn9",
+        "source": "Trading Economics (30 Dec close, +2 bps)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "162.35",
+        "pct": -0.05,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES3kJHsSozJbi5AiQ_h4Gvmg7HeJ_mmV7arB7suZDmQIumNqcvvjZVkSsktmDIT3G5EmZyqaAeFSj9H3ksOe4emn9x7DpuDCLCaZU5MkNBmI14KQ1jYpq48-DOh74yxQdr",
+        "source": "Trading Economics (31 Dec spot)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "27,555.18",
+        "pct": -0.72,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsmUd8wAwX6tO4N6sej-NCEeL_T5PdqJSRxzRSbKp9o_hqPMBScxwr7etMwV1bTlT8L1UgejY9hnrZKMjQAI2JX6xZj1AFPMHR_NuvbcBvXRlIEPPzKlNbJ3MVefjuqYJ9eY6UnoAIM05VUpaB7qL0WmkVOw5zxBhZJB-YYi3w7R-b3_TKc0o56CI1hw==",
+        "source": "Nasdaq / Barchart (30 Dec U.S. close)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "7,331.44",
+        "pct": -0.84,
+        "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
+        "source": "CEO Economy (30 Dec U.S. close)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$81.03/bbl",
+        "pct": -4.28,
+        "url": "https://oilprice.com/oil-price-charts/",
+        "source": "Oilprice.com / Platts (30 Dec close)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "Trump signs 15-year U.S. ban on Chinese cars and connected vehicle tech through 2042",
+        "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042/",
+        "publisher": "CnEVPost",
+        "date": "31 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "EVs & Trade",
+        "facts": [
+          "President Donald Trump signed the Connected Vehicle Security Act on Dec. 30, barring the import, manufacture, and sale of Chinese cars—including BYD and Geely—in the U.S. for at least 15 years starting Jan. 1, 2027.",
+          "The law grants the Commerce Department authority to extend the ban indefinitely, delays most heavy-truck and bus curbs until 2032, and exempts Mercedes-Benz after lawmakers adjusted foreign-ownership thresholds."
+        ],
+        "whyItMatters": "Permanently sealing off the U.S. market pushes Chinese EV champions to double down on exports and local assembly across the Gulf, Europe, and emerging markets.",
+        "perplexitySummary": "Washington codified a sweeping statutory blockade against Chinese connected vehicles and auto software effective January 1, overriding prior hints that Chinese-owned U.S. factories could be welcomed. Beijing sharply criticized the move as automakers pivot supply chains toward tariff-accessible regions.",
+        "altSources": []
+      },
+      {
+        "id": "A2",
+        "headline": "Gulf shipping risk flares after tanker strike in Hormuz, Riyadh alert, and Jazan incident",
+        "url": "https://gulfnews.com/uae/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-31-2026-1.500801256",
+        "publisher": "Gulf News",
+        "date": "31 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Regional MENA",
+        "tag": "Gulf Security",
+        "facts": [
+          "An explosion was heard in Riyadh early Dec. 31 following a hostile aerial threat alert, hours after UKMTO reported an inbound tanker was struck by a projectile in the Strait of Hormuz.",
+          "President Trump convened senior advisers at Mar-a-Lago to weigh renewed military strikes against Iran amid ongoing maritime threats and stalled diplomacy."
+        ],
+        "whyItMatters": "Fresh attacks near Saudi energy hubs and Hormuz immediately rebound oil volatility and keep insurance, freight, and aviation risk premiums elevated for UAE businesses.",
+        "perplexitySummary": "Maritime and aerial security threats escalated across the Gulf as 2026 closed, with Brent crude rebounding above $87/bbl on Dec. 31 after five losing sessions. Authorities reported crews were safe with no environmental damage from the latest tanker incidents, though Houthi warnings continue to cloud Red Sea routes.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "U.S. 10-year Treasury yield set for highest year-end close in 25 years above 5%",
+        "url": "https://www.tradingview.com/news/cnbctv:9fda0ee31094b:0/",
+        "publisher": "CNBC TV18 / Bloomberg",
+        "date": "31 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "Rates & Bonds",
+        "facts": [
+          "The U.S. 10-year Treasury yield ended Dec. 30 near 5.07%–5.09%, on track to finish a calendar year above 5% for the first time since 2001 after starting 2026 as low as 3.92%.",
+          "December FOMC minutes confirmed policymakers unanimously backed their 25 bps hike and almost all expect further tightening in 2027, pushing markets to price an 85% chance of a January hike."
+        ],
+        "whyItMatters": "Sustained 5%-plus dollar yields raise borrowing and refinancing costs across USD-pegged GCC debt markets, real estate, and corporate treasuries heading into 2027.",
+        "perplexitySummary": "Middle East energy inflation and resilient U.S. growth forced the Federal Reserve into a hawkish tightening reversal in 2026. The $32 trillion Treasury sell-off has driven U.S. mortgage rates above 7% and tightened financial conditions globally.",
+        "altSources": []
+      },
+      {
+        "id": "A4",
+        "headline": "Cybersecurity firms turn away new clients as autonomous AI attacks overwhelm responders",
+        "url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+        "publisher": "TechRadar",
+        "date": "30 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "AI Security",
+        "facts": [
+          "Major incident-response firms are refusing first-time callers and struggling to honor six-figure retainers after a Reuters survey showed October breach volumes jumped 30%–100%.",
+          "Autonomous AI agents are enabling single operators to scale reconnaissance, scanning, and intrusions that previously required coordinated teams, driving LevelBlue emergency calls up fivefold since September."
+        ],
+        "whyItMatters": "GCC enterprises and financial institutions face tighter incident-response availability and rising cyber insurance costs unless they lock in defensive AI tooling and retainer SLAs early.",
+        "perplexitySummary": "Reports from Bloomberg and Reuters document an acute global capacity crunch in digital forensics as threat actors offload intrusion campaigns to autonomous AI agents. Cybersecurity equities rallied on Wall Street Dec. 30 while boards reassess 2027 breach readiness.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "AI trade wobbles as SpaceX–Anthropic report and China chip curbs hit U.S. tech",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts",
+        "publisher": "The Business Times",
+        "date": "30 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Global Wire",
+        "tag": "AI & Markets",
+        "facts": [
+          "SpaceX shares slid 2.3% after a New York Times report said engineers used Anthropic models to train Grok before cutting off access following an Anthropic complaint; Anthropic shares gained 2%.",
+          "Nvidia fell 2.5% amid heightened export scrutiny and President Trump signaling he will let a bill restricting Chinese access to advanced AI chips become law without his signature."
+        ],
+        "whyItMatters": "Rising regulatory, export, and IP friction between frontier AI labs raises execution risk for sovereign AI investors evaluating GPU supply chains and model partnerships.",
+        "perplexitySummary": "Tech stocks dragged the S&P 500 to its third consecutive daily loss on Wednesday as investors questioned debt-funded AI capex returns amid rising rates. Additional congressional oversight is expected when the new Democratic-controlled Congress convenes in January.",
+        "altSources": []
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "UAE and U.S. broker exchange of 700 Russian and Ukrainian prisoners",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhqIGI71ZPCxwfk9tijLKc_yM-vV86u9Nxyrq_IEzVBsuDiAN-f22B_nGE-42xl9w-wduv559jFmsfJy3tX2Yfpct5CFkzYiu7n7253EI2KiwFWxz-990bNtXgSQfucIrhuD-moccK3HguuszQVWkFp1xplnEq8WJRXHmc8CjHrT1rzpSoGeF5idbpCn4Oh88=",
+        "publisher": "Petra / WAM",
+        "date": "30 Dec 2026",
+        "sourceType": "Official",
+        "fact": "The joint Emirati–U.S. mediation swapped 350 captives from each side, lifting total prisoners exchanged through 30 UAE mediations to 11,241.",
+        "takeaway": "Reinforces Abu Dhabi's diplomatic standing ahead of anticipated fresh Russia–Ukraine peace talks hosted in the UAE capital in January."
+      },
+      {
+        "id": "B2",
+        "headline": "Dubai economy returns to growth in Q3 2026 led by finance and construction",
+        "url": "https://www.thenationalnews.com/business/economy/2026/12/31/dubais-economy-returns-to-growth-in-third-quarter-as-finance-and-construction-expand/",
+        "publisher": "The National",
+        "date": "31 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Real construction output expanded 3.9% alongside 3% growth in government services and 2.5% in transport and storage, though real estate contracted 2.1%.",
+        "takeaway": "Confirms diversification momentum under the D33 agenda despite regional geopolitical headwinds and tighter global borrowing costs."
+      },
+      {
+        "id": "B3",
+        "headline": "UAE January 2027 fuel prices due today; motorists eye third straight drop",
+        "url": "https://gulfnews.com/business/markets/uae-fuel-prices-out-today-can-you-expect-a-third-straight-drop-in-january-2027-1.500800795",
+        "publisher": "Gulf News",
+        "date": "31 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Brent averaged $92.52/bbl from Dec. 1–24 versus $95.66 in November, supporting forecasts for a modest 5–15 fils/L cut after petrol already fell AED 1.12/L since October.",
+        "takeaway": "E-Plus 91 (currently AED 3.09/L) could dip below AED 3/L for the first time since March, easing household and fleet logistics costs."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Wars, cyber hacks, and AI shocks top investors' 2027 geopolitical risk watchlist",
+        "url": "https://www.fidelity.com/news/article/company-news/202612310104RTRSNEWSCOMBINED_KBN3Y00CC-OUSBS_1",
+        "publisher": "Reuters",
+        "date": "31 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Following a year marked by the Iran war, a $6.3B Binance hack attributed to North Korea, and a U.S. strike on Cuba, strategists are embedding a persistent geopolitical risk premium into 2027 oil and inflation forecasts. Headline U.S. CPI eased to 3.7% in November from a 4.2% May peak, but Hormuz disruption risks remain acute."
+      },
+      {
+        "id": "C2",
+        "headline": "Dow closes back below 50,000 as hawkish Fed minutes stall year-end rally",
+        "url": "https://edgeconsultancykw.com/us-market-wrap-30-december-2026/",
+        "publisher": "The Edge",
+        "date": "30 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "All five major U.S. equity indexes posted a third straight losing session Wednesday, with the Dow sliding 0.98% below 50,000 and the Russell 2000 falling 1.53%. Weak Chicago PMI data (53.9 vs. 56.0 expected) compounded afternoon selling after the Fed's December minutes signaled further rate hikes ahead."
+      },
+      {
+        "id": "C3",
+        "headline": "World Gold Council flags sharp two-way risk for gold in 2027 after 2026 slump",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4fcjukYMA5wE1cTyvlZHBMHUWdqd7UHiWeD9bdmoC2qq35H_jAX7rtYbnpyA1FHwtyhFolMZRHI0EeHd_uyUsxsCRsJsB24nw_aWT5KptweXPwVCvwPBUsrIN5vUl_3iX1q5fAA2f1k7SV7zOPekTiJMm96wADEtp5frqkE4rCu1uELYR9Vd_jdk_aO60YoMzkR64d-g6kcqOALm3Q-x4RrRLZ6N7EMlzo8XDIBw4KiLKnosuDTsc",
+        "publisher": "ANI",
+        "date": "30 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Gold could fall another 10%–15% if rates and the dollar keep climbing, or rebound 10%–20% if macro growth deteriorates, WGC projected. Persistent central bank buying and Asian demand cushioned a tough 2026 that left bullion heading for its steepest annual drop since 2013."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "AI & Tech",
+        "headline": "Microsoft AI chief Mustafa Suleyman predicts major rogue AI incident in 2027",
+        "url": "https://www.ctvnews.ca/sci-tech/article/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/",
+        "publisher": "CTV News / Reuters",
+        "date": "30 Dec 2026",
+        "summary": "Outlining 15 predictions for 2027, Suleyman warned of a serious loss-of-control event from self-sustaining agents alongside major medical breakthroughs. His remarks land weeks ahead of February congressional testimony by top tech CEOs."
+      },
+      {
+        "id": "D2",
+        "topic": "EVs & Mobility",
+        "headline": "BYD tests low-cost vertical EV model in Europe ahead of 2027 Hungary launch",
+        "url": "https://www.digitimes.com/news/a20261230PD236.html",
+        "publisher": "Digitimes",
+        "date": "30 Dec 2026",
+        "summary": "To bypass punitive EU tariffs and mirror its in-house manufacturing advantage abroad, BYD plans to start Hungarian production in 2027. The rollout will test whether its China cost structure translates to European labor and regulatory environments."
+      },
+      {
+        "id": "D3",
+        "topic": "Investing",
+        "headline": "U.S. Dollar Index hits 22-month high near 107.07 as Fed hike bets build",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI9vlERwOOuIDHNcCLar0W6aDj9IM1nyDCnhv2pTXcbTCaKC-oCfD9BNu5hC_Ht1NXAgR4GtuxaqjhupHssWYH-qixSsvxSHR3NSq_gqDRaKwL59NzJ56WQv9H_wPPtRoJ5SjCOKByq6fDSWAQ-6yDR3Qi6sB75xKBaXMS5FrJZcp21LrurltGwLFrirQy34WYzkjLW-nlxB3gGDk3YVXF",
+        "publisher": "FXStreet",
+        "date": "31 Dec 2026",
+        "summary": "Broad greenback strength kept USD/JPY pinned near 162.40 entering New Year's Eve, pressuring non-yielding metals and emerging-market FX. Traders expect both the Fed and Bank of Japan to remain on tightening trajectories in early 2027."
+      },
+      {
+        "id": "D4",
+        "topic": "AI Productivity",
+        "headline": "From deepfakes to rogue agents: UAE businesses face new AI cyber era in 2027",
+        "url": "https://www.thenationalnews.com/future/technology/2026/12/31/from-deepfakes-to-rogue-ai-agents-businesses-in-uae-face-new-era-of-cyber-threats-in-2027/",
+        "publisher": "The National",
+        "date": "31 Dec 2026",
+        "summary": "Security researchers flagged heightened phishing and hacktivist campaigns targeting UAE organizations as AI is now estimated to power a third of local online fraud. Enterprise teams deploying productivity agents are urged to tighten identity and access guardrails."
+      },
+      {
+        "id": "D5",
+        "topic": "Leadership",
+        "headline": "Nvidia's grip loosens under scrutiny as Huang pivots cloud sales toward chip leasing",
+        "url": "https://www.thedailystar.net/business/global-economy/news/nvidias-grip-ai-market-loosens-huangs-troubles-persist-4373861",
+        "publisher": "The Daily Star / Reuters",
+        "date": "30 Dec 2026",
+        "summary": "Amid FBI inquiries sought by Senate lawmakers and internal governance pledges, CEO Jensen Huang moved to lease rather than sell chips to regional cloud partners to track end-use compliance. Industry analysts remain skeptical the shift will temper Nvidia's aggressive competitive posture."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Thu 31 Dec · Afternoon UAE",
+        "title": "UAE Fuel Price Committee announces January 2027 petrol & diesel rates",
+        "url": "https://gulfnews.com/business/markets/uae-fuel-prices-out-today-can-you-expect-a-third-straight-drop-in-january-2027-1.500800795",
+        "why": "New pump prices take effect Jan. 1 and test whether easing December crude translates into a third straight monthly reduction."
+      },
+      {
+        "id": "E2",
+        "date": "Fri 01 Jan · 09:00 UAE",
+        "title": "U.S. Connected Vehicle Security Act restrictions take effect",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6jKD3g19zcgVWPqd856EUtEGlTWN3HmAh0dB827QwkHMN-ULTm_QCZVLuwUO8h2loyhk6SKmT5ujTz8jAjVjtBueKh4kKgZNAmRcS4N8xTEBSYHHYICFHAayvcC07Bo27MQg4XQIOmp32kf0pmqFtgGaJfHw6yURVcCKuafGrqXO7lAxppqssNWXUrGu_1LPIifggy8lQL2P0XTa0l_WemQ==",
+        "why": "Enacts the statutory 15-year ban on Chinese passenger vehicles and connected software in the U.S. as global markets remain closed for New Year's Day."
+      },
+      {
+        "id": "E3",
+        "date": "Tue 05 Jan · 19:00 UAE",
+        "title": "U.S. ISM Manufacturing Index (Dec) & Vehicle Sales",
+        "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html",
+        "why": "First major 2027 macro barometer ahead of Wednesday's ADP jobs report and Eurozone CPI flash, shaping Fed January hike odds."
+      },
+      {
+        "id": "E4",
+        "date": "Wed 06 Jan · 06:30 UAE",
+        "title": "CES 2027 opens with Waymo keynote, followed by Qualcomm & Lenovo",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb5zUY1lq8mhK75l3NFXITEh7radcsz4OIOsuEIIuoRHjipwiY4PR8H479LKqkPTnq9gMslgb6FCYef9vQoZ9w_S8FwkFrb5YHa2exeaDieygI3UrzUEMeHI-S40bfFyVzzp9SN4DR8sIsXN2nWI8EX0G6kqKttUFop-Vvd_dFDW9S3BXDcyJFuB39DonXNx_WYqw=",
+        "why": "Sets the 2027 hardware, autonomous mobility, and edge-AI agenda with major semiconductor, robotics, and PC announcements from Las Vegas."
+      }
+    ],
+    "entertainmentRadar": [
+      {
+        "id": "F1",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Sci-Fi",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Dune: Part Three",
+        "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/02/new-movies-in-uae-cinemas-in-december-2026-release-dates-and-where-to-watch/",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "The National",
+        "hook": "Denis Villeneuve concludes his epic adaptation of Frank Herbert's saga, filmed once again in Abu Dhabi's Liwa Desert."
+      },
+      {
+        "id": "F2",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Sci-Fi / Superhero",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Avengers: Doomsday",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUS0o9yroCsENPzs1wzkjFGcCW50iTNkbNIkiG3EFocOVbgTtCAxiwQf_IeQHagMVcVGXHpjRaRb-5Thtz1pkXuHHJ7wDEsbFesPpTOK91lRl7w-loDfR6PSWj_PCFkOd2Trs1ZriVySf0_w==",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "Tbreak",
+        "hook": "Marvel's holiday tentpole blockbuster anchors UAE IMAX and large-format screens heading into the New Year weekend."
+      },
+      {
+        "id": "F3",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Action-Adventure / Comedy",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Jumanji: Open World",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwci4Sb3FKDIS1KLpdwmLXphTD1zGwOxhxIcCNtc2IA1s6JrtrTpPeyVtfUUQDkCcJ--Ftd1XX9OnmT84qoEPG17388LewLPLoD1WSQqqoO2SqzGzpa-O9VlNb8NpMgJsIR-U=",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "VOX Cinemas UAE",
+        "hook": "Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan reunite for an easy crowd-pleasing holiday adventure, with special NYE screenings."
+      },
+      {
+        "id": "F4",
+        "category": "Streaming",
+        "status": "NEW",
+        "genre": "Crime-Noir / Thriller",
+        "releaseWindow": "Fri 01 Jan 2027",
+        "title": "The Twin",
+        "url": "https://www.tomsguide.com/entertainment/netflix/new-on-netflix-in-january-2027-5-best-movies-and-shows-to-stream-plus-full-release-list",
+        "platform": "Netflix",
+        "publisher": "Tom's Guide",
+        "hook": "Jamie Dornan pulls double duty in this taut six-part British crime-noir launching Netflix's 2027 slate."
+      },
+      {
+        "id": "F5",
+        "category": "Streaming",
+        "status": "NEW",
+        "genre": "Action-Thriller / Heist",
+        "releaseWindow": "Thu 31 Dec 2026",
+        "title": "The Day",
+        "url": "https://www.tomsguide.com/how-to-watch-the-day-online",
+        "platform": "Paramount+",
+        "publisher": "Tom's Guide",
+        "hook": "Minnie Driver leads a high-stakes hostage negotiation thriller unfolding across shifting perspectives inside and outside a botched bank heist."
+      },
+      {
+        "id": "F6",
+        "category": "Streaming",
+        "status": "LOOKOUT",
+        "genre": "Sci-Fi",
+        "releaseWindow": "Thu 14 Jan 2027",
+        "title": "3 Body Problem (Season 2)",
+        "url": "https://www.ign.com/tv/3-body-problem",
+        "platform": "Netflix",
+        "publisher": "IGN",
+        "hook": "The cosmic sci-fi epic returns with a tighter, bigger-scale six-episode season jumping deeper into humanity's confrontation with the San-Ti."
+      },
+      {
+        "id": "F7",
+        "category": "TV Shows",
+        "status": "THIS WEEK",
+        "genre": "Crime / Thriller",
+        "releaseWindow": "Wed 06 Jan 2027",
+        "title": "The Wanted Man",
+        "url": "https://www.apple.com/tv-pr/originals/the-wanted-man/",
+        "platform": "Apple TV+",
+        "publisher": "Apple TV Press",
+        "hook": "Hugh Laurie and Thandiwe Newton star in a sleek eight-part prison-break crime drama from Hijack creator George Kay."
+      },
+      {
+        "id": "F8",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Anime / Historical Action",
+        "releaseWindow": "Tue 19 Jan 2027",
+        "title": "Blue Eye Samurai (Season 2)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrCo_zYUfIRWQ14lbDXepuzWQ3EadSD67yLYX-4Bu-qvkqGNHsv3F-ztvWYhARfXi7vlyFtEc9x1DHp2sxY32kzZlyaaGVRkToNdDa0jelKHST2Mp4ECqzkfut4BPJZrzp",
+        "platform": "Netflix",
+        "publisher": "Netflix",
+        "hook": "Mizu's Emmy-winning quest for vengeance crosses the globe from Edo-period Japan to London with a fierce new trailer dropping this week."
+      },
+      {
+        "id": "F9",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Sci-Fi / Action-Adventure",
+        "releaseWindow": "Wed 20 Jan 2027",
+        "title": "Star Wars: Ahsoka (Season 2)",
+        "url": "https://www.cnet.com/tech/services-and-software/streaming-disney-plus-and-hulu-january-2027/",
+        "platform": "Disney+",
+        "publisher": "CNET",
+        "hook": "Rosario Dawson returns as former Jedi Ahsoka Tano in the next chapter of the New Republic's battle against Grand Admiral Thrawn."
+      },
+      {
+        "id": "F10",
+        "category": "PC Games",
+        "status": "TRENDING",
+        "genre": "ARPG / Soulslike",
+        "releaseWindow": "Out Now · Dec 2026",
+        "title": "Path of Exile 2 (1.0 Full Release)",
+        "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+        "platform": "Steam",
+        "publisher": "PC Gamer",
+        "hook": "Hit 682,000 peak concurrent players on Steam with Acts 5–6, two new classes (Duelist and Shadow), and weighty loot-driven combat."
+      },
+      {
+        "id": "F11",
+        "category": "PC Games",
+        "status": "LOOKOUT",
+        "genre": "Action-Adventure",
+        "releaseWindow": "Fri 15 Jan 2027",
+        "title": "Stranger Than Heaven",
+        "url": "https://www.ign.com/games/stranger-than-heaven",
+        "platform": "Steam / PS5",
+        "publisher": "IGN",
+        "hook": "Ryu Ga Gotoku Studio's 50-year crime-drama epic spans five eras of mid-century Japan with deliberate, Souls-inspired brawling."
+      },
+      {
+        "id": "F12",
+        "category": "PC Games",
+        "status": "LOOKOUT",
+        "genre": "ARPG",
+        "releaseWindow": "Tue 19 Jan 2027",
+        "title": "Titan Quest II (1.0)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE72-9C7l3O1HoogoxfYo4m3s2cap2iCgaKmjQjBLEZYIJKDOQukUtd7UHlEn8Yc7woU2bmB-TP_q8ZYsM19LNWmwAnbByTi_hlf9GQBR3oGKx-At6lX_v4-bEZhHbNI-EsFP6azumSbR7JDC8nhgZhVUsniCXUVTAeBZCa",
+        "platform": "Steam / Epic",
+        "publisher": "THQ Nordic / Epic Games Store",
+        "hook": "The mythological action RPG exits Early Access into full 1.0 launch alongside its console debut in ancient Greece."
+      },
+      {
+        "id": "F13",
+        "category": "Console & Digital",
+        "status": "THIS WEEK",
+        "genre": "Action-Adventure",
+        "releaseWindow": "Tue 05 Jan 2027",
+        "title": "Ghost of Yōtei Legends",
+        "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
+        "platform": "PS Plus UAE / PS5",
+        "publisher": "Gematsu",
+        "hook": "Headlines PlayStation Plus Essential's standout January 2027 drop, bringing samurai action directly to all subscribers."
+      },
+      {
+        "id": "F14",
+        "category": "Console & Digital",
+        "status": "THIS WEEK",
+        "genre": "Action-Adventure",
+        "releaseWindow": "Tue 05 Jan 2027",
+        "title": "Kena: Bridge of Spirits",
+        "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+        "platform": "PS Plus UAE / PS5",
+        "publisher": "PlayStation Blog",
+        "hook": "Lush story-driven action-adventure with crisp parry-and-bow combat joins January's PS Plus monthly lineup at no extra cost."
+      },
+      {
+        "id": "F15",
+        "category": "Console & Digital",
+        "status": "THIS WEEK",
+        "genre": "ARPG / Soulslike",
+        "releaseWindow": "Tue 05 Jan 2027",
+        "title": "Tails of Iron 2: Whiskers of Winter",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyg3xF3Dt8gskJ7l45nzn_W7eqWTvLh6kPqnIy3GC1IWdAwTtZNM4APDu339z8EJzazBeJFTORdg8Eslrsqba9KjHFuhxoOAd48GRW7bNB6sKGmJQvUEzOOlnN6pjw8dg=",
+        "platform": "PS Plus UAE / PS5",
+        "publisher": "PlayStation Access",
+        "hook": "Brutal, hand-drawn soulslike RPG sequel arrives on PS Plus Essential for players craving tight boss fights without a steep time sink."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-30",
     "dateMeta": {
       "iso": "2026-12-30",
