@@ -1,5 +1,489 @@
 [
   {
+    "dateIso": "2027-01-01",
+    "dateMeta": {
+      "iso": "2027-01-01",
+      "short": "01 Jan 2027",
+      "day": "Friday",
+      "dayShort": "Fri",
+      "monthDay": "Jan 01"
+    },
+    "title": "Daily Briefing | 01 Jan 2027 | 06:00 UAE",
+    "storyCount": 37,
+    "morningPulse": [
+      {
+        "name": "Brent Oil",
+        "price": "$91.59/bbl",
+        "pct": 4.55,
+        "url": "https://fortune.com/article/price-of-oil-12-31-2026/",
+        "source": "Fortune (Dec 31, 08:45 ET)"
+      },
+      {
+        "name": "U.S. 10Y Yield",
+        "price": "5.21%",
+        "pct": 2.36,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFwOE7sflXfs4qgfOJlK-Ij7a8AQ-h1ADlqUgt3JE0ryX9C8LFkiA56CKaYzrLFa05R_aVTFCmJnlUkRZ6gB9kszAtN3sL3VAs6FGDycbR_Bq6vRMK2oKydDtJceXACSfbO3Z6bgGukxLXGWrzCDxruglgNGq7",
+        "source": "Trading Economics (+12 bps Dec 31 close)"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,578.50/oz",
+        "pct": 1.53,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPSvMNvBovTdPmYoLpCUKhm7gIYUOzqOkeuuHzJW852DdJIhj5kV4uyEG8K0WloOhDLWayMBqMnXeIwQ3aea-7TsdDYKJRLujvMLPDZ6ATNir6WLtBMlv1TUl9MXMTzGo",
+        "source": "Trading Economics (Dec 31 close)"
+      },
+      {
+        "name": "USD/JPY",
+        "price": "162.89",
+        "pct": 0.27,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELIMcmYPE6V0UQ8djKm3eA1Kk8RjFdvt3Dfy9p90fPrCu7XiQEhBypag9LpLecidSy_uoIUB3mZuCeIML8aw5hLIGo9GDNLiDyB-UkFBdMvNvi7L0Q5btu_UCXK4shq-XrHE6xeQhahPiIStaEUjxED0I=",
+        "source": "Investing.com (Dec 31 close)"
+      },
+      {
+        "name": "Silver",
+        "price": "$42.21/oz",
+        "pct": 0.0,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh1brnL6AAwbA-5paXuuo48MrkUuiC3get3OYmMkT292Qcl-geBLl2HUfOHn67MvL1WBjEY8ky85C5AjhQ-cStQ89Dumlik9jyINMcjRiyMoNMajyCWZRztAXJxcXUv_m1dB0=",
+        "source": "Trading Economics (Jan 1 flat open)"
+      },
+      {
+        "name": "Murban Crude",
+        "price": "$88.20/bbl",
+        "pct": -0.26,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtM5QAN2xyUHnwmUAfpYOnD3JtfdFuOODYcworAMHQ5658h8VDunae5cs1JAJ4VWECzDq-unGwy5rw3RIlXvdXjDhz6pvHZdSCNmhdRIe_-TtaxugUdbe-DhGAAKxRIVsYrzDACxBxZtro93AsZHPaRGStUNsiJziH7H9l1tcWx4LKwDoxfKLXwxHYsKQ=",
+        "source": "Investing.com (MRBNc1 last print Dec 28)"
+      },
+      {
+        "name": "S&P 500",
+        "price": "7,265.61",
+        "pct": -0.9,
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoVs-7EJy0uAl3ta-CdN6emW7V2M2FVjLbRPCdIwtqwtvA5BFx0EgQWPztEuXvbr8YwDXdlesuvGZ-3cekalLH1bo4Y2eP54abC2RPlZAILJtrRUv-wHaTqkUj0FjKNVOM-rzO1-zfeW1uSkPIGoD",
+        "source": "CEO Economy / S&P Dow Jones (Dec 31 close)"
+      },
+      {
+        "name": "Nasdaq 100",
+        "price": "27,244.20",
+        "pct": -1.17,
+        "url": "https://www.fxempire.com/forecasts/article/dow-jones-and-sp500-us-stocks-end-2026-with-four-day-losing-streak-1657228",
+        "source": "FXEmpire (Dec 31 close)"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$49,323.20",
+        "pct": -1.23,
+        "url": "https://www.coinglass.com/currencies/BTC/historical-data/2026",
+        "source": "CoinGlass (Dec 31, 00:00 UTC close)"
+      }
+    ],
+    "bigFive": [
+      {
+        "id": "A1",
+        "headline": "Mubadala reclaims No. 1 global sovereign investor spot with $37.2B deployed in 2026",
+        "url": "https://www.thenationalnews.com/business/economy/2027/01/01/mubadala-returns-to-top-of-global-sovereign-investment-rankings-on-spending-boost-in-2026/",
+        "publisher": "The National",
+        "date": "01 Jan 2027",
+        "status": "NEW",
+        "sourceType": "Regional MENA",
+        "tag": "Abu Dhabi Capital",
+        "facts": [
+          "Abu Dhabi's Mubadala Investment Company deployed $37.2 billion across 69 deals in 2026, reclaiming the top spot from Saudi Arabia's PIF according to Global SWF.",
+          "Global sovereign wealth funds invested $308 billion across 993 deals in 2026—the second-highest total on record—with Mubadala's ADIC unit named fund of the year."
+        ],
+        "whyItMatters": "Signals Abu Dhabi's unmatched global deal appetite and liquidity advantage even as geopolitical shocks curb cross-border deployment elsewhere in the Gulf.",
+        "perplexitySummary": "Global SWF's annual report ranks Mubadala as the world's most active sovereign investor in 2026 after deploying $37.2 billion across deals including Luckin Coffee ($1B) and UK offshore wind ($325M). Saudi Arabia's PIF slipped behind Mubadala, Canada's CPP, and Singapore's GIC and Temasek as it pivoted capital toward domestic projects.",
+        "altSources": []
+      },
+      {
+        "id": "A2",
+        "headline": "Trump says no 'imminent' Iran strikes as Tehran warns it is 'ready for war' and Hormuz tanker hit",
+        "url": "https://www.thenationalnews.com/news/mena/2027/01/01/live-iran-war-trump-us-strikes-araghchi/",
+        "publisher": "The National",
+        "date": "01 Jan 2027",
+        "status": "UPDATE",
+        "sourceType": "Regional MENA",
+        "tag": "Gulf Security",
+        "facts": [
+          "U.S. President Donald Trump told reporters Thursday there are 'no imminent' strikes planned on Iran while warning Tehran is 'misbehaving', after reports that new operations were weighed.",
+          "Three crew members are missing after a vessel was struck near the Strait of Hormuz, while the U.S. seized $475 million in Iranian cryptocurrency and Brent surged roughly 4.5%–6%."
+        ],
+        "whyItMatters": "Strait of Hormuz disruption risk directly drives Abu Dhabi export logistics, freight insurance premiums, and oil's geopolitical risk premium entering 2027.",
+        "perplexitySummary": "Tensions across the Middle East remained elevated entering New Year's Day as Washington signaled no immediate resumption of strikes while keeping military options on the table. Qatar and Oman are pursuing diplomatic de-escalation channels amid Houthi interceptions and fresh shipping incidents near Hormuz.",
+        "altSources": []
+      },
+      {
+        "id": "A3",
+        "headline": "U.S. 15% tariff on refined copper imports takes effect Jan. 1, jolting metals and supply chains",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTl0r4DL_nMFNBXL_G9U170fHvPEr9iraAkGn3-z-aqUAWyefQUH-FqgG0mqwtFVDbutMpq51vqEo2GS64R-pLo5NZSrotQtzqhByBm2rxW2y76vEcJbO_YfA_90l8ROeVWdwbdR4xuh7io22yyWWRy2m2zQS4FM_9rYC40c1Zmy08aBHo5WVU8_qfqfWw2DGaIHZ0rpj37SMkk-SoFsH1",
+        "publisher": "MD Briefing",
+        "date": "31 Dec 2026",
+        "status": "NEW",
+        "sourceType": "Global Wire",
+        "tag": "Trade & Tariffs",
+        "facts": [
+          "President Trump's 15% tariff on refined copper imports took effect January 1, 2027, with the duty scheduled to double to 30% on January 1, 2028.",
+          "Following the proclamation, U.S. miners surged on Thursday's close (Freeport-McMoRan +12.5%) while copper prices climbed sharply in London and Shanghai."
+        ],
+        "whyItMatters": "Higher copper input costs ripple straight into AI data centers, EV manufacturing, grid buildouts, and inflation expectations tied to the U.S. 10Y yield at 5.21%.",
+        "perplexitySummary": "Washington followed through on a national security probe into copper imports by enacting a 15% tariff starting Jan. 1, 2027. The measure aims to spur domestic refining capacity while adding fresh cost pressures to global industrial and clean-energy supply chains.",
+        "altSources": []
+      },
+      {
+        "id": "A4",
+        "headline": "China EV makers close 2026 strongly: Xpeng sets record above 60K, Nio beats Q4 guidance",
+        "url": "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/",
+        "publisher": "CnEVPost",
+        "date": "01 Jan 2027",
+        "status": "NEW",
+        "sourceType": "Tech & Trade",
+        "tag": "China EVs",
+        "facts": [
+          "Xpeng delivered 60,252 vehicles in December 2026 (+60.64% YoY), logging a third consecutive monthly delivery record.",
+          "Nio delivered 104,150 vehicles in Q4 2026, beating the top of its 101K–104K guidance, while Li Auto closed full-year 2026 with 409,264 deliveries (+0.72% YoY)."
+        ],
+        "whyItMatters": "Strong year-end China EV momentum reinforces fierce price-and-feature competition as Chinese brands expand exports across the UAE and GCC in 2027.",
+        "perplexitySummary": "China's leading EV startups posted resilient December 2026 delivery tallies ahead of subsidy and Shanghai license-plate adjustments taking effect Jan. 1. All-electric models such as Li Auto's i6 SUV helped offset slower growth in plug-in hybrids.",
+        "altSources": []
+      },
+      {
+        "id": "A5",
+        "headline": "Google investigates Christmas breach that stole code from Gemini 4 Hydrogen and Carbon models",
+        "url": "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft",
+        "publisher": "Los Angeles Times",
+        "date": "31 Dec 2026",
+        "status": "UPDATE",
+        "sourceType": "Tech & Trade",
+        "tag": "AI Security",
+        "facts": [
+          "Alphabet disclosed in a Dec. 29 SEC 8-K filing that an attacker exploited an employee credential vulnerability on Dec. 24–25 to steal code from two Gemini 4 testing environments.",
+          "Google blocked access, reported no signs of model tampering or user data compromise, and is working with the FBI amid broader anti-distillation defense efforts."
+        ],
+        "whyItMatters": "The high-profile frontier-model theft underscores escalating cybersecurity risks for sovereign and enterprise AI labs deploying sensitive models in 2027.",
+        "perplexitySummary": "A holiday cyber intrusion targeted a standalone Google cloud testing environment hosting Gemini 4 Hydrogen and Gemini 4 Carbon. Though Google says operations remain unaffected and unreleased next-gen models were untouched, the incident adds urgency to AI encryption and credential safeguards.",
+        "altSources": []
+      }
+    ],
+    "uaeMena": [
+      {
+        "id": "B1",
+        "headline": "UAE slashes January 2027 fuel prices across all grades as diesel drops 16.5%",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/31/uae-fuel-prices-to-fall-for-january/",
+        "publisher": "The National",
+        "date": "31 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Effective Jan. 1, Super 98 falls 6.4% to Dh3.07/L, Special 95 drops 6.6% to Dh2.95/L, E-Plus 91 dips 6.8% to Dh2.88/L, and diesel tumbles 16.5% to Dh3.54/L.",
+        "takeaway": "A third straight monthly pump-price cut eases freight and household inflation pressure entering Q1 despite late-December crude spikes."
+      },
+      {
+        "id": "B2",
+        "headline": "UAE-Sierra Leone CEPA trade deal enters into force as bilateral trade nears $153M",
+        "url": "https://www.thenationalnews.com/business/economy/2027/01/01/uae-sierra-leone-trade-deal-comes-into-force-as-bilateral-trade-nears-153m/",
+        "publisher": "The National",
+        "date": "01 Jan 2027",
+        "sourceType": "Regional MENA",
+        "fact": "The Comprehensive Economic Partnership Agreement between the UAE and Sierra Leone took effect Jan. 1, cutting tariffs across mining, agriculture, and renewables.",
+        "takeaway": "Extends Abu Dhabi's West Africa trade corridor and secures preferential access to critical minerals and agro-industrial supply chains."
+      },
+      {
+        "id": "B3",
+        "headline": "Iraq PM welcomes Iran-backed militias' pledge to bring weapons under state control",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/31/iraq-pm-welcomes-iran-backed-groups-pledge-to-surrender-weapons-to-state/",
+        "publisher": "The National",
+        "date": "31 Dec 2026",
+        "sourceType": "Regional MENA",
+        "fact": "Iraqi Prime Minister Ali Al Zaidi welcomed moves to detach brigades linked to Kataib Hezbollah and Al Nujaba under Baghdad's June 30, 2027 state arms consolidation deadline.",
+        "takeaway": "Successful disarmament would meaningfully lower cross-border escalation risk and stabilize Iraqi crude output across the Levant-Gulf corridor."
+      }
+    ],
+    "globalMacro": [
+      {
+        "id": "C1",
+        "headline": "Wars, cyber hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+        "url": "https://www.globalbankingandfinance.com/analysis-wars-hacks-ai-race-top-investors-2027-geopolitical/",
+        "publisher": "Reuters / GBAF Mag",
+        "date": "31 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "Asset managers heading into 2027 are keeping a permanent geopolitical premium across oil and bonds after a turbulent 2026 marked by the Iran war, the $6.3B Binance hack, and a U.S. strike on Cuba. U.S. headline inflation cooled to 3.7% in November from May's 4.2% peak, though Strait of Hormuz risks keep rate bets volatile."
+      },
+      {
+        "id": "C2",
+        "headline": "Brent crude forecast to ease to $82.33 average in 2027 as supply grows: Reuters poll",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCdpSYqeTGWawjSoXYB9cbxY4BkhtTfbxisxY5VFSYvUpbeRmqqILI5XTgRlJoCb5S5AtxMjN5_h0mC4A1MopktTuuVbI6WIZjKPEHi0_WwbxK0wkWqBvhxrCAohzDCfSBIG3Cwp2OWNtxYlmJin20OJ9ZXcGB-tZeHaGmAX76FN-v0JBvFAPYPpGYkFcXlg8ANgr7PhEMTrBGCY0IMcJYS-WKMSYXKq3vB_hCJYo=",
+        "publisher": "Reuters / Investing.com",
+        "date": "31 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "A December Reuters poll of 29 analysts forecasts Brent averaging $82.33/bbl and WTI $76.90/bbl in 2027, down from prior estimates, as recovering Gulf exports push balances toward a 2.5M bpd surplus. Analysts caution that Middle East shipping disruptions remain the primary upside price risk after Brent climbed ~48% in 2026."
+      },
+      {
+        "id": "C3",
+        "headline": "U.S. dollar rallies over 8% in 2026 and investors warn bears may be wrong-footed again",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3oOa2V8p2Y0q70zwX3fMJ2vLqq4NFlZXN5cSOVsXrSse6JgTyCy3m9n20fKq8ejEEgP33MbVQq6Btbyk3JH-fXOsqAa_Jy4uDoeks0clsik3ZND4ZOxEZX58IEPyiGhFIxxQ-vfBasXC_ww7WKB4Qc88ZN7oKRmOUuRDhqgUXGr96jr1O3pV43EXQhw0KIR0vgPl5Nw_ue8lwWPv44wB_2ViXAOkfWwg=",
+        "publisher": "Reuters / Investing.com",
+        "date": "31 Dec 2026",
+        "sourceType": "Global Wire",
+        "summary": "The U.S. Dollar Index closed near two-year highs—its strongest year since 2015—on hawkish Federal Reserve expectations and resilient U.S. growth. Nearly 80% of FX strategists polled expect near-term dollar strength to persist despite consensus for a softer greenback by late 2027."
+      }
+    ],
+    "interestRadar": [
+      {
+        "id": "D1",
+        "topic": "EVs & Mobility",
+        "headline": "BYD Electronic suspends executive director held in criminal custody by Chinese police",
+        "url": "https://cnevpost.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody/",
+        "publisher": "CnEVPost",
+        "date": "01 Jan 2027",
+        "summary": "BYD Electronic disclosed in a Hong Kong filing that executive director and COO Jiang Xiang-rong is in criminal custody, prompting immediate suspension of his duties. The unit says the investigation does not involve company operations or financial affairs."
+      },
+      {
+        "id": "D2",
+        "topic": "AI & Tech",
+        "headline": "2027 AI leadership predictions spotlight autonomous model R&D and tenfold cyber risk",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3Bk_AlBIoDL7RhoBjb68vGKbLrKG0O0dUkwomaOn3J5ATZkc-7wfC-haGKkTzz1lAzpin7eHGphVthLrP-u0ByvJrQ0R7dkhUuYzv1avOXPpCJvMsl78I06wQJplJ_dSFnAD2ZyJxZvcqBfuqk_w7ZlEKjhXdk3Y=",
+        "publisher": "BigGo Finance",
+        "date": "01 Jan 2027",
+        "summary": "Anthropic co-founder Jack Clark puts roughly 50% odds on AI autonomously developing next-gen AI this year, while Microsoft AI chief Mustafa Suleyman projects 10x training compute and 100K+ humanoid robot shipments. Microsoft President Brad Smith separately warns cyberattack pressure could worsen tenfold."
+      },
+      {
+        "id": "D3",
+        "topic": "Investing",
+        "headline": "Early 2027 U.S. jobs data looms as S&P 500 enters historically strong cycle year three",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCsjgoeBFtFPqkxO476_fHaURgj6WFzW7qCvd9nsDSFnOtbeDpN_S7GYuVqZMGhDciNoraootOcQeMWKB-YCONHtqWFeZbGaGDfS6AmmbEJnMvP_7bRw-y35qGTKI8PK_ii0bJcvtk507Gx3tvMiv62D1l7LtCHzxR3taX3URZ4958JOCcApzzJhwDSsIn9jEVWfow3R51I5NfFAzyhlk=",
+        "publisher": "Reuters / Investing.com",
+        "date": "31 Dec 2026",
+        "summary": "Following a modest ~6.1% S&P 500 gain in 2026, investors turn immediately to the Jan. 8 employment report for clues on Fed tightening risk. Carson Group notes year three of the U.S. presidential cycle has averaged +17.2% since 1950."
+      },
+      {
+        "id": "D4",
+        "topic": "Leadership",
+        "headline": "When leadership expertise outgrows traditional C-suite scorecards",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0CXFRxlDNRdTQE1Zs-cKY1Cwz36TH2hrZ8410oS32sGBQbBC3G_iFK4ZvPm3yjxg4-MR9cOiusgQQnAvB3znMR8raCvx0C8G4uolB8700jiYUTkQqVvSg1-rBtg9pDikq2LNT0jlA-E5-7uPjHQPEzki_7uEGAwVPnyLxwn5ZPY6oiXCl-IDvVhX3jq5Ec9dOb3IO8OAfFW94h0BQ1Dch-iicgMnvuw==",
+        "publisher": "Forbes",
+        "date": "31 Dec 2026",
+        "summary": "Drawing on an HBR analysis of nearly 7,000 C-suite job descriptions, Forbes highlights how boundary-spanning translators and integrative leaders increasingly outperform narrow domain specialists—even when legacy KPIs under-reward them."
+      },
+      {
+        "id": "D5",
+        "topic": "AI Productivity",
+        "headline": "Evaluating 2027 AI productivity tools by focus reclaimed, not just speed",
+        "url": "https://www.phaseforwork.com/blog/the-best-ai-productivity-tools-for-2027",
+        "publisher": "Phase",
+        "date": "01 Dec 2026",
+        "summary": "As autonomous workplace agents such as Claude, ChatGPT Work, Notion Custom Agents, and Wispr Flow matured across 2026, productivity benchmarks are shifting from raw output volume to how effectively tools eliminate busywork and protect deep-thinking time."
+      }
+    ],
+    "catalystWatch": [
+      {
+        "id": "E1",
+        "date": "Tue 05 Jan · 19:00 UAE",
+        "title": "U.S. JOLTS Job Openings (November 2026)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGixht_qiFV7KqObf-gKKltkboj4mz_CQdK8Q7VZ3omiAYQFGZL47KiPPQNp7aOjGYjy5tmreyULZigU4DRuSS6e-hpCmenzgdnGsTyaSm_fZgMVwnk6xWa2UU2ZoHof4U=",
+        "why": "First major labor-market read of 2027 ahead of the Fed's Jan. 26–27 policy decision with 10Y yields sitting at 5.21%."
+      },
+      {
+        "id": "E2",
+        "date": "Tue 05 Jan · 22:00 UAE",
+        "title": "CES 2027 Pre-Show Keynotes: Waymo, AMD & Intel",
+        "url": "https://www.ces.tech/attend/keynotes/",
+        "why": "Sets the 2027 roadmap for autonomous fleets, AI PC silicon, and edge-AI hardware across global markets."
+      },
+      {
+        "id": "E3",
+        "date": "Wed 06 Jan · 21:00 UAE",
+        "title": "CES 2027 Official Show Floor Opens (Las Vegas, Jan 6–9)",
+        "url": "https://www.ces.tech/plan-your-visit/dates-and-hours/",
+        "why": "Major consumer tech, Qualcomm, Lenovo Sphere Hybrid AI, and physical-AI robotics announcements dominate global tech sentiment."
+      },
+      {
+        "id": "E4",
+        "date": "Fri 08 Jan · 17:30 UAE",
+        "title": "U.S. Employment Situation / Nonfarm Payrolls (December 2026)",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbLsbGrtswPgBn7GY60q6Min3S3TSmKWwaekCou17U0XOWeyDXGgdJWHmZRAZ47UYDZoZljrnFCnb4oIwOC6uPI8-W6mVfjr-Z4EtzVMm3iHjGl2MQsjuc08N3hVWkkWkX8yV_Mr40rKOl",
+        "why": "Highest-impact scheduled macro release of the week; drives Treasury yields, USD direction, and Fed hike pricing into Q1."
+      }
+    ],
+    "entertainmentRadar": [
+      {
+        "id": "F1",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Sci-Fi / Epic Drama",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Dune: Part Three",
+        "url": "https://cinemauae.com/dubai/dune-part-three",
+        "platform": "VOX Cinemas / Reel Cinemas UAE",
+        "publisher": "UAE Cinemas",
+        "hook": "Denis Villeneuve's Abu Dhabi-filmed conclusion to his Dune Messiah trilogy continues packing IMAX and MAX screens across the UAE."
+      },
+      {
+        "id": "F2",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Superhero / Action",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Avengers: Doomsday",
+        "url": "https://gulfnews.com/entertainment/dunesday-in-uae-avengers-doomsday-sends-cinema-bookings-soaring-dune-part-3-holds-strong-1.500784351",
+        "platform": "VOX Cinemas / Reel Cinemas UAE",
+        "publisher": "Gulf News",
+        "hook": "Marvel's blockbuster crossover pitting Robert Downey Jr.'s Doctor Doom against heroes from three worlds leads the UAE holiday box office."
+      },
+      {
+        "id": "F3",
+        "category": "Movies (Cinemas)",
+        "status": "TRENDING",
+        "genre": "Action-Adventure / Comedy",
+        "releaseWindow": "Now Showing · UAE",
+        "title": "Jumanji: Open World",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH85fJ-i89A5CIHO0FchvNvFa8PvUS3zn4iV49xQypIR__DcOVwhdmLEDynQHdixeWpAPsGZ1_IJiTDBIQkfLlSCKCcfbGjpW-h3mepHgx2TNA=",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "VOX Cinemas UAE",
+        "hook": "Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan reunite as the game breaks out of its console into the real world."
+      },
+      {
+        "id": "F4",
+        "category": "Movies (Cinemas)",
+        "status": "THIS WEEK",
+        "genre": "Biopic / Prestige Drama",
+        "releaseWindow": "Thu 07 Jan 2027 · UAE",
+        "title": "Artificial",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLEOkWzfLXBK0nJx2RppRTNTpKOq6FeI4nJ-mC3nNcTWmWCRxuQWORKFeTaz_GO5OhmbTcj2NH3dEcdsXbWPrvfjFnv9zBPvWURTrN-YgPZ1dQ5CiuB7OEVvy_79n51oY_5A==",
+        "platform": "VOX Cinemas UAE",
+        "publisher": "VOX Cinemas UAE",
+        "hook": "A 2h 15m biographical drama arriving in UAE cinemas next Thursday, leading January's prestige non-franchise theatrical slate."
+      },
+      {
+        "id": "F5",
+        "category": "Streaming",
+        "status": "LOOKOUT",
+        "genre": "Action-Thriller / Heist",
+        "releaseWindow": "Fri 15 Jan 2027",
+        "title": "The Take",
+        "url": "https://www.whats-on-netflix.com/what-to-watch/8-best-new-movies-on-netflix-in-january-2027/",
+        "platform": "Netflix",
+        "publisher": "What's on Netflix / Search Guide",
+        "hook": "Fernando Meirelles directs Denzel Washington, Robert Pattinson, and Daisy Edgar-Jones in a high-stakes Manhattan bank-heist thriller."
+      },
+      {
+        "id": "F6",
+        "category": "Streaming",
+        "status": "LOOKOUT",
+        "genre": "Prestige Drama / Biopic",
+        "releaseWindow": "Fri 08 Jan 2027",
+        "title": "Ink",
+        "url": "https://www.cnet.com/tech/services-and-software/new-on-netflix-in-january-2027-3-body-problem-ink-the-take/",
+        "platform": "Netflix",
+        "publisher": "CNET",
+        "hook": "Danny Boyle directs Guy Pearce as Rupert Murdoch and Jack O'Connell as Larry Lamb in a kinetic dramatization of 1969 British tabloid disruption."
+      },
+      {
+        "id": "F7",
+        "category": "Streaming",
+        "status": "THIS WEEK",
+        "genre": "Crime / Action-Thriller",
+        "releaseWindow": "Wed 06 Jan 2027",
+        "title": "The Wanted Man",
+        "url": "https://www.rottentomatoes.com/tv/the_wanted_man",
+        "platform": "Apple TV+",
+        "publisher": "Rotten Tomatoes",
+        "hook": "Hugh Laurie plays a betrayed crime syndicate boss plotting a brutal prison escape in this new series from Hijack creator George Kay."
+      },
+      {
+        "id": "F8",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Sci-Fi / Prestige Drama",
+        "releaseWindow": "Thu 14 Jan 2027",
+        "title": "3 Body Problem (Season 2)",
+        "url": "https://www.tomsguide.com/entertainment/netflix/new-on-netflix-in-january-2027-5-best-movies-and-shows-to-stream-plus-full-release-list",
+        "platform": "Netflix",
+        "publisher": "Tom's Guide",
+        "hook": "Benioff and Weiss adapt Cixin Liu's The Dark Forest across six high-concept episodes as humanity prepares for the approaching San-Ti threat."
+      },
+      {
+        "id": "F9",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Anime / Action-Adventure",
+        "releaseWindow": "Tue 19 Jan 2027",
+        "title": "Blue Eye Samurai (Season 2)",
+        "url": "https://hypebeast.com/2026/12/new-netflix-tv-shows-films-movies-january-2027",
+        "platform": "Netflix",
+        "publisher": "Hypebeast",
+        "hook": "The Emmy-winning animated revenge saga returns with Mizu's quest crossing continents to 17th-century London."
+      },
+      {
+        "id": "F10",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Sci-Fi / Action-Adventure",
+        "releaseWindow": "Wed 20 Jan 2027",
+        "title": "Star Wars: Ahsoka (Season 2)",
+        "url": "https://www.disneyplus.com/whats-on/entity-e64c22fc-fc7c-4ada-bbec-ab8351b8db97",
+        "platform": "Disney+",
+        "publisher": "Disney+",
+        "hook": "Fresh off its New Year's Eve trailer drop, Rosario Dawson and Natasha Liu Bordizzo return for an eight-episode clash with Grand Admiral Thrawn."
+      },
+      {
+        "id": "F11",
+        "category": "TV Shows",
+        "status": "LOOKOUT",
+        "genre": "Sci-Fi / Cyberpunk",
+        "releaseWindow": "Fri 22 Jan 2027",
+        "title": "Neuromancer",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE49wf3NHvmxXBThnB_ZKXunK0C_4PRmdySZI4doZoVlA0RenejOUUB4UOZ6yVayQ6z3QNJpl24y-dqGytxT3DOrBwifleRyiGSe-MYgXxn4FSTx6lSt9KtfQrU8LD3YSmMjKW1aNWjNuDDAVEA9w0xwIFZ8mGoq_BfqAdxKvY0GSQYHH43MeLk3Z28DfOjosV0ck5FNUc-HaIzuFqyjwXdVAzAUTr4VIzzM3UfulnAQa9DZ8a3BvzJLD084fjciK5iHn_iuhik",
+        "platform": "Apple TV+",
+        "publisher": "Space.com",
+        "hook": "Apple TV+'s long-awaited 10-episode adaptation of William Gibson's landmark cyberpunk novel stars Callum Turner and Briana Middleton."
+      },
+      {
+        "id": "F12",
+        "category": "PC Games",
+        "status": "TRENDING",
+        "genre": "ARPG",
+        "releaseWindow": "Out Now · Dec 2026",
+        "title": "Path of Exile 2 (Version 1.0)",
+        "url": "https://www.ign.com/wikis/path-of-exile-2/PoE_2_1.0_Details_and_Patch_Notes",
+        "platform": "Steam / Epic / PS5",
+        "publisher": "IGN",
+        "hook": "Grinding Gear Games' full 1.0 launch completes the six-act campaign with 18 new bosses and two fresh classes, including the stealth-based Shadow."
+      },
+      {
+        "id": "F13",
+        "category": "PC Games",
+        "status": "TRENDING",
+        "genre": "ARPG / Hack-and-Slash",
+        "releaseWindow": "Free Now · Steam",
+        "title": "The Endgame is ME",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK9DjO1vPeTNTV-1PAvAFj-CkNGh3-8TIk7_O0fY2HIkCj07MPK9z8ZbcCBpp_1HBHgnOe-Bug6SJEcM9jo8PcBk2f1u2W4N9Ep-EUsHhvykjTdkOFofkikNTd88w8RiBCeMt21-LcVnDq1LtuHsAbSr9eH6NjM7fcNecmFsv2doORyyhBBj6qgh2evcFDTSvWNqpQGr4UBhlyLuS25FMdLvogD_biS_dZ8MIW3Ude8VnHzfxe4-1dMItAAdG6Ym_h",
+        "platform": "Steam",
+        "publisher": "Forbes",
+        "hook": "Part of a fresh batch of free Steam drops with no end date listed—flipping the genre script by letting you play the MMO raid boss—alongside dark fantasy ARPG Necropolis."
+      },
+      {
+        "id": "F14",
+        "category": "Console & Digital",
+        "status": "THIS WEEK",
+        "genre": "Action-Adventure / Soulslike",
+        "releaseWindow": "Tue 05 Jan 2027",
+        "title": "PS Plus Jan 2027: Ghost of Yōtei Legends, Kena & Tails of Iron 2",
+        "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+        "platform": "PS5 / PS Plus UAE",
+        "publisher": "PlayStation Blog",
+        "hook": "A standout January lineup headlined by standalone co-op action Ghost of Yōtei Legends, story-driven Kena: Bridge of Spirits, and parry-heavy ARPG Tails of Iron 2: Whiskers of Winter."
+      },
+      {
+        "id": "F15",
+        "category": "Console & Digital",
+        "status": "LOOKOUT",
+        "genre": "Action-Adventure",
+        "releaseWindow": "Fri 15 Jan 2027",
+        "title": "Stranger Than Heaven",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTJfwjURwTEfUa011KT7eU2IKCxVSJhjuiQUG7QjwfhPlhzZFvBOaHGKcB_sHZ0zplwwoR4hEzwfgi1FCaXiqmZQUQWFBIExQfXRMqK9XU8qotltxWQi8KTWxgSbV-O9bG32UzrPsLaOLmT9e5YopZ6poUJg==",
+        "platform": "PS5 / PC",
+        "publisher": "GameSpot",
+        "hook": "RGG Studio's ambitious multi-year narrative action-adventure leads January's major multiplatform console launches."
+      }
+    ]
+  },
+  {
     "dateIso": "2026-12-31",
     "dateMeta": {
       "iso": "2026-12-31",
